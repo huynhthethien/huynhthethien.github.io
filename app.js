@@ -112,14 +112,60 @@ function research(){
  return group(names()[1],topics(),link(old+'research',t('Research archive','Tư liệu nghiên cứu')))+group(t('Funded projects','Đề tài được tài trợ'),projects.map(([d,id,en,v])=>row(d,t(en,v),'<p>'+id+'</p>')).join(''))+
  group(t('Demos','Video minh họa'),list([link('https://drive.google.com/file/d/1KQ8Qz0WxRIYxYfOUEFXQ7Tgrj0Vv-1Mm/view',t('A virtual classroom','Lớp học ảo')),link('https://drive.google.com/file/d/1rPKH4863Z-pNuggbdYKxsdWmEyh3Ftve/view',t('Controlling IoT devices in VR','Điều khiển thiết bị IoT bằng kính thực tế ảo'))]))
 }
+const courses=[
+ ['ai','AI Foundations and Applications','Cơ sở và ứng dụng AI',[0,2,3,4],['How should we evaluate a rare-event detector?','Đánh giá hệ thống phát hiện sự kiện hiếm như thế nào?'],['Only 5 of 100 signals contain a fault. What happens if a classifier always predicts normal?','Trong 100 tín hiệu có 5 tín hiệu lỗi. Điều gì xảy ra nếu bộ phân loại luôn dự đoán bình thường?'],['It scores 95% accuracy but detects none of the five faults. Recall for faults is 0%.','Độ chính xác đạt 95% nhưng bỏ sót cả 5 lỗi. Độ thu hồi của lớp lỗi bằng 0%.']],
+ ['ml','Machine Learning and AI','Học máy và Trí tuệ nhân tạo',[0],['Training and evaluation','Huấn luyện và đánh giá'],['A detector raises 12 alarms. Nine are correct and three real events are missed. Find precision and recall.','Bộ phát hiện báo 12 lần, trong đó 9 lần đúng. Có 3 sự kiện thật bị bỏ sót. Tính precision và recall.'],['Precision = 9/12 = 75%. Recall = 9/(9 + 3) = 75%. The denominators count alarms and actual events respectively.','Precision = 9/12 = 75%. Recall = 9/(9 + 3) = 75%. Hai mẫu số lần lượt đếm số lần báo và số sự kiện thật.']],
+ ['vr','Virtual Reality Systems','Hệ thống thực tế ảo',[0,2,4],['Real-time rendering','Kết xuất thời gian thực'],['At 90 Hz, how long can a frame take? Can a 14 ms rendering time sustain this rate?','Ở 90 Hz, mỗi khung hình có bao nhiêu thời gian? Kết xuất mất 14 ms có theo kịp không?'],['Each frame has 1,000/90 ≈ 11.11 ms. At 14 ms per frame the renderer can produce only about 71 frames per second.','Mỗi khung có 1.000/90 ≈ 11,11 ms. Với 14 ms mỗi khung, bộ kết xuất chỉ đạt khoảng 71 khung hình mỗi giây.']],
+ ['c','C Programming','Lập trình C',[0,1,5],['Types and expressions','Kiểu dữ liệu và biểu thức'],['In C, what value does double x = 7 / 2; store? How would you obtain 3.5?','Trong C, double x = 7 / 2; lưu giá trị nào? Sửa thế nào để có 3,5?'],['The integer division yields 3 before conversion to double. Use 7.0 / 2 to obtain 3.5.','Hai toán hạng nguyên cho thương 3 trước khi chuyển sang double. Dùng 7.0 / 2 để nhận 3,5.']],
+ ['image','Digital Image Processing','Xử lý ảnh số',[0],['Spatial filtering','Lọc trong miền không gian'],['A 3 × 3 window contains eight zeros and one 255. Compare its mean and median.','Cửa sổ 3 × 3 có tám điểm ảnh bằng 0 và một điểm bằng 255. So sánh trung bình và trung vị.'],['The mean is 255/9 ≈ 28.33. The median is 0, so the single bright pixel does not affect the median.','Trung bình là 255/9 ≈ 28,33. Trung vị bằng 0 nên điểm sáng đơn lẻ không làm thay đổi trung vị.']],
+ ['icc','Advanced Topics in ICC','Chuyên đề nâng cao về ICC',[1],['Wireless links','Đường truyền vô tuyến'],['A link has a bandwidth of 1 MHz and a linear signal-to-noise ratio of 15. Find the Shannon capacity for an AWGN channel.','Đường truyền có băng thông 1 MHz và tỷ số tín hiệu trên nhiễu dạng tuyến tính bằng 15. Tính dung lượng Shannon của kênh AWGN.'],['C = B log₂(1 + SNR) = 10⁶ × 4 = 4 Mbit/s.','C = B log₂(1 + SNR) = 10⁶ × 4 = 4 Mbit/s.']],
+ ['applied','Applied Machine Learning','Học máy ứng dụng',[1,3],['Generalization to new devices','Khả năng tổng quát hóa trên thiết bị mới'],['Vibration data come from ten motors. How should you test performance on unseen motors?','Dữ liệu rung đến từ mười động cơ. Chia dữ liệu thế nào để đánh giá trên động cơ chưa gặp?'],['Split by motor before preparing windows. Reserve entire motors for testing and fit preprocessing only on training data.','Chia theo động cơ trước khi cắt cửa sổ. Giữ riêng toàn bộ dữ liệu của một số động cơ để kiểm thử và chỉ học tham số tiền xử lý từ tập huấn luyện.']],
+ ['blockchain','Blockchain Foundations and Applications','Cơ sở và ứng dụng blockchain',[1],['Distributed records','Lưu trữ phân tán'],['If each of four nodes stores the full 2 GB ledger, how much storage do the copies use together, ignoring overhead?','Bốn nút đều lưu toàn bộ sổ cái 2 GB. Tổng dung lượng các bản sao là bao nhiêu nếu bỏ qua chi phí phụ?'],['The four copies use 8 GB in total. The distinct ledger content remains 2 GB.','Bốn bản sao dùng tổng cộng 8 GB. Dung lượng nội dung riêng biệt của sổ cái vẫn là 2 GB.']],
+ ['dl','Deep Learning Literature and Applications','Nghiên cứu và ứng dụng học sâu',[3],['Reading an ablation study','Đọc thí nghiệm loại bỏ thành phần'],['A model changes its encoder and its loss at the same time. What experiment isolates their effects?','Một mô hình thay cả bộ mã hóa và hàm mất mát. Cần thí nghiệm nào để tách tác động của từng thay đổi?'],['Test all four combinations on the same split with a fixed training budget. Repeat across seeds and compare means and variability.','Thử đủ bốn tổ hợp trên cùng cách chia dữ liệu và ngân sách huấn luyện. Lặp với nhiều hạt giống ngẫu nhiên, so sánh trung bình và độ biến thiên.']],
+ ['iot','Introduction to Embedded Systems and IoT','Nhập môn hệ thống nhúng và IoT',[5],['Sensor telemetry','Truyền dữ liệu cảm biến'],['A sensor sends a 16-byte payload every 5 seconds. How many payload bytes are sent in one hour?','Cảm biến gửi 16 byte dữ liệu mỗi 5 giây. Trong một giờ, tổng số byte dữ liệu là bao nhiêu?'],['720 messages × 16 bytes = 11,520 bytes, excluding headers and retransmissions.','720 bản tin × 16 byte = 11.520 byte, chưa tính tiêu đề và truyền lại.']]
+];
+const terms=()=>[2024,2023,2022].flatMap(y=>[2,1].map(s=>t('Semester ','Học kỳ ')+s+' · '+y+'–'+(y+1)));
 function teaching(){
- const courses=t(['AI Foundations and Applications','Machine Learning and AI','Virtual Reality Systems','C Programming','Digital Image Processing','Applied Machine Learning','Advanced Topics in ICC','Blockchain Foundations and Applications','Deep Learning Literature and Applications','Introduction to Embedded Systems and IoT'],['Cơ sở và ứng dụng AI','Học máy và Trí tuệ nhân tạo','Hệ thống thực tế ảo','Lập trình C','Xử lý ảnh số','Học máy ứng dụng','Chuyên đề nâng cao về ICC','Cơ sở và ứng dụng blockchain','Nghiên cứu và ứng dụng học sâu','Nhập môn hệ thống nhúng và IoT']);
- return group(names()[4],[[0,1,5,8],[2,4],[3,9,6,7]].map((ids,i)=>row(['AI & ML',t('Vision & VR','Thị giác & VR'),t('Engineering','Kỹ thuật')][i],'',ids.map(k=>'<p>'+courses[k]+'</p>').join(''))).join(''),link(old+'teaching',t('Semester archive','Lịch sử giảng dạy')))+
- group(t('Student resources','Tài liệu cho sinh viên'),list([courses[3],'OnlineGDB · C',courses[9],t('LaTeX template for projects and theses','Mẫu LaTeX cho đồ án và khóa luận'),t('LaTeX template for master’s theses','Mẫu LaTeX cho luận văn thạc sĩ'),t('Overleaf setup guide','Hướng dẫn sử dụng Overleaf')].map((s,i)=>link(db.resources[i],s))))+
+ const label=t('Search courses','Tìm học phần'),term=t('All semesters','Tất cả học kỳ');
+ const courseList=courses.map(([key,en,v,sem,topic,question,answer])=>{
+ const refs=key==='c'?[link(db.resources[0],t('Course folder','Thư mục học liệu')),link(db.resources[1],'OnlineGDB')]:key==='iot'?[link(db.resources[2],t('Course folder','Thư mục học liệu'))]:[];
+ const area={ml:2,ai:2,image:3,icc:1,applied:2,dl:2,iot:5};
+ if(key in area)refs.push(`<a href="#publications?area=${area[key]}">${t('Related reading','Bài báo liên quan')}</a>`);
+ return `<details class="course" data-key="${key}"><summary>${t(en,v)}</summary><div class="coursebody"><small>${sem.map(j=>terms()[j]).join(' / ')}</small>
+ ${refs.length?'<div class="links">'+refs.join('')+'</div>':''}
+ <h3>${t('Practice','Tự luyện')} · ${t(...topic)}</h3><p>${t(...question)}</p><details><summary>${t('Show solution','Xem lời giải')}</summary><p>${t(...answer)}</p></details></div></details>`
+ }).join('');
+ return group(names()[4],`<p>${t('Course archive for 2022–2025. Open a course to see its teaching history, a practice question and a worked answer.','Danh mục học phần giai đoạn 2022–2025. Mở từng học phần để xem các học kỳ đã dạy, bài tự luyện và lời giải.')}</p><div class="filters"><input type="search" id="courseSearch" placeholder="${label}" aria-label="${label}"><select id="term" aria-label="${term}">${options(terms(),term)}</select><button id="clearCourses" class="plain">${t('Reset','Đặt lại')}</button></div><p id="courseCount" role="status"></p>${courseList}`,link(old+'teaching',t('Original archive','Trang học liệu gốc')))+
+ group(t('Thesis templates and tools','Mẫu đồ án và công cụ'),list([t('LaTeX · Undergraduate projects and theses','LaTeX · Đồ án và khóa luận tốt nghiệp'),t('LaTeX · Master’s thesis','LaTeX · Luận văn thạc sĩ'),t('Overleaf setup guide','Hướng dẫn sử dụng Overleaf')].map((s,i)=>link(db.resources[i+3],s))))+
  group(t('Selected graduation projects','Đồ án tốt nghiệp tiêu biểu'),list(db.theses.map(([n,u])=>link(u,n.replace(' [link]','')))))
 }
-const pages=['home','research','publications','lab','teaching','awards'];
-const names=()=>t(['Home','Research','Publications','IMAC Lab','Teaching','Awards'],['Trang chủ','Nghiên cứu','Công bố','IMAC Lab','Giảng dạy','Giải thưởng']);
+function initTeaching(){
+ const term=$('#term'),input=$('#courseSearch'),params=new URLSearchParams(location.hash.split('?')[1]);
+ input.value=params.get('q')||'';term.value=params.get('term')||'';
+ const entries=[...document.querySelectorAll('.course')];
+ function update(){
+ let n=0;
+ entries.forEach((e,i)=>{
+ const [,en,v,sem]=courses[i];
+ e.hidden=(term.value!==''&&!sem.includes(+term.value))||!norm(en+' '+v+' '+e.dataset.key).includes(norm(input.value));
+ if(!e.hidden)n++
+ });
+ $('#courseCount').textContent=n?n+' / '+courses.length+' '+t('courses','học phần'):t('No courses found. Try another semester.','Không có học phần phù hợp. Hãy thử học kỳ khác.');
+ const params=new URLSearchParams();
+ if(input.value)params.set('q',input.value);
+ if(term.value)params.set('term',term.value);
+ const opened=entries.find(e=>!e.hidden&&e.open);if(opened)params.set('course',opened.dataset.key);
+ history.replaceState(null,'','#teaching'+(params.size?'?'+params:''))
+ }
+ entries.forEach(e=>{
+ e.open=e.dataset.key===params.get('course');
+ e.ontoggle=()=>{if(!e.isConnected)return;if(e.open)entries.forEach(other=>{if(e!==other)other.open=false});update()}
+ });
+ input.oninput=term.onchange=update;
+ $('#clearCourses').onclick=()=>{term.value=input.value='';entries.forEach(e=>e.open=false);update()};update()
+}
+const pages=['home','research','publications','lab','teaching','awards','bio','service'];
+const names=()=>t(['Home','Research','Publications','IMAC Lab','Teaching','Awards','Biography','Service'],['Trang chủ','Nghiên cứu','Công bố','IMAC Lab','Giảng dạy','Giải thưởng','Tiểu sử','Hoạt động']);
 const nameText=()=>t('Thien Huynh-The','Huỳnh Thế Thiện');
 const dept=()=>t('Department of Electronics and Information Engineering','Bộ môn Kỹ thuật Điện tử - Thông tin');
 const lecturer=()=>t('Lecturer','Giảng viên');
@@ -139,6 +185,7 @@ function home(){
  section('about',t('About','Giới thiệu'),ul([
  `<b>${lecturer()}</b>${t(' in the ', ' tại ')}${dept()}, ${school()} (HCM-UTE).`,
  `<b>${t('Research interests','Hướng nghiên cứu')}</b> · ${t('Wireless communications, radio signal processing, computer vision and deep learning.','Truyền thông vô tuyến, xử lý tín hiệu vô tuyến, thị giác máy tính và học sâu.')}`]))+
+ '<div class="quick"><a href="#bio">'+t('Full biography','Tiểu sử chi tiết')+'</a> · <a href="#lab">IMAC Lab</a> · <a href="#teaching">'+t('Course archive','Học liệu')+'</a></div>'+
  section('contents',t('Contents','Mục lục'),ul(ids.map((id,i)=>`<a href="#${id}">${headings[i]}</a>`)))+
  section(ids[0],headings[0],ul([
  '<b>2018</b> · '+t('Ph.D. in Computer Science and Engineering, Kyung Hee University, South Korea','Tiến sĩ Khoa học và Kỹ thuật Máy tính, Đại học Kyung Hee, Hàn Quốc'),
@@ -149,15 +196,63 @@ function home(){
  '<b>09/2018 – 05/2022</b> · '+post+', ICT Convergence Research Center, Kumoh National Institute of Technology',
  '<b>03/2018 – 08/2018</b> · '+post+', Ubiquitous Computing Laboratory, Kyung Hee University']))+
  section(ids[2],headings[2],ul(t(["Radio and radar signal processing","Machine learning for wireless networks","Vision, human activity recognition and image authentication"],["Xử lý tín hiệu vô tuyến và radar","Học máy cho mạng vô tuyến","Thị giác máy tính, nhận dạng hành động và xác thực ảnh"]))+`<a href="#research">${t('Research projects','Đề tài nghiên cứu')}</a> · <a href="#publications?mode=selected">${t("Selected publications","Công bố tiêu biểu")}</a>`)+
- section(ids[3],headings[3],honors()+`<a href="#awards">${t('Professional service and photos','Hoạt động học thuật và hình ảnh')}</a>`)+
- section(ids[4],headings[4],`<p>${dept()}<br>${school()}<br>${t('Room C401, 1 Vo Van Ngan Street, Ho Chi Minh City, Vietnam','Phòng C401, 1 Võ Văn Ngân, TP. Hồ Chí Minh, Việt Nam')}<br><a href="mailto:thienht@hcmute.edu.vn">thienht@hcmute.edu.vn</a></p>`)
+ group(t('Selected work','Công trình tiêu biểu'),'<ul>'+['ht025','ht012','ht100'].map(id=>compact(byId(id))).join('')+'</ul>', '<a href="#publications">'+t('All works','Toàn bộ công bố')+' →</a>')+
+ section(ids[3],headings[3],honors()+`<a href="#awards">${t('Awards and photos','Giải thưởng và hình ảnh')}</a>`)+
+ section(ids[4],headings[4],`<p>${dept()}<br>${school()}<br>${t('Room C401, 1 Vo Van Ngan Street, Ho Chi Minh City, Vietnam','Phòng C401, 1 Võ Văn Ngân, TP. Hồ Chí Minh, Việt Nam')}<br><a href="mailto:thienht@hcmute.edu.vn">thienht@hcmute.edu.vn</a> · <a href="mailto:thienht@ieee.org">thienht@ieee.org</a></p>`)
+}
+function bio(){
+ const intro=t('Thien Huynh-The is a lecturer in the Department of Electronics and Information Engineering at Ho Chi Minh City University of Technology and Engineering (HCM-UTE), Vietnam. His research connects signal processing, machine learning and computer vision. He studies how receivers distinguish radar and communication signals that share spectrum, and how learning algorithms interpret motion in video.','TS. Huỳnh Thế Thiện là giảng viên Bộ môn Kỹ thuật Điện tử - Thông tin, Trường Đại học Công nghệ Kỹ thuật TP. Hồ Chí Minh (HCM-UTE). Các nghiên cứu của ông kết hợp xử lý tín hiệu, học máy và thị giác máy tính để phân biệt tín hiệu radar và truyền thông dùng chung phổ tần, cũng như nhận dạng chuyển động trong video.');
+ const career=t('He earned his bachelor’s and master’s degrees at HCM-UTE in 2011 and 2013. In 2018 he received his Ph.D. in Computer Science and Engineering from Kyung Hee University, South Korea, where he was awarded the Superior Thesis Prize. He held postdoctoral positions at Kyung Hee University and Kumoh National Institute of Technology before joining HCM-UTE in September 2022. He is a Senior Member of IEEE and an editor of IEEE Communications Letters.','Ông tốt nghiệp đại học năm 2011 và nhận bằng thạc sĩ năm 2013 tại HCM-UTE. Năm 2018, ông nhận bằng tiến sĩ ngành Khoa học và Kỹ thuật Máy tính cùng giải thưởng luận án xuất sắc tại Đại học Kyung Hee, Hàn Quốc. Ông làm nghiên cứu sau tiến sĩ tại Đại học Kyung Hee và Viện Công nghệ Quốc gia Kumoh trước khi về công tác tại HCM-UTE vào tháng 9/2022. Ông là thành viên cấp cao của IEEE và biên tập viên của IEEE Communications Letters.');
+ const projects=[
+ ['2019–2022','Hierarchical Visual Deep Framework for High-Risk Physical Behavior Attention',t('Principal investigator','Chủ nhiệm đề tài')+' · NRF Korea · 2019R1I1A1A01063781'],
+ ['2017–2025','Lean UX core technology and platform for any digital artifacts UX evaluation','Institute for Information & Communications Technology Promotion'],
+ ['2017–2020','Intelligent Medical Platform Global Bridge Research Center','ITRC · Ministry of Science, ICT and Future Planning'],
+ ['2014–2018','Mining Minds Core Technology Exploiting Personal Big Data','Ministry of Trade, Industry & Energy'],
+ ['2013–2020','SW Research Institute for Global and Creative Human Resource Incubation','NRF Korea · Brain Korea 21 PLUS']];
+ return group(names()[6],`<div id="bioText"><p>${intro}</p><p>${career}</p></div><button id="copyBio" class="plain">${t('Copy biography','Sao chép tiểu sử')}</button>`,link(db.urls[0],t('View CV','Xem CV')))+
+ group(t('Research projects in South Korea','Các đề tài tại Hàn Quốc'),ul(projects.map(([years,title,org])=>`<strong>${years}</strong> · ${escapeText(title)}<br><small>${escapeText(org)}</small>`)),link(old+'education-and-work',t('Project history','Hồ sơ đề tài')))+
+ group(t('Academic profile','Hồ sơ học thuật'),ul([`<a href="#education">${t('Education','Đào tạo')}</a> · <a href="#experience">${t('Experience','Công tác')}</a>`,`<a href="#research">${t('Research projects in Vietnam','Đề tài tại Việt Nam')}</a> · <a href="#service">${names()[7]}</a>`,`<a href="#contact">${t('Contact information','Thông tin liên hệ')}</a>`]))
+}
+function service(){
+ const chairs=[
+ ['2025','SoICT',t('Networking and Communication Technologies','Mạng và công nghệ truyền thông')],
+ ['2025','RIVF',t('Communications, Networking, Internet of Things, Cloud Computing','Truyền thông, mạng, Internet vạn vật và điện toán đám mây')],
+ ['2024, 2025','ATC',t('Signal Processing','Xử lý tín hiệu')]];
+ const committees=[['2026','ACIIDS'],['2025','IEEE GLOBECOM · ISCIT · LCN (LLMN) · ICCCI'],['2024','IEEE GLOBECOM · IEEE ICC · SoICT']];
+ return group(names()[7],ul([`${t('Editor','Biên tập viên')} · <em>IEEE Communications Letters</em>`,t('Senior Member, IEEE','Thành viên cấp cao IEEE')]),`<a href="#awards">${names()[5]}</a>`)+
+ group(t('Technical track chair','Trưởng phân ban chuyên môn'),ul(chairs.map(([y,c,topic])=>`<b>${c} ${y}</b> · ${topic}`)))+
+ group(t('Technical program committee member','Thành viên ban chương trình kỹ thuật'),ul(committees.map(([y,c])=>`<b>${y}</b> · ${c}`)))
 }
 function awards(){
- return group(names()[5],honors())+
- group(t('Professional service','Hoạt động học thuật'),row(t('Editor','Biên tập viên'),'IEEE Communications Letters','<p>Exemplary Editor 2025 · Exemplary Reviewer 2023</p>')+row(t('Track chair','Trưởng phân ban'),'ATC 2024–2025 · SoICT 2025 · RIVF 2025')+row('TPC','ACIIDS 2026 · IEEE GLOBECOM 2024–2025 · IEEE ICC 2024 · ISCIT 2025 · LCN 2025 · ICCCI 2025 · SoICT 2024'))+
+ const years=['2025','2024','2023'];
+ const photos=db.photos.map(([src,caption],i)=>`<button type="button" class="photo" data-fig="${i}"><img loading="lazy" src="${src}" alt="${caption}"><span>${escapeText(caption)}</span></button>`);
+ return group(names()[5],honors()+`<p>${t('Doctoral scholarship','Học bổng tiến sĩ')} · ${t('Full scholarship, Kyung Hee University','Học bổng toàn phần tại Đại học Kyung Hee')}</p>`,`<a href="#service">${names()[7]} →</a>`)+
  group(t('In the press','Báo chí'),list(['VietNamNet · Quả cầu vàng 2020','VietNamNet · Đề tài cấp quốc gia tại Hàn Quốc','Tiền Phong · Ba bằng sáng chế tại Hàn Quốc'].map((s,i)=>link(db.urls[6+i],s))))+
- group(t('Conference gallery','Hình ảnh hội nghị'),'<div class="grid">'+db.photos.map(([src,caption])=>`<a href="${src}" target="_blank" rel="noopener"><img loading="lazy" src="${src}" alt="${caption}">${caption}</a>`).join('')+'</div>',link(old+'photos',t('Original gallery','Album gốc')))
+ group(t('Conference gallery','Hình ảnh hội nghị'),years.map(y=>`<h3 class="galleryYear">${y}</h3><div class="grid">${photos.filter((_,i)=>db.photos[i][1].includes(y)).join('')}</div>`).join(''),link(old+'photos',t('Original gallery','Album gốc')))
 }
+const viewer=$('dialog');
+let photoIndex=-1;
+function changePhoto(delta){
+ photoIndex=(photoIndex+delta+db.photos.length)%db.photos.length;
+ const [src,caption]=db.photos[photoIndex];
+ viewer.querySelector('img').src=src;viewer.querySelector('img').alt=caption;
+ $('#caption').textContent=(photoIndex+1)+' / '+db.photos.length+' · '+caption
+}
+function showFigure(b){
+ const photo=b.classList.contains('photo');
+ $('#galleryControls').hidden=!photo;
+ $('#close').textContent=t('Close ×','Đóng ×');
+ $('#prev').setAttribute('aria-label',t('Previous photo','Ảnh trước'));
+ $('#next').setAttribute('aria-label',t('Next photo','Ảnh sau'));
+ if(photo){photoIndex=Number(b.dataset.fig);changePhoto(0)}
+ else{photoIndex=-1;const img=b.querySelector('img');viewer.querySelector('img').src=img.src;viewer.querySelector('img').alt=img.alt;$('#caption').textContent=img.alt}
+ viewer.showModal()
+}
+$('#prev').onclick=()=>changePhoto(-1);
+$('#next').onclick=()=>changePhoto(1);
+$('#close').onclick=()=>viewer.close();
+viewer.onkeydown=e=>{if(photoIndex>=0&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();changePhoto(e.key==='ArrowRight'?1:-1)}};
+
 function sidebar(){
  const symbols=['M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13ZM12 6a3 3 0 1 0 .01 0','M2 21h20M4 18V9h16v9M2 7l10-5 10 5H2M9 10v8m6-8v8','M2 5h20v14H2zM2 5l10 8L22 5','M2 9l10-6 10 6-10 6zM6 12v5q6 5 12 0v-5M22 9v8','M12 1a11 11 0 1 0 .01 0M7 11v6m0-10v1m4 0v9h2a4.5 4.5 0 0 0 0-9z','M4 3l7 3v15l-7-3zM13 6l7-3v15l-7 3z','M3 19V9m6 10V4m6 15v-7m6 7V7','M4 20L19 5M7 5h12v12','M8 5l-7 7 7 7M16 5l7 7-7 7M14 3l-4 18','M5 2h9l5 5v15H5zM14 2v6h5M8 12h8m-8 4h7'];
  $('#person').innerHTML=`<strong>${nameText()}</strong>${lecturer()} · IEEE Senior Member<p class="interest">${t('Wireless communications, AI and computer vision','Truyền thông vô tuyến, AI và thị giác máy tính')}</p>`;
@@ -180,10 +275,15 @@ function render(){
  closeMenus();sidebar();
  $('#brand').textContent=nameText();
  $('#menu').setAttribute('aria-label',t('Navigation','Danh mục'));
- $('nav').innerHTML=[3,1,2,4,5].map(k=>`<a href="#${pages[k]}" ${k===i?'aria-current="page"':''}>${labels[k]}</a>`).join('')+link(db.urls[0],'CV');
+ $('nav').innerHTML=[6,3,1,2,4,5,7].map(k=>`<a href="#${pages[k]}" ${k===i?'aria-current="page"':''}>${labels[k]}</a>`).join('')+link(db.urls[0],'CV');
  $('#language').textContent=t('Tiếng Việt','English');
- $('main').innerHTML=[home,research,publications,lab,teaching,awards][i]();
- if(i===2)initPubs();if(i===3)initLab();
+ $('main').innerHTML=[home,research,publications,lab,teaching,awards,bio,service][i]();
+ if(i===2)initPubs();if(i===3)initLab();if(i===4)initTeaching();
+ if(i===6)$('#copyBio').onclick=async()=>{
+ const el=$('#bioText');
+ try{await navigator.clipboard.writeText(el.innerText);$('#copyBio').textContent=t('Copied','Đã sao chép')}
+ catch{const r=document.createRange();r.selectNodeContents(el);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r);$('#copyBio').textContent=t('Text selected. Use Copy.','Đã chọn văn bản. Hãy dùng lệnh sao chép.')}
+ };
  const anchor=i===0&&document.getElementById(hash);
  if(anchor&&$('main').contains(anchor))anchor.scrollIntoView();else scrollTo(0,0)
 }
@@ -195,8 +295,6 @@ $('nav').onclick=closeMenus;
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenus()});
 $('main').addEventListener('click',event=>{
  const b=event.target.closest('[data-fig]');if(!b)return;
- const viewer=$('dialog');viewer.querySelector('img').src=b.querySelector('img').src;
- viewer.querySelector('img').alt=b.querySelector('img').alt;viewer.querySelector('button').textContent=t('Close ×','Đóng ×');viewer.showModal()
+ showFigure(b)
 });
-$('dialog button').onclick=()=>$('dialog').close();
-window.onhashchange=render;render();
+window.onhashchange=()=>{if(viewer.open)viewer.close();render()};render();

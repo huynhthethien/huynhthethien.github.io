@@ -15,3 +15,10 @@ Website song ngữ dùng HTML, CSS và JavaScript thuần. Mở index.html trự
 - Dùng #publications?mode=selected để mở bài tiêu biểu và #publications?area=0 để mở nhóm phổ và radar. Tệp trích dẫn văn bản gồm toàn bộ kết quả đang lọc. Năm căn cứ vào số báo, có cả số tháng 2 năm 2027.
 - Đối chiếu dữ liệu từ các trang publication, imac-lab, research và teaching trên https://sites.google.com/site/thienhuynhthe/. Ba mục REV-JEC bổ sung có DOI 10.21553/rev-jec.451, 10.21553/rev-jec.428, 10.21553/rev-jec.380. Thứ tự tác giả CoDeX-Net theo trang đầu bản PDF của tạp chí.
 - Khi kiểm tra bản mới, mở mục nghiên cứu, phóng to ảnh, chuyển sang danh mục đã lọc, tìm tên tác giả, xuất trích dẫn, tra cứu thành viên rồi đổi ngôn ngữ. Kiểm tra cả màn hình nhỏ.
+
+## Hồ sơ, học liệu và hoạt động
+
+- Đường dẫn #bio mở tiểu sử hai ngôn ngữ. #service mở vai trò biên tập, trưởng phân ban và thành viên ban chương trình. Không ghi năm bắt đầu biên tập vì hai mốc trên trang nguồn khác nhau.
+- Trong app.js, courses lưu mã nội bộ, tên tiếng Anh và tiếng Việt, các chỉ số học kỳ, chủ đề, câu hỏi và đáp án. Các cặp song ngữ đặt tiếng Anh trước. Thứ tự học kỳ trong terms() bắt đầu từ học kỳ 2 năm học 2024–2025 và lùi đến học kỳ 1 năm học 2022–2023. Khi mở rộng dữ liệu cần giữ các chỉ số cũ ổn định.
+- Ví dụ #teaching?course=image mở học phần Xử lý ảnh số. #teaching?term=0 lọc học kỳ 2 năm học 2024–2025. Các bài tự luyện được biên soạn riêng cho website. Mẫu luận văn, thư mục môn học và đồ án tiếp tục dùng liên kết có trên Google Sites.
+- Album dùng photos trong data.js. Khi bổ sung năm mới, cập nhật danh sách years ở awards(). Mở ảnh, dùng các phím mũi tên để chuyển và Escape để đóng.

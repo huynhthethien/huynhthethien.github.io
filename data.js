@@ -326,12 +326,16 @@ const db = {
       "Best Paper Award - ATC 2024"
     ],
     [
-      "photos/4.jpg",
-      "Best Paper Award - ATC 2023"
+      "photos/5.jpg",
+      "ATC 2024 – Ho Chi Minh City"
     ],
     [
       "photos/6.jpg",
       "GTSD 2024 - Ho Chi Minh City"
+    ],
+    [
+      "photos/4.jpg",
+      "Best Paper Award - ATC 2023"
     ],
     [
       "photos/7.jpg",
