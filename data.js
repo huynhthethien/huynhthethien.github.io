@@ -400,7 +400,7 @@ const db = {
       "type": 0,
       "year": "2026",
       "title": "Pinching-Antenna Systems for Joint Communication, Sensing, and Physical-Layer Security: Principles, Design, and Challenges",
-      "authors": "Hang-Uyen Vo-Thi, Dang Van Huynh, Son Nguyen-Ngoc, Thien Huynh-The, Nguyen Cong Lượng, Tan Do-Duy",
+      "authors": "Hang-Uyen Vo-Thi, Dang Van Huynh, Son Nguyen-Ngoc, Thien Huynh-The, Nguyen Cong Luong, Tan Do-Duy",
       "venue": "IEEE Internet of Things Journal (Early Access), 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11844584"
