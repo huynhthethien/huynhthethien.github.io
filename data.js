@@ -391,7 +391,7 @@ const db = {
       "authors": "Dung Hoang-Ngoc, Thien Huynh-The",
       "venue": "IEEE Transactions on Vehicular Technology (Early Access), 2026.",
       "links": [
-        "https://ieeexplore.ieee.org/document/11716177"
+        "https://ieeexplore.ieee.org/document/11854440"
       ],
       "id": "ht001",
       "area": 0,
@@ -3587,13 +3587,14 @@ const db = {
       "area": 0,
       "id": "rev428",
       "links": [
-        "https://doi.org/10.21553/rev-jec.428"
+        "https://www.rev-jec.org/index.php/rev-jec/article/view/428"
       ],
       "doi": "10.21553/rev-jec.428",
       "outlet": "REV Journal on Electronics and Communications",
       "volume": "16",
       "number": "1",
-      "pages": "12-23"
+      "pages": "12-23",
+      "preferPublisher": true
     },
     {
       "type": 0,

@@ -102,3 +102,15 @@ dialog img{height:70vh}
 .bib .links{margin:6px 0}
 .bib button{font-size:1.06em}
 .status button{white-space:normal}
+
+#skip{position:fixed;top:0;left:12px;background:white;padding:10px 14px;z-index:10;transform:translateY(-110%)}
+#skip:focus{transform:none}
+:focus-visible{outline:3px solid #155973;outline-offset:3px}
+main:focus{outline:none}
+.heading h1{font-size:1.75em;margin:0;padding-bottom:.4em}
+:is(a,button,summary,input,select){scroll-margin-top:6px}
+#social a{min-height:24px}
+@media(max-width:900px){#menu,#language,#follow,.plain,summary{min-height:32px}nav.open a{min-height:28px}}
+@media print{header,#skip,footer,button,.filters,dialog{display:none!important}.layout{display:block;padding:0}aside{position:static;max-height:none}aside img{width:90px;height:90px}#social{display:none}.row,.member,figure{break-inside:avoid}body{font-size:11pt}}
+
+.row h2,.practice{font-size:1.04em;padding:0}.practice{margin:18px 0 10px}.row .links a{min-width:0;overflow-wrap:anywhere}

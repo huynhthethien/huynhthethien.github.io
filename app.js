@@ -5,9 +5,9 @@ const t=(en,v)=>vi?v:en;
 const escapeText=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 function link(u,label,cls=''){return `<a class="ext ${cls}" target="_blank" rel="noopener" href="${escapeText(u)}">${label}</a>`}
 const group=(title,body,more='')=>`<section class="wrap"><div class="heading"><h2>${title}</h2>${more}</div>${body}</section>`;
-const row=(tag,title,body='')=>`<div class="row"><div class="tag">${tag}</div><div><h3>${title}</h3>${body}</div></div>`;
+const row=(tag,title,body='',tagName='h3')=>`<div class="row"><div class="tag">${tag}</div><div><${tagName}>${title}</${tagName}>${body}</div></div>`;
 const list=items=>'<div class="list">'+items.join('')+'</div>';
-const old='https://sites.google.com/site/thienhuynhthe/';
+
 const git='https://github.com/ThienHuynhThe';
 const school=()=>t('Ho Chi Minh City University of Technology and Engineering','Trường Đại học Công nghệ Kỹ thuật TP. Hồ Chí Minh');
 const types=()=>t(['Journal','Conference','Patent'],['Tạp chí','Hội nghị','Bằng sáng chế']);
@@ -16,17 +16,17 @@ const areas=()=>t(['Spectrum sensing & radar','Signal processing & channel estim
 const selected=['ht001','ht025','ht012','ht023','ht098','ht100','ht110','ht136'];
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('đ','d').replace(/[^\p{L}\d]+/gu,' ').trim();
 const citation=p=>p.authors+', “'+p.title+',” '+p.venue;
-const source=p=>p.links.find(u=>!u.includes('drive.google')&&!u.includes('github.com'));
+const source=p=>p.doi&&!p.preferPublisher?'https://doi.org/'+p.doi:p.links.find(u=>!u.includes('drive.google')&&!u.includes('github.com'));
 function compact(p){
  return `<li>${source(p)?link(source(p),escapeText(p.title)):escapeText(p.title)} <small>· ${p.year}</small></li>`
 }
 function paper(p){
- const links=p.links.map(u=>link(u,u.includes('github')?t('Code','Mã nguồn'):u.includes('drive.google')?t('Slides','Trình chiếu'):t('Publisher','Nhà xuất bản'))).join('');
+ const links=p.links.filter(u=>!p.doi||p.preferPublisher||u.includes('github.com')||u.includes('drive.google')).map(u=>link(u,u.includes('github')?t('Code','Mã nguồn'):u.includes('drive.google')?t('Slides','Trình chiếu'):t('Publisher','Nhà xuất bản'))).join('');
  const title=escapeText(p.title);
  const bib='<details class="bib"><summary>BibTeX</summary><pre>'+escapeText(bibEntry(p))+'</pre><div class="links"><button class="plain" data-bib="'+p.id+'">'+t('Copy BibTeX','Sao chép BibTeX')+'</button><button class="plain" data-save="'+p.id+'">'+t('Download .bib','Tải .bib')+'</button></div></details>';
- const doi=p.doi?link('https://doi.org/'+p.doi,'DOI'):'';
+ const doi=p.doi&&!p.preferPublisher?link('https://doi.org/'+p.doi,'DOI · '+p.doi):'';
 
- return row(`${p.year} · ${types()[p.type]} · ${areas()[p.area]}`,title,`<p>${escapeText(p.authors).replace(/Thien Huynh[- ]The|Huynh-The Thien/gi,'<strong>$&</strong>')}</p><p><em>${escapeText(p.venue)}</em></p><div class="links">${doi}${p.links.length===1&&p.links[0].includes("doi.org/")?"":links}<button class="plain" data-copy="${p.id}">${t('Copy citation','Sao chép trích dẫn')}</button></div>${bib}`)
+ return row(`${p.year}${Number(p.year)>new Date().getFullYear()?t(' (issue year)',' (năm của số báo)'):''} · ${types()[p.type]} · ${areas()[p.area]}`,title,`<p>${escapeText(p.authors).replace(/Thien Huynh[- ]The|Huynh-The Thien/gi,'<strong>$&</strong>')}</p><p><em>${escapeText(p.venue)}</em></p><div class="links">${doi}${p.links.length===1&&p.links[0].includes("doi.org/")?"":links}<button class="plain" data-copy="${p.id}">${t('Copy citation','Sao chép trích dẫn')}</button></div>${bib}`,'h2')
 }
 let q='',year='',kind='',area='',limit=12,mode='',order='recent',matches=[];
 const count=typ=>db.papers.filter(p=>p.type===typ).length;
@@ -47,7 +47,7 @@ function filter(){
  matches=db.papers.filter(p=>(kind===''||+kind===p.type)&&(!year||year===p.year)&&(area===''||+area===p.area)&&(!mode||(mode==='selected'?selected.includes(p.id):p.links.some(u=>u.includes('github.com'))))&&words.every(w=>norm(citation(p)+' '+p.year+' '+(p.doi||'')).includes(w)));
  matches.sort((a,b)=>order==='az'?a.title.localeCompare(b.title):order==='old'?a.year-b.year:b.year-a.year);
  $('#results').innerHTML=`<div class="status"><span aria-live="polite">${matches.length} ${t('results','kết quả')}</span>${matches.length?'<button class="plain" id="exportBib">'+t('Export results (.bib)','Xuất kết quả (.bib)')+'</button><button class="plain" id="export">'+t('Download citations (.txt)','Tải trích dẫn (.txt)')+'</button>':t('Try another keyword or reset filters.','Thử từ khóa khác hoặc đặt lại bộ lọc.')}</div>`+matches.slice(0,limit).map(paper).join('')+(matches.length>limit?`<br><button id="more">${t('Show more','Xem thêm')} ↓</button>`:'');
- if($('#more'))$('#more').onclick=()=>{limit+=20;filter()};
+ if($('#more'))$('#more').onclick=()=>{const offset=limit;limit+=20;filter();const next=document.querySelectorAll('#results .row')[offset];if(next){next.tabIndex=-1;next.focus()}};
  if($('#exportBib'))$('#exportBib').onclick=()=>downloadBib(matches,'ThienHuynhThe');
  if($('#export'))$('#export').onclick=()=>{
  const a=document.createElement('a');a.download='HuynhThe-publications.txt';a.href=URL.createObjectURL(new Blob([matches.map(p=>citation(p)+(source(p)?'\n'+source(p):'')).join('\n\n')],{type:'text/plain;charset=utf-8'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
@@ -88,11 +88,11 @@ function lab(){
  const topics=t(['Channel estimation with deep learning','Signal classification and spectrum sensing','Video processing and object detection','Wireless communications and networking','Signal processing, spectrum sensing and deep learning','Intrusion detection and spectrum sensing','Spectrum sensing with deep learning','Road scene segmentation from 3D LiDAR','Intrusion detection and remote sensing','Indoor positioning','Semantic segmentation of aerial LiDAR','Identification of 5G signals','Object detection in LiDAR point clouds','Semantic segmentation of LiDAR point clouds'],['Ước lượng kênh bằng học sâu','Phân loại tín hiệu và cảm biến phổ','Xử lý video và phát hiện vật thể','Truyền thông và mạng vô tuyến','Xử lý tín hiệu, cảm biến phổ và học sâu','Phát hiện xâm nhập và cảm biến phổ','Cảm biến phổ bằng học sâu','Phân đoạn cảnh giao thông từ LiDAR 3D','Phát hiện xâm nhập và viễn thám','Định vị trong nhà','Phân đoạn ngữ nghĩa dữ liệu LiDAR trên không','Nhận dạng tín hiệu 5G','Phát hiện vật thể trong đám mây điểm LiDAR','Phân đoạn ngữ nghĩa đám mây điểm LiDAR']);
  function member(m){
  const initials=m.name.replace(/\(.*?\) /,'').split(' ').map(w=>w[0]).slice(-2).join('');
- return `<article class="member">${m.photo?`<img loading="lazy" src="${m.photo}" alt="${m.name}">`:`<span class="initial">${initials}</span>`}<div><h3>${m.name}</h3><small>${majors[m.major]} · ${m.year}</small>${m.topic===null?'':`<p>${topics[m.topic]}</p>`}
+ return `<article class="member">${m.photo?`<img loading="lazy" src="${m.photo}" alt="">`:`<span class="initial" aria-hidden="true">${initials}</span>`}<div><h3>${m.name}</h3><small>${majors[m.major]} · ${m.year}</small>${m.topic===null?'':`<p>${topics[m.topic]}</p>`}
  ${m.papers.length?`<details><summary>${t('Publications','Công bố')} (${m.papers.length})</summary><ul>${m.papers.map(id=>compact(byId(id))).join('')}</ul></details>`:''}
  ${m.thesis?`<details><summary>${t('Thesis and materials','Đồ án và tài liệu')}</summary><p>${m.thesis[0]}</p><div class="links">${m.thesis.slice(1).map((url,j)=>link(url,['PDF','LaTeX',t('Slides','Trình chiếu')].slice(4-m.thesis.length)[j])).join('')}</div></details>`:''}</div></article>`
  }
- return group('IMAC Lab','<h3>Intelligent Multimedia &amp; Advanced Computing Lab</h3><p>'+t('Our students work on wireless signals, computer vision and learning from multimedia data. Expand a profile to find associated publications and thesis materials.','Nhóm nghiên cứu tín hiệu vô tuyến, thị giác máy tính và học máy trên dữ liệu đa phương tiện. Mở từng mục trong hồ sơ để xem công bố và tài liệu đồ án.')+'</p>'+`<input id="memberQuery" type="search" aria-label="${t('Find a member','Tìm thành viên')}" placeholder="${t('Find a member or topic','Tìm thành viên hoặc chủ đề')}"><span id="memberTotal" aria-live="polite"></span>`,link(old+'imac-lab',t('Lab archive','Tư liệu nhóm')))+groups.map((g,k)=>group(g,db.people.filter(m=>m.group===k).map(member).join(''))).join('')
+ return group('IMAC Lab','<p><strong>Intelligent Multimedia &amp; Advanced Computing Lab</strong></p><p>'+t('Our students work on wireless signals, computer vision and learning from multimedia data. Expand a profile to find associated publications and thesis materials.','Nhóm nghiên cứu tín hiệu vô tuyến, thị giác máy tính và học máy trên dữ liệu đa phương tiện. Mở từng mục trong hồ sơ để xem công bố và tài liệu đồ án.')+'</p>'+`<input id="memberQuery" type="search" aria-label="${t('Find a member','Tìm thành viên')}" placeholder="${t('Find a member or topic','Tìm thành viên hoặc chủ đề')}"><span id="memberTotal" aria-live="polite"></span>`)+groups.map((g,k)=>group(g,db.people.filter(m=>m.group===k).map(member).join(''))).join('')
 }
 function initLab(){
  const search=$('#memberQuery');
@@ -115,7 +115,7 @@ function research(){
  ['2024','T2024-150','Urban image segmentation for remote sensing','Phân đoạn ảnh đô thị trong viễn thám'],
  ['2024','T2024-114','Spectrum sensing for 5G and LTE classification','Cảm biến phổ để phân loại tín hiệu 5G và LTE'],
  ['2023','T2023-61','Waveform classification for integrated radar and communications','Phân loại dạng sóng trong hệ thống tích hợp radar và thông tin']];
- return group(names()[1],topics(),link(old+'research',t('Research archive','Tư liệu nghiên cứu')))+group(t('Funded projects','Đề tài được tài trợ'),projects.map(([d,id,en,v])=>row(d,t(en,v),'<p>'+id+'</p>')).join(''))+
+ return group(names()[1],topics())+group(t('Funded projects','Đề tài được tài trợ'),projects.map(([d,id,en,v])=>row(d,t(en,v),'<p>'+id+'</p>')).join(''))+
  group(t('Demos','Video minh họa'),list([link('https://drive.google.com/file/d/1KQ8Qz0WxRIYxYfOUEFXQ7Tgrj0Vv-1Mm/view',t('A virtual classroom','Lớp học ảo')),link('https://drive.google.com/file/d/1rPKH4863Z-pNuggbdYKxsdWmEyh3Ftve/view',t('Controlling IoT devices in VR','Điều khiển thiết bị IoT bằng kính thực tế ảo'))]))
 }
 const courses=[
@@ -139,9 +139,9 @@ function teaching(){
  if(key in area)refs.push(`<a href="#publications?area=${area[key]}">${t('Related reading','Bài báo liên quan')}</a>`);
  return `<details class="course" data-key="${key}"><summary>${t(en,v)}</summary><div class="coursebody"><small>${sem.map(j=>terms()[j]).join(' / ')}</small>
  ${refs.length?'<div class="links">'+refs.join('')+'</div>':''}
- <h3>${t('Practice','Tự luyện')} · ${t(...topic)}</h3><p>${t(...question)}</p><details><summary>${t('Show solution','Xem lời giải')}</summary><p>${t(...answer)}</p></details></div></details>`
+ <h2 class="practice">${t('Practice','Tự luyện')} · ${t(...topic)}</h2><p>${t(...question)}</p><details><summary>${t('Show solution','Xem lời giải')}</summary><p>${t(...answer)}</p></details></div></details>`
  }).join('');
- return group(names()[4],`<p>${t('Course archive for 2022–2025. Open a course to see its teaching history, a practice question and a worked answer.','Danh mục học phần giai đoạn 2022–2025. Mở từng học phần để xem các học kỳ đã dạy, bài tự luyện và lời giải.')}</p><div class="filters"><input type="search" id="courseSearch" placeholder="${label}" aria-label="${label}"><select id="term" aria-label="${term}">${options(terms(),term)}</select><button id="clearCourses" class="plain">${t('Reset','Đặt lại')}</button></div><p id="courseCount" role="status"></p>${courseList}`,link(old+'teaching',t('Original archive','Trang học liệu gốc')))+
+ return group(names()[4],`<p>${t('Course archive for 2022–2025. Open a course to see its teaching history, a practice question and a worked answer.','Danh mục học phần giai đoạn 2022–2025. Mở từng học phần để xem các học kỳ đã dạy, bài tự luyện và lời giải.')}</p><div class="filters"><input type="search" id="courseSearch" placeholder="${label}" aria-label="${label}"><select id="term" aria-label="${term}">${options(terms(),term)}</select><button id="clearCourses" class="plain">${t('Reset','Đặt lại')}</button></div><p id="courseCount" role="status"></p>${courseList}`)+
  group(t('Thesis templates and tools','Mẫu đồ án và công cụ'),list([t('LaTeX · Undergraduate projects and theses','LaTeX · Đồ án và khóa luận tốt nghiệp'),t('LaTeX · Master’s thesis','LaTeX · Luận văn thạc sĩ'),t('Overleaf setup guide','Hướng dẫn sử dụng Overleaf')].map((s,i)=>link(db.resources[i+3],s))))+
  group(t('Selected graduation projects','Đồ án tốt nghiệp tiêu biểu'),list(db.theses.map(([n,u])=>link(u,n.replace(' [link]','')))))
 }
@@ -216,7 +216,7 @@ function bio(){
  ['2014–2018','Mining Minds Core Technology Exploiting Personal Big Data','Ministry of Trade, Industry & Energy'],
  ['2013–2020','SW Research Institute for Global and Creative Human Resource Incubation','NRF Korea · Brain Korea 21 PLUS']];
  return group(names()[6],`<div id="bioText"><p>${intro}</p><p>${career}</p></div><button id="copyBio" class="plain">${t('Copy biography','Sao chép tiểu sử')}</button>`,link(db.urls[0],t('View CV','Xem CV')))+
- group(t('Research projects in South Korea','Các đề tài tại Hàn Quốc'),ul(projects.map(([years,title,org])=>`<strong>${years}</strong> · ${escapeText(title)}<br><small>${escapeText(org)}</small>`)),link(old+'education-and-work',t('Project history','Hồ sơ đề tài')))+
+ group(t('Research projects in South Korea','Các đề tài tại Hàn Quốc'),ul(projects.map(([years,title,org])=>`<strong>${years}</strong> · ${escapeText(title)}<br><small>${escapeText(org)}</small>`)))+
  group(t('Academic profile','Hồ sơ học thuật'),ul([`<a href="#education">${t('Education','Đào tạo')}</a> · <a href="#experience">${t('Experience','Công tác')}</a>`,`<a href="#research">${t('Research projects in Vietnam','Đề tài tại Việt Nam')}</a> · <a href="#service">${names()[7]}</a>`,`<a href="#contact">${t('Contact information','Thông tin liên hệ')}</a>`]))
 }
 function service(){
@@ -231,10 +231,14 @@ function service(){
 }
 function awards(){
  const years=['2025','2024','2023'];
- const photos=db.photos.map(([src,caption],i)=>`<button type="button" class="photo" data-fig="${i}"><img loading="lazy" src="${src}" alt="${caption}"><span>${escapeText(caption)}</span></button>`);
+ const photos=db.photos.map(([src,caption],i)=>`<button type="button" class="photo" data-fig="${i}"><img loading="lazy" src="${src}" alt=""><span>${escapeText(caption)}</span></button>`);
  return group(names()[5],honors()+`<p>${t('Doctoral scholarship','Học bổng tiến sĩ')} · ${t('Full scholarship, Kyung Hee University','Học bổng toàn phần tại Đại học Kyung Hee')}</p>`,`<a href="#service">${names()[7]} →</a>`)+
  group(t('In the press','Báo chí'),list(['VietNamNet · Quả cầu vàng 2020','VietNamNet · Đề tài cấp quốc gia tại Hàn Quốc','Tiền Phong · Ba bằng sáng chế tại Hàn Quốc'].map((s,i)=>link(db.urls[6+i],s))))+
- group(t('Conference gallery','Hình ảnh hội nghị'),years.map(y=>`<h3 class="galleryYear">${y}</h3><div class="grid">${photos.filter((_,i)=>db.photos[i][1].includes(y)).join('')}</div>`).join(''),link(old+'photos',t('Original gallery','Album gốc')))
+ group(t('Conference gallery','Hình ảnh hội nghị'),years.map(y=>`<h3 class="galleryYear">${y}</h3><div class="grid">${photos.filter((_,i)=>db.photos[i][1].includes(y)).join('')}</div>`).join(''))
+}
+function pageBody(i){
+ const body=[home,research,publications,lab,teaching,awards,bio,service][i]();
+ return i?body.replace('<h2>', '<h1>').replace('</h2>', '</h1>'):body
 }
 const viewer=$('dialog');
 let photoIndex=-1;
@@ -287,7 +291,14 @@ function render(){
  $('#menu').setAttribute('aria-label',t('Navigation','Danh mục'));
  $('nav').innerHTML=[6,3,1,2,4,5,7].map(k=>`<a href="${online?pages[k]+'/':'#'+pages[k]}" ${k===i?'aria-current="page"':''}>${labels[k]}</a>`).join('')+link(db.urls[0],'CV');
  $('#language').textContent=t('Tiếng Việt','English');
- $('main').innerHTML=[home,research,publications,lab,teaching,awards,bio,service][i]();
+ $('main').innerHTML=pageBody(i);
+ $('#skip').textContent=t('Skip to content','Đến nội dung chính');
+ $('#skip').onclick=e=>{e.preventDefault();$('main').focus();$('main').scrollIntoView()};
+ $('#language').lang=t('vi','en');
+ if(online)for(const a of document.querySelectorAll('main a[href^="#"]')){
+  const k=a.getAttribute('href').slice(1).split('?')[0];
+  if(pages.includes(k))a.href=k==='home'?'./':k+'/'+(a.hash.includes('?')?a.hash:'')
+ }
  if(i===2)initPubs();if(i===3)initLab();if(i===4)initTeaching();
  if(i===6)$('#copyBio').onclick=async()=>{
  const el=$('#bioText');
@@ -297,12 +308,27 @@ function render(){
  const anchor=i===0&&document.getElementById(hash);
  if(anchor&&$('main').contains(anchor))anchor.scrollIntoView();else scrollTo(0,0)
 }
-$('#language').onclick=()=>{vi=!vi;try{localStorage.lang=t('en','vi')}catch{}render()};
+$('#language').onclick=()=>{
+ const state=[...document.querySelectorAll('main details')].map(el=>el.open);
+ const search=$('#memberQuery')?.value;
+ const top=scrollY,shown=limit;
+ vi=!vi;try{localStorage.lang=t('en','vi')}catch{}render();
+ if($('#results')&&shown>12){limit=shown;filter()}
+ if(search&&$('#memberQuery')){$('#memberQuery').value=search;$('#memberQuery').oninput()}
+ document.querySelectorAll('main details').forEach((el,i)=>{if(state[i]!==undefined)el.open=state[i]});
+ scrollTo(0,top)
+};
 for(const [id,target] of [['menu','nav'],['follow','social']]){
- $('#'+id).onclick=()=>{const open=!$('#'+target).classList.contains('open');closeMenus();$('#'+target).classList.toggle('open',open);$('#'+id).setAttribute('aria-expanded',open)}
+ $('#'+id).onclick=()=>{const open=!$('#'+target).classList.contains('open');closeMenus();$('#'+target).classList.toggle('open',open);$('#'+id).setAttribute('aria-expanded',open);if(open)$('#'+target).querySelector('a')?.focus()}
 }
 $('nav').onclick=closeMenus;
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenus()});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&!viewer.open){
+ const active=$('#menu').getAttribute('aria-expanded')==='true'?$('#menu'):$('#follow').getAttribute('aria-expanded')==='true'?$('#follow'):null;
+ closeMenus();active?.focus()
+ }
+});
+document.addEventListener('click',e=>{if(!e.target.closest('header,aside'))closeMenus()});
 $('main').addEventListener('click',event=>{
  const b=event.target.closest('[data-fig]');if(!b)return;
  showFigure(b)

@@ -1,12 +1,12 @@
 # Quản trị website Thien Huynh-The · HCM-UTE
 
-Website song ngữ trên GitHub Pages. Bản V5 dùng HTML tĩnh cho 8 trang, JavaScript cho tiếng Việt, tìm kiếm và tải trích dẫn. Không cần cài thư viện npm. Chỉ cần Node.js khi cập nhật nội dung. Các trang đã dựng sẵn trong gói ZIP.
+Website song ngữ trên GitHub Pages. Bản V6 dùng HTML tĩnh cho 8 trang, JavaScript cho tiếng Việt, tìm kiếm và tải trích dẫn. Không cần cài thư viện npm. Chỉ cần Node.js khi cập nhật nội dung. Các trang đã dựng sẵn trong gói ZIP.
 
 ## 1. Quy trình cập nhật
 
 1. Làm việc trên nhánh redesign/bilingual hoặc tạo nhánh riêng từ phiên bản đã duyệt. Tránh sửa trực tiếp main.
 2. Sửa nguồn theo bảng bên dưới. Giữ bản gốc của ảnh và bài báo ở nơi riêng. Chỉ đưa tài liệu được phép chia sẻ lên kho công khai.
-3. Tại thư mục gốc, chạy `node scripts/build.mjs`. Nếu có lỗi, sửa dữ liệu được báo rồi chạy lại. Lệnh này tạo lại 8 tệp HTML, publications.bib, robots.txt và sitemap.xml. Bản V5 ban đầu có 204 bản ghi, trong đó 201 bài báo có DOI và 3 bằng sáng chế có số đăng ký.
+3. Tại thư mục gốc, chạy `node scripts/build.mjs`. Nếu có lỗi, sửa dữ liệu được báo rồi chạy lại. Lệnh này tạo lại 8 tệp HTML, publications.bib, robots.txt và sitemap.xml. Bản V6 ban đầu có 204 bản ghi, trong đó 201 bài báo có DOI và 3 bằng sáng chế có số đăng ký.
 4. Chạy `python -m http.server 8000`, mở [trang cục bộ](http://localhost:8000/), kiểm tra tiếng Anh, tiếng Việt, điện thoại và liên kết tới tài liệu. Dừng máy chủ bằng Ctrl+C.
 5. Xem `git status` và `git diff`. Đưa cả nguồn và các tệp được tạo lại vào cùng commit. Chỉ hợp nhất vào main sau khi duyệt. Kho đã có nhánh backup/before-redesign lưu phiên bản trước khi thiết kế lại.
 
@@ -64,3 +64,10 @@ Sao chép một bản ghi cùng loại trong papers. Ví dụ dưới đây là 
 - Bản dựng kiểm tra trùng mã và DOI, kiểu dữ liệu cơ bản, tham chiếu bài báo trong hồ sơ và sự tồn tại của ảnh cục bộ. Cần kiểm tra riêng quyền truy cập Drive và tình trạng URL bên ngoài.
 - Khi đổi tên miền, sửa hằng site trong scripts/build.mjs và baseURL trong app.js, sau đó dựng lại trang. Kiểm tra sitemap.xml sau khi xuất bản.
 - Danh mục gốc lấy từ [Google Sites](https://sites.google.com/site/thienhuynhthe/home). V5 đối chiếu DOI với Crossref và đường dẫn nhà xuất bản. Không tự động ghi đè dữ liệu đã duyệt khi chạy lệnh dựng. CoDeX-Net dùng thứ tự tác giả trên PDF tạp chí. Chưa xác nhận năm bắt đầu làm Editor nên trang chưa ghi mốc này.
+
+## Kiểm định V6
+
+- Mỗi DOI dùng làm liên kết chính đến nhà xuất bản. Mục rev428 giữ DOI theo thông tin trên tạp chí, nhưng dùng đường dẫn trực tiếp trong website và trường URL của BibTeX vì bộ phân giải DOI trả lỗi 404 khi kiểm tra. Chỉ bỏ preferPublisher khi kiểm tra lại thành công.
+- Giữ bí danh about, projects và contact để hỗ trợ các liên kết đã lưu. Kiểm tra 8 địa chỉ trong sitemap cùng với bộ lọc và chế độ di động sau mỗi lần triển khai.
+- Thử phím Tab để tới liên kết bỏ qua menu. Dùng Escape để đóng menu hoặc ảnh, dùng phím mũi tên để chuyển ảnh trong album.
+- Các hình minh họa và hồ sơ được lưu cùng mã nguồn. Tệp CV, mẫu LaTeX, video và đồ án trên Google Drive vẫn cần quyền xem phù hợp. Không đưa tài liệu chưa được phép công khai vào kho.

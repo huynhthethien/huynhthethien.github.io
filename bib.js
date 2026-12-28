@@ -15,7 +15,7 @@ function bibEntry(p){
   fields.howpublished='Republic of Korea, Patent No. '+p.registration;
  }
  if(p.doi)fields.doi=p.doi;
- const url=p.doi?'https://doi.org/'+p.doi:p.links.find(u=>!u.includes('drive.google')&&!u.includes('github.com'));
+ const url=p.doi&&!p.preferPublisher?'https://doi.org/'+p.doi:p.links.find(u=>!u.includes('drive.google')&&!u.includes('github.com'));
  if(url)fields.url=url;
  return '@'+type+'{'+p.id+',\n'+Object.entries(fields).map(([k,v])=>'  '+k+' = {'+v+'}').join(',\n')+'\n}';
 }
