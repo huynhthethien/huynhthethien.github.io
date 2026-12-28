@@ -1,0 +1,2176 @@
+const db = {
+  "people": [
+    [
+      "Truong Ngoc Ha",
+      "2024"
+    ],
+    [
+      "Dang Phuoc Hai Trang",
+      "2024"
+    ],
+    [
+      "Nguyen Duc Hoc",
+      "2024"
+    ],
+    [
+      "Hoang Thi Phuong Anh",
+      "2025"
+    ],
+    [
+      "Ngoc-Dung Hoang",
+      "2023 - 2027"
+    ],
+    [
+      "Hoai-Thuong Truong",
+      "2022 - 2026"
+    ],
+    [
+      "Thanh-Dat Tran",
+      "2022 - 2026"
+    ],
+    [
+      "Phuoc-Long Huynh",
+      "2022 - 2026"
+    ],
+    [
+      "Ngoc-Hoang Mai",
+      "2022 - 2026"
+    ],
+    [
+      "Ham-Thuat Vo",
+      "2023 - 2024"
+    ],
+    [
+      "Huu-Tai Nguyen",
+      "2021 - 2025"
+    ],
+    [
+      "Truong-Thinh Le",
+      "2021 - 2025"
+    ],
+    [
+      "Phuc-Thinh Huynh",
+      "2021 - 2025"
+    ],
+    [
+      "(M. Eng) Duy-Huan Nguyen",
+      "2024 - 2025"
+    ],
+    [
+      "(M. Eng) Quang-Thai Le",
+      "2023 - 2024"
+    ],
+    [
+      "Dat Minh-Tien Nguyen",
+      "2021 - 2025"
+    ],
+    [
+      "Nhat-Tung Nguyen",
+      "2021 - 2025"
+    ],
+    [
+      "Thanh-Lam Mai",
+      "2020 - 2024"
+    ],
+    [
+      "Minh-Khoi Tran",
+      "2020 - 2024"
+    ],
+    [
+      "Gia-Vuong Nguyen",
+      "2020- 2024"
+    ],
+    [
+      "Anh-Kiet Vo",
+      "2020 - 2024"
+    ],
+    [
+      "Quoc-Hung Tran",
+      "2020 - 2024"
+    ]
+  ],
+  "photos": [
+    [
+      "photos/0.png",
+      "Best Paper Award - ATC 2025"
+    ],
+    [
+      "photos/1.jpg",
+      "ICCIES 2025"
+    ],
+    [
+      "photos/2.jpg",
+      "ICCIES 2025"
+    ],
+    [
+      "photos/3.png",
+      "Best Paper Award - ATC 2024"
+    ],
+    [
+      "photos/4.jpg",
+      "Best Paper Award - ATC 2023"
+    ],
+    [
+      "photos/6.jpg",
+      "GTSD 2024 - Ho Chi Minh City"
+    ],
+    [
+      "photos/7.jpg",
+      "Best Paper Award - REV-ECIT 2023"
+    ],
+    [
+      "photos/8.jpg",
+      "SoICT 2023 - Ho Chi Minh City"
+    ]
+  ],
+  "resources": [
+    "https://drive.google.com/drive/folders/1R05yLBVkSLQh8EvHIP7SuaTfav7mzrUB?usp=sharing",
+    "https://www.onlinegdb.com/online_c_compiler",
+    "https://drive.google.com/drive/folders/1vZ-mUa-7SZPbBN8bDheIfg2L94lP1ji0?usp=sharing",
+    "https://drive.google.com/file/d/16SgkQqEn5qPn8-JmvTEpwhjnrGoAzXWt/view?usp=sharing",
+    "https://drive.google.com/file/d/1UzDL2jHoKkhcm49MhTKblznq_MMGh-P5/view?usp=sharing",
+    "https://docs.google.com/document/d/1YukM6Ph3QQnKqv6ZmkC1GPd4CxFCnx0adfN8aDxtiBM/edit?usp=sharing"
+  ],
+  "theses": [
+    [
+      "Cảm biến phổ trong vô tuyến nhận thức thông qua phát triển mô hình học sâu dùng cho phân đoạn tín hiệu LTE– 5G [link]",
+      "https://drive.google.com/file/d/1pnI1Gzkmu7vCA04clWTpUz21sIuO1RJN/view?usp=sharing"
+    ],
+    [
+      "Xây dựng hệ thống quản lý nông nghiệp kết hợp công nghệ MR [link]",
+      "https://drive.google.com/file/d/1o1QEDepPbQEMlgdcxOBVrJJAsAVmNCGP/view?usp=sharing"
+    ],
+    [
+      "Cải tiến mô hình GELAN của YOLOv9 để phát hiện Tassels trong hình ảnh từ UAV [link]",
+      "https://drive.google.com/file/d/16ABrgWG2QTGBX2iB-argMBPNvwcUoQrh/view?usp=sharing"
+    ],
+    [
+      "Hệ thống chữa cháy tích hợp AI [link]",
+      "https://drive.google.com/file/d/100xkV0n5QMZrP9Wu-hIfW2vBwcO4WYXX/view?usp=sharing"
+    ]
+  ],
+  "urls": [
+    "https://drive.google.com/file/d/1bVDb_Pw2yzkDWXj63IQiVxTfyNXbOE96/view?usp=sharing",
+    "https://scholar.google.co.kr/citations?user=_MLGtqEAAAAJ&hl=en",
+    "https://dblp.uni-trier.de/pid/153/6644.html",
+    "https://orcid.org/0000-0002-9172-2935",
+    "https://www.webofscience.com/wos/author/record/X-1291-2018",
+    "https://www.scopus.com/authid/detail.uri?authorId=56024804100",
+    "https://vietnamnet.vn/10-tai-nang-tre-nhan-giai-thuong-qua-cau-vang-nam-2020-696901.html",
+    "https://vietnamnet.vn/tien-si-nguoi-viet-lam-chu-nhiem-de-tai-cap-quoc-gia-cua-han-quoc-696904.html",
+    "https://tienphong.vn/chang-trai-lay-3-bang-sang-che-o-xu-kim-chi-post1406124.tpo"
+  ],
+  "papers": [
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Information Geometry-Based Feature Learning for Edge-Efficient Waveform Classification in ISAC Systems",
+      "authors": "Dung Hoang-Ngoc, Thien Huynh-The",
+      "venue": "IEEE Transactions on Vehicular Technology (Early Access), 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11716177"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Pinching-Antenna Systems for Joint Communication, Sensing, and Physical-Layer Security: Principles, Design, and Challenges",
+      "authors": "Hang-Uyen Vo-Thi, Dang Van Huynh, Son Nguyen-Ngoc, Thien Huynh-The, Nguyen Cong Lượng, Tan Do-Duy",
+      "venue": "IEEE Internet of Things Journal (Early Access), 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11844584"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2027",
+      "title": "Improving Federated-Learning Latency of UAV-based ISAC Systems in URLLC Contexts",
+      "authors": "Luan N. T. Huynh, Thanh-Khiet Bui, Tuan Anh Le, Thien Huynh-The, Thai-Hoc Vu",
+      "venue": "Vehicular Communications, vol. 63, pp. 101102, Feb. 2027.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S2214209626001038"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Group-Aware Masked Token Transmission for Multi-Task Semantic Communications",
+      "authors": "Thuy-An Nguyen, Tran Ngoc Thinh, Toan-Van Nguyen, Thien Huynh-The, Phuong Luu Vo",
+      "venue": "IEEE Communications Letters, vol. 30, pp. 4008-4012, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11812082"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Harmonizing Global Context and Focal Sparsity: A Selective State Space Approach to IRC Waveform Recognition",
+      "authors": "Thien Huynh The, Truong- Thinh Le, Tehong Kim, Taejoon Kim",
+      "venue": "IEEE Internet of Things Journal (Early Access), 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11811996"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "WaFormer: Monotonic Positional Warping for Efficient Signal Waveform Classification in Radar-Communication Systems",
+      "authors": "Thien Huynh-The, Thanh-Dat Tran, Daniel Benevides da Costa, Quoc-Viet Pham",
+      "venue": "IEEE Wireless Communications Letters, vol. 15, pp. 5969-5973, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11743925"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Attentive Synergic Tri-stream Additive Network for 5G-LTE-ASR Spectrum Identification",
+      "authors": "Thien Huynh-The, Phuoc-Long Huynh, Thai-Hoc Vu, Van-Ca Phan, Son Ngoc Truong, Quoc-Viet Pham",
+      "venue": "IEEE Transactions on Vehicular Technology (Early Access), 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11716177"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Deep Spectrum Sensing via Residual One-For-All Group Convolutions and Hierarchical Auxiliary Fusion",
+      "authors": "Thien Huynh-The, Nguyen Cong Luong, Taejoon Kim, Phuc- Thinh Huynh",
+      "venue": "IEEE Wireless Communications Letters, vol. 15, pp. 5597-5601, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11712168"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "DiffRefiner: Uncertainty-Aware Diffusion-Driven Latent Correction for Robust Spectrogram Analysis",
+      "authors": "Hoai-Thuong Truong, Minh- Thanh Le, Quynh- Nhu Thi Tran and Thien Huynh-The",
+      "venue": "IEEE Communications Letters, vol. 30, pp. 3224-3228, Sep. 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11688052"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "FedIPSA: Personalized Federated Learning via Importance-Based Parameter Masking and Selective Alignment",
+      "authors": "Anh-Kiet Vo, Thien Huynh The, Taehong Kim",
+      "venue": "IEEE Internet of Things Journal, vol. 13, no. 21, pp. 51063-51080, 1 Nov.1, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11661321/"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Tackling Spectrum Scarcity by Coordinated Symbiotic Radio in NOMA-based Networks",
+      "authors": "Tien-Tung Nguyen, Thai-Hoc Vu, Thien Huynh-The, Tran Trung Duy, Thuong Le-Tien, Miroslav Voznak",
+      "venue": "IEEE Transactions on Vehicular Technology, vol. 75, no. 11, pp. 28956-28961, Nov. 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11643561"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Pilot-Aware Physics-Guided Transformers for Efficient MIMO Channel Estimation",
+      "authors": "Ngoc-Ha Truong, Thanh-Dat Tran, Son Ngoc Truong, Thien Huynh-The",
+      "venue": "IEEE Wireless Communications Letters, vol. 15, pp. 4628-4632, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11640810"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Agentic AI in Healthcare 5.0: Reference Architecture, Applications, and Challenges",
+      "authors": "Thippa Reddy Gadekallu, Thien Huynh-The, Abdellah Chehri, Sahar Yousif Mohammed, Hadeel M Saleh, Pronaya Bhattacharya Member, IEEE, Dheeraj Kodati, Praveen Kumar Donta, Md Masuduzzaman, Gokul Yenduri, Ahmed M. Abdelmoniem, Kai Fang, Hailin Feng",
+      "venue": "IEEE Internet of Things Journal, vol. 13, no. 19, pp. 44321-44342, 1 Oct.1, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11638083"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Learning Spectral Structures: Efficient Segmentation via Hierarchical Kernel Attention",
+      "authors": "Ngoc-Hoang Mai, Son Ngoc Truong, Daniel Benevides da Costa, Quoc Viet Pham, Thien Huynh-The",
+      "venue": "IEEE Wireless Communications Letters, vol. 15, pp. 3866-3870, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11574716"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "RIS-Based Two-Way Systems: Security-Reliability Trade-Off and Outage-Constrained Max-Min Secrecy Rate",
+      "authors": "Thai-Hoc Vu, Anh Tu-Le, Thien Huynh-The, Miroslav Voznak",
+      "venue": "IEEE Transactions on Vehicular Technology, vol. 75, no. 10, pp. 25449-25454, Oct. 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11568844"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Analysis and Optimization Framework for STAR-RIS-aided Short-Packet Systems with Covert Rate-Splitting Signaling",
+      "authors": "Anh-Tu Le, Thai-Hoc Vu, Thien Huynh-The, and Miroslav Voznak",
+      "venue": "IEEE Transactions on Communications, vol. 74, pp. 10033-10048, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11556331"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Denoise2Seg: A Deep Denoising-Segmentation Model for Interference-Resilient Spectrum Sensing",
+      "authors": "Thien Huynh-The, Ngoc-Hoang Mai, Quoc-Viet Pham, Hai-Trang Phuoc Dang",
+      "venue": "IEEE Wireless Communications Letters, vol. 15, pp. 3119-3123, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11515216"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "RecSpecUNet: A Recycled and Selective Architecture for Efficient Spectrogram Segmentation",
+      "authors": "Thien Huynh-The, Quoc-Viet Pham, Son Ngoc Truong, Van-Ca Phan, and Phuc-Thinh Huynh",
+      "venue": "IEEE Communications Letters,, vol. 30, pp. 1592-1596, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11458685"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Autonomous Algorithm Synthesis via Large Language Models for Multi-Hop Routing in IoT Networks",
+      "authors": "Tran Cong Dao, Nguyen Cong Luong, Xingwang Li, Thien Huynh-The, Dusit Niyato, Dong In Kim",
+      "venue": "IEEE Wireless Communications Letters, vol. 15, pp. 2874-2878, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11449190"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Integration of TinyML and LargeML: A Survey of 6G and Beyond",
+      "authors": "Thai-Hoc Vu, Ngo Hoang Tu, Thien Huynh-The, Miroslav Voznak, Kyungchun Lee, Sunghwan Kim, Quoc-Viet Pham",
+      "venue": "IEEE Internet of Things Journal, vol. 13, no. 10, pp. 20558-20582, 15 May15, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11435111"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "ASTRA-Net: Adaptive Spectro-Temporal Robust Architecture for Spectrum Sensing",
+      "authors": "Phuoc-Long Huynh, Van-Ca Phan, Quoc-Viet Pham, Daniel Benevides da Costa, Thien Huynh-The",
+      "venue": "IEEE Wireless Communications Letters, vol. 15, pp. 1926-1930, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11397655"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Temporal-Frequency-Aware Deep Networks for Efficient Waveform Classification in Integrated Radar-Communication (IRC) Systems",
+      "authors": "Thien Huynh-The, Thanh-Dat Tran, Nguyen Cong Luong, Dusit Niyato",
+      "venue": "IEEE Internet of Things Journal, vol. 13, no. 7, pp. 12613-12624, 1 April1, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11345574"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "A Lightweight-to-Diffusion Framework for Semantic Image Communications",
+      "authors": "Thien Huynh-The, Toan-Van Nguyen, Phuong Luu Vo, Huu-Tai Nguyen",
+      "venue": "ICT Express, vol. 12, no. 1, pp. 175-179, Feb. 2026.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/pii/S2405959525002127"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Federated Learning for Big Data: A Survey on Opportunities",
+      "authors": "Thippa Reddy Gadekallu, Quoc-Viet Pham, Thien Huynh-The, Hailin Feng, Kai Fang, Sharnil Pandya, Madhusanka Liyanage, Wei Wang, Thanh Thi Nguyen",
+      "venue": "Engineering Applications of Artificial Intelligence,, vol. 166, part B, Feb. 2026.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0952197625036462"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Latent Diffusion for Spectrum Sensing of Coexisting Radar and Communication Signals",
+      "authors": "Thien Huynh-The, Phuoc-Long Huynh, Van-Ca Phan, Thai-Hoc Vu, Daniel Benevides da Costa",
+      "venue": "IEEE Wireless Communications Letters,, vol. 15, pp. 1025-1029, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11309760/"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Robust Covertness in Joint Radar and Multicast-Unicast Communication with Non-orthogonal Multiple Access",
+      "authors": "Thai-Hoc Vu, Daniel Benevides da Costa, Thien Huynh-The, Sunghwan Kim",
+      "venue": "IEEE Transactions on Vehicular Technology,, vol. 75, no. 6, pp. 11786-11791, June 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11264353"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "SD-YOLO: A Lightweight and High-Performance Deep Model for Small and Dense Object Detection",
+      "authors": "Phuc-Thinh Huynh, Minh-Thanh Le, Tran Duc Tan, Thien Huynh-The",
+      "venue": "Signal, Image and Video Processing,, vol. 19, article number 1346, Nov. 2025.",
+      "links": [
+        "https://link.springer.com/article/10.1007/s11760-025-04932-9"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "XSNet: Lightweight Object Detection Model Using x-shaped Architecture in Remote Sensing Images",
+      "authors": "Dat Minh-Tien Nguyen, Thien Huynh-The",
+      "venue": "IEEE Geoscience and Remote Sensing Letters,, vol. 22, pp. 1-5, 2025, Art no. 8004005, 2025.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11222125"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Adversarial Training Approach for Signal Identification in 5G-LTE Spectrum Sensing",
+      "authors": "Hai-Trang Phuoc Dang, Huu-Tai Nguyen, Quoc-Viet Pham, Van-Ca Phan, Thien Huynh-The",
+      "venue": "IEEE Wireless Communications Letters,, vol. 15, pp. 390-394, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11222698"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Compact Spectrum Sensing with RPNet+CLRu: Reducing Model Size for 5G-LTE Signal Identification",
+      "authors": "Hai-Trang Phuoc Dang, Huu-Tai Nguyen, Quoc-Viet Pham, Van-Ca Phan, Thien Huynh-The",
+      "venue": "IEEE Transactions on Vehicular Technology,, vol. 75, no. 4, pp. 5819-5830, Apr. 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11192647"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "RIS-assisted LoRa Networks with Diversity: Impact of Hardware Impairments and Phase Noise",
+      "authors": "Thi-Phuong-Anh Hoang, Thien Huynh-The, Tien Hoa Nguyn, Trong-Thua Huynh, Nguyen-Son Vo, Lam-Thanh Tu",
+      "venue": "Computer Communications,, vol. 243, pp. 108319, Nov. 2025.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0140366425002762"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "DTANet: High-Performance Network with Decoupled Three-Dimensional Attention for Radar-Communications Waveform Classification",
+      "authors": "Thanh-Dat Tran, Thien Huynh-The",
+      "venue": "IEEE Communications Letters,, vol. 29, no. 11, pp. 2741-2745, Nov. 2025.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11168412"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Transformer Model Embedding Dual Stream for Modulation Classification of Short Signal Samples",
+      "authors": "Thien-Thanh Dao, Quoc-Viet Pham, Thien Huynh-The, Won-Joo Hwang",
+      "venue": "ACM Transactions on Intelligent Systems and Technology,, vol. 17, no. 3, Article No. 65, pp. 1-25, Mar. 2026.",
+      "links": [
+        "https://dl.acm.org/doi/10.1145/3770082"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "D2SNet: A Denoising-to-Segmentation Network for Enhanced 5G-LTE Spectrum Awareness",
+      "authors": "Thien Huynh-The, Huu-Tai Nguyen, Thai-Hoc Vu, Daniel Benevides da Costa, and Quoc-Viet Pham",
+      "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 12, pp. 3942-3946, Dec. 2025.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11157776"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "Multi-Task Deep Learning with Transpose Processing Pipeline for Joint Modulation Classification and DOA Estimation",
+      "authors": "Van-Sang Doan, Anh-Kiet Vo, Thien Huynh-The",
+      "venue": "IEEE Communications Letters,, vol. 29, no. 11, pp. 2651-2655, Nov. 2025.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11153617"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "Spec-YOLO: An Efficient Deep Network for Spectrogram-based Signals Identification",
+      "authors": "Thien Huynh-The, Phuc-Thinh Huynh, Quoc-Viet Pham",
+      "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 11, pp. 3550-3554, Nov. 2025.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11123513"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "CosPoint Transformer: Enhancing 3D Semantic Segmentation With Cosine Similarity Attention and Cross-Attention",
+      "authors": "Thien Huynh-The, Minh-Thanh Le, Won Jae Ryu, Anh-Kiet Vo",
+      "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing,, vol. 18, pp. 18614-18632, 2025.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11084937"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "CMNet: Radar-Communication Waveform Recognition via Convolution and Mamba Networks",
+      "authors": "Thien Huynh-The, Truong-Thinh Le, Thai-Hoc Vu, Daniel Benevides da Costa",
+      "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 9, pp. 2997-3001, Sep. 2025.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11063395"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Advanced Learning Algorithms for Integrated Sensing and Communication (ISAC) Systems in 6G and Beyond: A Comprehensive Survey",
+      "authors": "Nguyen Cong Luong, Thien Huynh-The, Thai-Hoc Vu, Huy T. Nguyen, Nguyen Duc Hai, Gia-Vuong Nguyen, Nguyen Duc Duy Anh, Dusit Niyato, Dong In Kim, and Quoc-Viet Pham",
+      "venue": "IEEE Communications Surveys & Tutorials, vol. 28, pp. 2572-2611, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11062661"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "Efficient Spectrum Sensing via a Multi-Scale Dual-Path Segmentation Network",
+      "authors": "Truong-Thinh Le, Daniel Benevides da Costa, Thien Huynh-The",
+      "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 7, pp. 2134-2138, Jul. 2025.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10975795"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "Towards Robust Channel Estimation in 5G with Atrous Pyramid Attention Networks",
+      "authors": "Ngoc-Ha Truong, Gia-Vuong Nguyen, Ngoc Son Truong, Thien Huynh-The",
+      "venue": "IEEE Communications Letters,, vol. 29, no. 6, pp. 1305-1309, Jun. 2025.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10962197"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "Resolution-Preserving Multi-Scale Network for 5G-LTE Spectrogram-based Spectrum Sensing",
+      "authors": "Huu-Tai Nguyen, Hai-Trang Phuoc Dang, Quoc-Viet Pham, Thien Huynh-The",
+      "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 6, Jun. 2025.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10930430"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "A New Look for Outage and Ergodic Improvements in Coordinated IoT Paradigms with Hybrid Multiple Access",
+      "authors": "Thai-Hoc Vu, Anh-Tu Le, Thien Huynh-The, Daniel Benevides da Costa, Sunghwan Kim",
+      "venue": "IEEE Transactions on Vehicular Technology, vol. 74, no. 8, pp. 13284-13289, Aug. 2025.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10937277"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "Latency Minimization for STAR-RIS aided Federated Learning Networks with Wireless Power Transfer",
+      "authors": "MohammadHossein Alishahi, Paul Fortier, Ming Zeng, Quoc-Viet Pham, Xingwang Li, Thien Huynh-The",
+      "venue": "IEEE Internet of Things Journal, vol. 12, no. 7, pp. 8508-8522, 1 Apr., 2025.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10757366"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "SRNet: Deep Semantic Segmentation Network for Spectrum Sensing in Wireless Communications",
+      "authors": "Thien Huynh-The, Gia-Vuong Nguyen, Thai-Hoc Vu, Daniel Benevides da Costa, Quoc-Viet Pham",
+      "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 2, pp. 355-359, Feb. 2025.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10756604"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "The Metaverse for Industry 5.0 in NextG Communications: Potential Applications and Future Challenges",
+      "authors": "Prabadevi Boopathy, Natarajan Deepa, Praveen Kumar Reddy Maddikunta, Nancy Victor, Thippa Reddy Gadekallu, Gokul Yenduri, Wei Wang, Quoc-Viet Pham, Thien Huynh-The, and Madhusanka Liyanage",
+      "venue": "IEEE Open Journal of the Computer Society, vol. 6, pp. 4-24, 2025.",
+      "links": [
+        "https://ieeexplore.ieee.org/abstract/document/10752374"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "Total Computational Bits Maximization for STAR-RIS Aided Wireless Power Transfer Mobile Edge Computing Networks: TDMA or NOMA?",
+      "authors": "MohammadHossein Alishahi, Paul Fortier, Ming Zeng, Quoc-Viet Pham, Thien Huynh-The",
+      "venue": "IEEE Transactions on Vehicular Technology, vol. 74, no. 2, pp. 3345-3358 , Feb. 2025.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10720523"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2024",
+      "title": "HBSeNet: A Hybrid Bilateral Network for Accurate Semantic Segmentation of Remote Sensing Images",
+      "authors": "Thien Huynh-The, Ngoc Son Truong, Gia-Vuong Nguyen",
+      "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, vol. 17, pp. 14179-14193, Aug. 2024.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10621598"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2024",
+      "title": "Enhancing Aerial Semantic Segmentation with Feature Aggregation Network for DeepLabV3+",
+      "authors": "Gia-Vuong Nguyen, Thien Huynh-The",
+      "venue": "IEEE Geoscience and Remote Sensing Letters, vol. 21, pp. 1-5, Jul. 2024.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10608051"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2025",
+      "title": "Applications of Distributed Machine Learning for the Internet-of-Things: A Comprehensive Survey",
+      "authors": "Mai Le, Thien Huynh-The, Tan Do-Duy, Thai-Hoc Vu, Won-Joo Hwang, and Quoc-Viet~Pham",
+      "venue": "IEEE Communications Surveys & Tutorials, vol. 27, no. 5, pp. 1053-1100, Apr. 2025.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10597395"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2024",
+      "title": "WaveNet: Towards Waveform Classification in Integrated Radar-Communication Systems with Improved Accuracy and Reduced Complexity",
+      "authors": "Thien Huynh-The, Van-Phuc Hoang, Jae-Woo Kim, Minh-Thanh Le, Ming Zeng",
+      "venue": "IEEE Internet of Things Journal, vol. 11, no. 14, pp. 25111-25123, Jul. 2024.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10506215"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2024",
+      "title": "Explainable AI for 6G Use Cases: Technical Aspects and Research Challenges",
+      "authors": "Shen Wang, M. Atif Qureshi, Luis Miralles-Pechuan, Thien Huynh-The, Thippa Reddy Gadekallu, and Madhusanka Liyanage",
+      "venue": "IEEE Open Journal of the Communications Society, vol. 5, pp. 2490-2540, Apr. 2024.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10499970"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2024",
+      "title": "Improved Waveform Classification for Integrated Radar-Communication 6G Systems via Convolutional Neural Networks",
+      "authors": "Thien Huynh-The, Nguyen Cong Luong, Hoc Phan, Daniel Benevides da Costa, Quoc-Viet Pham",
+      "venue": "IEEE Transactions on Vehicular Technology, vol. 73, no. 9, pp. 13921-13925, Sep. 2024.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10491355"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2024",
+      "title": "Short-Packet Communications in Wireless Energy Transfer Full-Duplex IoT Networks with Deep Learning Design",
+      "authors": "Toan-Van Nguyen, Thien Huynh-The, Vo Nguyen Quoc Bao",
+      "venue": "Journal of Communications and Networks,, vol. 26, no. 3, pp. 297-307, Jun. 2024.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10579721"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2024",
+      "title": "Secrecy Performance of Short-Packet Communications in MultiHop IoT Networks with Imperfect CSI",
+      "authors": "Toan-Van Nguyen, Thai-Hoc Vu, Thien Huynh-The, Daniel Benevides da Costa",
+      "venue": "IEEE Wireless Communications Letters,, vol. 14, no.4, pp. 1093-1097, Apr. 2024.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10418474"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2024",
+      "title": "Joint Partial Offloading and Resource Allocation for Parked Vehicle-assisted Multi-access Edge Computing",
+      "authors": "Xuan-Qui Pham, Thien Huynh-The, Dong-Seong Kim",
+      "venue": "IEEE Transactions on Emerging Topics in Computing, vol. 13, no. 3, pp. 918-923, Jul.-Sep. 2024.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10373790"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2024",
+      "title": "Incentive Mechanism and Semantic Communication for Edge Computing-assisted Metaverse",
+      "authors": "Nguyen Cong Luong, Thien Huynh-The, Van-Dinh Nguyen, Derrick Wing Kwan Ng, Symeon Chatzinotas, Dusit Niyato, and Quoc-Viet Pham",
+      "venue": "IEEE Network Magazine, vol. 36, no. 3, pp. 277-284, May 2024.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10322742"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2024",
+      "title": "Extension of physical activity recognition with 3D CNN using encrypted multiple sensory data to federated learning based on multi-key homomorphic encryption",
+      "authors": "Chi-Hieu Pham, Thien Huynh-The, Ehsan Sedgh-Gooya, Marwa El-Bouz, Ayman Alfalou",
+      "venue": "Computer Methods and Programs in Biomedicine, vol. 243, pp. 107584, Jan. 2024.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0169260723005205"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2023",
+      "title": "Federated Learning for the Healthcare Metaverse: Concepts, Applications, Challenges, and Future Directions",
+      "authors": "Ali Kashif Bashir, Nancy Victor, Sweta Bhattacharya, Thien Huynh-The, Rajeswari Chengoden, Gokul Yenduri, Praveen Kumar Reddy Maddikunta, Quoc-Viet Pham, Thippa Reddy Gadekallu, Madhusanka Liyanage",
+      "venue": "IEEE Internet of Things Journal, vol. 10, no. 24, pp. 21873-21891, Dec. 2023.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10215363"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2023",
+      "title": "Blockchain for the Metaverse: A Review",
+      "authors": "Thien Huynh-The, Thippa Reddy Gadekallu, Weizheng Wang, Gokul Yenduri, Pasika Ranaweera, Quoc-Viet Pham, Daniel Benevides da Costa, Madhusanka Liyanage",
+      "venue": "Future Generation Computer Systems, vol. 143, pp. 401-419, Jun. 2023.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/pii/S0167739X23000493"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2023",
+      "title": "Metaverse for Healthcare: A Survey on Potential Applications, Challenges and Future Directions",
+      "authors": "Rajeswari Chengoden, Nancy Victor, Thien Huynh-The, Gokul Yenduri, Rutvij H.Jhaveri, Mamoun Alazab, Sweta Bhattacharya, Pawan Hegde, Praveen Kumar Reddy Maddikunta, Thippa Reddy Gadekallu",
+      "venue": "IEEE Access, vol. 11, pp. 12765-12795, Feb. 2023.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10034994"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2022",
+      "title": "Signal Processing Technique with Noise-Tolerant for RF-based UAV Signal Classification",
+      "authors": "Dae-il Noh, Seon-Geun Jeong, Huu-Trung Hoang, Quoc-Viet Pham, Thien Huynh-The, Mikio Hasegawa, Hiroo Sekiya, Sun-young Kwon, Sang-hwa Chung, and Won-Joo Hwang",
+      "venue": "IEEE Access, vol. 10, pp. 134785-134798, Dec. 2022.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9998502/"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2023",
+      "title": "Artificial Intelligence for the Metaverse: A Survey",
+      "authors": "Thien Huynh-The, Quoc-Viet Pham, Xuan-Qui Pham, Nguyen Thanh Thi, Zhu Han, Dong-Seong Kim",
+      "venue": "Engineering Applications of Artificial Intelligence, vol. 117, part A, pp. 105581, Jan. 2023.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0952197622005711"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2023",
+      "title": "Phase-Difference Measurement-based Angle of Arrival Estimation Using Long-baseline Interferometer",
+      "authors": "Van-Sang Doan, Thien Huynh-The, Van-Phuc Hoang, Jiri Vesely",
+      "venue": "IET Radar, Sonar & Navigation, vol.17, no. 3, pp. 449-465, Mar. 2023.",
+      "links": [
+        "https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/rsn2.12352"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2023",
+      "title": "Efficient Convolutional Networks for Robust Automatic Modulation Classification in OFDM-Based Wireless Systems",
+      "authors": "Thien Huynh-The, Toan-Van Nguyen, Quoc-Viet Pham, Daniel Benevides da Costa, Ki-Hyeob Kwon, and Dong-Seong Kim",
+      "venue": "IEEE Systems Journal, vol. 17, no. 1, Mar. 2023.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9908294/"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2022",
+      "title": "Deep Learning for Deepfakes Creation and Detection: A Survey",
+      "authors": "Thanh Thi Nguyen, Quoc Viet Hung Nguyen, Dung Tien Nguyen, Duc Thanh Nguyen, Thien Huynh-The, Saeid Nahavandi, Thanh Tam Nguyen, Quoc-Viet Pham, Cuong M. Nguyen",
+      "venue": "Computer Vision and Image Understanding, vol. 233, pp. 103525, Oct. 2022.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S1077314222001114"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2023",
+      "title": "Short-Packet Communications in Multi-Hop Networks with WET: Performance Analysis and Deep Learning-Aided Optimization",
+      "authors": "Toan-Van Nguyen, Van-Dinh Nguyen, Daniel Benevides da Costa, Thien Huynh-The, Rose Hu, Beongku An",
+      "venue": "IEEE Transactions on Wireless Communications, vol. 22, no. 1, pp. 439-456, Jan. 2023.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9852154"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2023",
+      "title": "Distributed Cloud Computing: Architecture, Enabling Technologies, and Open Challenges",
+      "authors": "Xuan-Qui Pham, Tien-Dung Nguyen, Thien Huynh-The, Eui-Nam Huh, Dong-Seong Kim",
+      "venue": "IEEE Consumer Electronics Magazine, vol. 12, no. 3, pp. 98-106, May 2023.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9833227"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2022",
+      "title": "Incentive Techniques for the Internet of Things: A Survey",
+      "authors": "Praveen Kumar Reddy Maddikunta, Quoc-Viet Pham, Dinh C. Nguyen, Thien Huynh-The, Ons Aoued, Gokul Yenduri, and Thippa Reddy Gadekallu",
+      "venue": "Journal of Network and Computer Applications, vol. 206, pp. 103464, Oct. 2022.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S1084804522001138"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2022",
+      "title": "Partial Computation Offloading in Parked Vehicle-assisted Multi-access Edge Computing: A Game-Theoretic Approach",
+      "authors": "Xuan-Qui Pham, Thien Huynh-The, Eui-Nam Huh, Dong-Seong Kim",
+      "venue": "IEEE Transactions on Vehicular Technology, vol. 71, no. 9, pp. 10220-10225, Sep. 2022.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9795919"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2022",
+      "title": "Fusion of Federated Learning and Industrial Internet of Things: A Survey",
+      "authors": "Thippa Reddy Gadekallu, Parimala Boopalan, Swarna Priya Ram, Quoc-Viet Pham, Kapal Dev, Sharnil Pandya, Praveen Kumar Reddy Maddikunta, Thien Huynh-The",
+      "venue": "Computer Networks, vol. 212, pp. 109048, Jul. 2022.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/pii/S1389128622001955"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2022",
+      "title": "RF-UAVNet: High-Performance Convolutional Network for RF-based Drone Surveillance Systems",
+      "authors": "Thien Huynh-The, Quoc-Viet Pham, Toan-Van Nguyen, Daniel Benevides da Costa, Dong-Seong Kim",
+      "venue": "IEEE Access, vol. 10, pp. 49696-49707, 2022.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9768809",
+        "https://github.com/ThienHuynhThe/RF-based-Drone-Surveillance-with-DL"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2022",
+      "title": "RanNet: Learning Residual-Attention Structure in CNNs for Automatic Modulation Classification",
+      "authors": "Thien Huynh-The, Quoc-Viet Pham, Toan-Van Nguyen, Nguyen Thanh Thi, Daniel Benevides da Costa, Dong-Seong Kim",
+      "venue": "IEEE Wireless Communications Letters, vol.11, no.6, pp. 1243-1247, Jun. 2022.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9743401"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2022",
+      "title": "MIMO-OFDM Modulation Classification Using Three-Dimensional Convolutional Network",
+      "authors": "Thien Huynh-The, Toan-Van Nguyen, Quoc-Viet Pham, Daniel Benevides da Costa, Dong-Seong Kim",
+      "venue": "IEEE Transactions on Vehicular Technology, vol. 71, no. 6, pp. 6738-6743, Jun. 2022.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9735404"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2023",
+      "title": "Energy-Efficient Multi-Processor-based Computation and Communication Resource Allocation in Two-Tier Federated Learning Networks",
+      "authors": "Rukhsana Ruby, Hailiang Yang, Felipe A. P. de Figueiredo, Thien Huynh-The, Kaishun Wu",
+      "venue": "IEEE Internet of Things Journal, vol. 10, no.7, pp. 5689-5706, Apr. 2023.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9729110"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2022",
+      "title": "Energy-Efficient Federated Learning over UAV-Enabled Wireless Powered Communications",
+      "authors": "Quoc-Viet Pham, Mai Le, Thien Huynh-The, Zhu Han, and Won-Joo Hwang",
+      "venue": "IEEE Transactions on Vehicular Technology, vol. 71, no. 5, pp. 4977-4990, May 2022.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9709639"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2022",
+      "title": "Aerial Access Networks for Federated Learning: Applications and Challenges",
+      "authors": "Quoc-Viet Pham, Ming Zeng, Thien Huynh-The, Zhu Han, Won-Joo Hwang",
+      "venue": "IEEE Network, vol.36, no.3, pp. 159-166, May/Jun. 2022.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9829367"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2022",
+      "title": "Federated Learning enabled Digital Twins for Smart Cities: Concepts, Recent Advances, and Future Directions",
+      "authors": "Swarna Priya Ramu, Parimala Boopalan, Quoc-Viet Pham, Praveen Kumar Reddy Maddikunta, Thien Huynh-The, Mamoun Alazab, Thanh Thi Nguyen, Thippa Reddy Gadekallu",
+      "venue": "Sustainable Cities and Society, vol. 79, pp. 103663, Apr. 2022.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/pii/S2210670721009264"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2022",
+      "title": "On the Reliability of Industrial Internet of Things from Systematic Perspectives: Evaluation Approaches, Challenges, and Open Issues",
+      "authors": "Dong-Seong Kim, Hoa Tran-Dang, Thien Huynh-The",
+      "venue": "IETE Technical Review, vol. 39, no. 6, pp. 1277-1308, 2022.",
+      "links": [
+        "https://www.tandfonline.com/doi/abs/10.1080/02564602.2022.2028586?journalCode=titr20"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2022",
+      "title": "MoDANet: Multi-task Deep Network for Joint Automatic Modulation Classification and Direction of Arrival Estimation",
+      "authors": "Van-Sang Doan, Thien Huynh-The, Van-Phuc Hoang, Duy-Thai Nguyen",
+      "venue": "IEEE Communications Letters, vol. 26, no. 2, pp. 335-339, 2022.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9632584"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2021",
+      "title": "Automatic Modulation Classification: A Deep Architecture Survey",
+      "authors": "Thien Huynh-The, Quoc-Viet Pham, Toan-Van Nguyen, Nguyen Thanh Thi, Rukhsana Ruby, Ming Zeng, Dong-Seong Kim",
+      "venue": "IEEE Access, vol. 9, pp. 142950-142971, 2021.",
+      "links": [
+        "https://ieeexplore.ieee.org/abstract/document/9576081"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2021",
+      "title": "RFDOA-Net: An Efficient ConvNet for RF-based DOA Estimation in UAV Surveillance Systems",
+      "authors": "Rubina Akter, Van-Sang Doan, Thien Huynh-The, Dong-Seong. Kim",
+      "venue": "IEEE Transactions on Vehicular Technology, vol. 70, no. 11, pp. 12209-12214, Nov. 2021.",
+      "links": [
+        "https://ieeexplore.ieee.org/abstract/document/9543551"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2021",
+      "title": "Accurate Deep CNN-based Waveform Recognition for Intelligent Radar Systems",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Van-Sang Doan, Quoc-Viet Pham, Dong-Seong Kim",
+      "venue": "IEEE Communications Letters, vol. 25, no. 9, pp. 2938-2942, Sept. 2021.",
+      "links": [
+        "https://ieeexplore.ieee.org/abstract/document/9475953"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2021",
+      "title": "Intelligent Radio Signal Processing: A Survey",
+      "authors": "Quoc-Viet Pham, Nhan Thanh Nguyen, Thien Huynh-The, Long Bao Le, Kyungchun Lee, Won-Joo Hwang",
+      "venue": "IEEE Access, vol. 9, pp. 83818-83850, 2021.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9448043"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2021",
+      "title": "Toward efficient and intelligent video analytics with visual privacy protection for large-scale surveillance",
+      "authors": "Nguyen Anh Tu, Thien Huynh-The, Kok-Seng Wong, Fatil Demirci, Young-Koo Lee",
+      "venue": "The Journal of Supercomputing, vol. 77, no. 12, pp. 14374-14404, May 2021.",
+      "links": [
+        "https://link.springer.com/article/10.1007/s11227-021-03865-7"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2021",
+      "title": "Accurate LPI Radar Waveform Recognition With CWD-TFA for Deep Convolutional Network",
+      "authors": "Thien Huynh-The, Van-Sang Doan, Cam-Hao Hua, Quoc-Viet Pham, Toan-Van Nguyen, Dong-Seong Kim",
+      "venue": "IEEE Wireless Communications Letters, vol. 10, no. 8, pp. 1638-1642, Aug. 2021.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9416299",
+        "https://github.com/vannguyentoan/LPI-Radar-Waveform-Recognition"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2021",
+      "title": "UAV Communications for Sustainable Federated Learning",
+      "authors": "Quoc-Viet Pham, Ming Zeng, Rukhsana Ruby, Thien Huynh-The, Won-Joo Hwang",
+      "venue": "IEEE Transactions on Vehicular Technology, vol. 70, no. 4, pp. 3944-3948, Apr. 2021.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9374105"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2021",
+      "title": "Short-Packet Communications in Wireless-Powered Cognitive IoT Networks: Performance Analysis and Deep Learning Evaluation",
+      "authors": "Chung Duc Ho, Toan-Van Nguyen, Thien Huynh-The, Tien-Tung Nguyen, Daniel Benevides da Costa, Beongku An",
+      "venue": "IEEE Transactions on Vehicular Technology, vol. 70, no.3, pp. 2894-2899, Mar. 2021.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9361389"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2020",
+      "title": "Sparsely Connected CNN for Efficient Automatic Modulation Recognition",
+      "authors": "Godwin Brown Tunze, Thien Huynh-The, Jae-Min Lee, Dong-Seong Kim",
+      "venue": "IEEE Transactions on Vehicular Technology, vol. 69, no. 12, pp. 15557-15568, Dec. 2020.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9282198"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2021",
+      "title": "Convolutional Network with Twofold Feature Augmentation for Diabetic Retinopathy Recognition from Multi-modal Images",
+      "authors": "Cam-Hao Hua, Kiyoung Kim, Thien Huynh-The, Jong In You, Seung-Young Yu, Thuong Le-Tien, Sung-Ho Bae, Sungyoung Lee",
+      "venue": "IEEE Journal of Biomedical and Health Informatics, vol.25, no. 7, pp. 2686-2697, Jul. 2021.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9277518"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2021",
+      "title": "A Deep-Neural-Network-based Relay Selection Scheme in Wireless-Powered Cognitive IoT Networks",
+      "authors": "Toan-Van Nguyen, Thong-Nhat Tran, Kyusung Shim, Thien Huynh-The, Beongku An",
+      "venue": "IEEE Internet of Things Journal, vol. 8, no.9, pp. 7423 - 7436, May 2021.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9263248"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2022",
+      "title": "Underwater Acoustic Target Classification Based on Dense Convolutional Neural Network",
+      "authors": "Van-Sang Doan, Thien Huynh-The, Dong-Seong Kim",
+      "venue": "IEEE Geoscience and Remote Sensing Letters vol. 19, pp. 1-5, 2022, Art no. 1500905.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9229102"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2021",
+      "title": "Physical Activity Recognition with Statistical-Deep Fusion Model using Multiple Sensory Data for Smart Health",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Nguyen Anh Tu, Dong-Seong Kim",
+      "venue": "IEEE Internet of Things Journal, vol. 8, no. 3, pp. 1533-1543, Feb. 2021.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9153758"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2020",
+      "title": "Artificial Intelligence (AI) and Big Data for Coronavirus (COVID-19) Pandemic: A Survey on the State-of-the-Arts",
+      "authors": "Quoc-Viet Pham, Dinh C. Nguyen, Thien Huynh-The, Won-Joo Hwang, Pubudu N. Pathirana",
+      "venue": "IEEE Access, vol. 8, pp. 130820-130839, 2020.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9141265"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2020",
+      "title": "Cross-Attentional Bracket-shaped Convolutional Network for Semantic Image Segmentation",
+      "authors": "Cam-Hao Hua, Thien Huynh-The, Sung-Ho Bae, Sungyoung Lee",
+      "venue": "Information Sciences, vol. 539, pp. 277-294, Oct. 2020.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/pii/S0020025520306101?dgcid=rss_sd_all"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2020",
+      "title": "Sum-Rate Maximization for UAV-assisted Visible Light Communications using NOMA: Swarm Intelligence meets Machine Learning",
+      "authors": "Quoc-Viet Pham, Thien Huynh-The, Mamoun Alazab, Jun Zhao, Won-Joo Hwang",
+      "venue": "IEEE Internet of Things Journal, vol. 7, no. 10, pp. 10375-10387, Oct. 2020.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9075277"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2020",
+      "title": "Learning 3D Spatiotemporal Gait Feature by Convolutional Network for Person Identification",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Nguyen Anh Tu, Dong-Seong Kim",
+      "venue": "Neurocomputing, vol. 397, pp. 192-202, Jul. 2020.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/pii/S0925231220302381"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2020",
+      "title": "MCNet: An Efficient CNN Architecture for Robust Automatic Modulation Classification",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Quoc-Viet Pham, Dong-Seong Kim",
+      "venue": "IEEE Communications Letters, vol. 24, no. 4, pp. 811-815, Apr. 2020.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/8963964",
+        "https://github.com/ThienHuynhThe/MCNet"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2020",
+      "title": "Encoding Pose Features To Images With Data Augmentation For 3D Action Recognition",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Dong-Seong Kim",
+      "venue": "IEEE Transactions on Industrial Informatics, vol. 16, no. 5, pp. 3100-3111, May 2020.",
+      "links": [
+        "https://ieeexplore.ieee.org/abstract/document/8691567"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2020",
+      "title": "Image Representation of Pose-Transition Feature for 3D Skeleton-Based Action Recognition",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Trung-Thanh Ngo, Dong-Seong Kim",
+      "venue": "Information Sciences, vol. 513, pp. 112-126, Mar. 2020.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/pii/S0020025519310151"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2019",
+      "title": "Bimodal Learning via Trilogy of Skip-connection Deep Networks for Diabetic Retinopathy Risk Progression Identification",
+      "authors": "Cam-Hao Hua, Thien Huynh-The, Kiyoung Kim, Seung-Young Yu, Thuong Le-Tien, Gwang Hoon Park, Jaehun Bang, Wajahat Ali Khan, Sung-Ho Bae, Sungyoung Lee",
+      "venue": "International Journal of Medical Informatics, vol. 132, pp. 103926, Dec. 2019.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/pii/S1386505619303557"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2019",
+      "title": "ML-HDP: A Hierarchical Bayesian Nonparametric Model for Recognizing Human Actions in Video",
+      "authors": "Anh Tu Nguyen, Thien Huynh-The, Kifayat Ullah Khan, Young-Koo Lee",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology, vol. 29, no. 3, pp. 800-814, March 2019.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/8319448"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2019",
+      "title": "A Novel VANETs-based Traffic Light Scheduling Scheme for Greener Planet and Safer Road Intersections",
+      "authors": "Trung-Thanh Ngo, Thien Huynh-The, Dong-Seong Kim",
+      "venue": "IEEE Access, vol. 7, pp. 22175 - 22185, 2019.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/8604037"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2019",
+      "title": "Locally Statistical Dual-Mode Background Subtraction Approach",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Nguyen Anh Tu, Dong-Seong Kim",
+      "venue": "IEEE Access, vol. 7, pp. 9769-9782, 2019.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/8604120"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2018",
+      "title": "Iss2Image: A Novel Signal-Encoding Technique for CNN-Based Human Activity Recognition",
+      "authors": "Taeho Hur, Jaehun Bang, Thien Huynh-The, Jongwon Lee, Jee-In Kim, Sungyoung Lee",
+      "venue": "Sensors, vol.18, no. 11: 3910, 2018.",
+      "links": [
+        "https://www.mdpi.com/1424-8220/18/11/3910"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2018",
+      "title": "Adaptive Data Boosting Technique for Robust Personalized Speech Emotion in Emotionally-Imbalanced Small-Sample Environments",
+      "authors": "Jaehun Bang, Taeho Hur, Doyeong Kim, Thien Huynh-The, Jongwon Lee, Yongkoo Han, Oresti Banos, Jee-In Kim, Sungyoung Lee",
+      "venue": "Sensors, vol.18, no.11: 3744, 2018.",
+      "links": [
+        "https://www.mdpi.com/1424-8220/18/11/3744"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2018",
+      "title": "Hierarchical Topic Modeling With Pose-Transition Feature For Action Recognition Using 3D Skeleton Data",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Anh Tu Nguyen, Taeho Hur, Jaehun Bang, Dohyeong Kim, Muhammad B. Amin, Byeong Ho Kang, Hyonwoo Seung, Soo-Yong Shin, Eun-Soo Kim, Sungyoung Lee",
+      "venue": "Information Sciences, vol. 444, pp.20-35, May 2018.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/pii/S0020025518301269"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2018",
+      "title": "Selective Bit Embedding Scheme For Robust Blind Color Image Watermarking",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Anh Tu Nguyen, Taeho Hur, Jaehun Bang, Dohyeong Kim, Muhammad B. Amin, Byeong Ho Kang, Hyonwoo Seung, Sungyoung Lee",
+      "venue": "Information Sciences, vol. 426, pp.1-18, Feb 2018.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/pii/S002002551731006X"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2017",
+      "title": "Early fault detection in IaaS cloud computing based on fuzzy logic and prediction technique",
+      "authors": "Dinh-Mao Bui, Thien Huynh-The, Sungyoung Lee",
+      "venue": "The Journal of Supercomputing, vol.74, no. 11, pp. 5730-5745, Apr. 2017.",
+      "links": [
+        "https://link.springer.com/article/10.1007/s11227-017-2053-3"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2017",
+      "title": "NIC: A Robust Background Extraction Algorithm for Foreground Detection in Dynamic Scenes",
+      "authors": "Thien Huynh-The, Oresti Banos, Sungyoung Lee, Byeong Ho Kang, Eun-So Kim, and Thuong Le-Tien",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology, vol. 27, no. 7, pp. 1478-1490, Jul. 2017.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/7434630"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2016",
+      "title": "Human Behavior Analysis by means of Multimodal Context Mining",
+      "authors": "Oresti Banos, Claudia Villalonga, Jaehun Bang, Taeho Hur, Donguk Kang, Sangbeom Park, Thien Huynh-The, Vui Le-Ba, Muhammad B. Amin, Muhammad A.Razzaq, Wahajat A. Khan, Choong S. Hong, Sungyoung Lee",
+      "venue": "Sensors, vol. 16, no. 8: 1264, 2016.",
+      "links": [
+        "https://www.mdpi.com/1424-8220/16/8/1264"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2016",
+      "title": "Interactive Activity Recognition Using Pose-based Spatio-Temporal Relation Features and Four-Level Pachinko Allocation Model",
+      "authors": "Thien Huynh-The, Ba-Vui Le, Sungyoung Lee, Yongik Yoon",
+      "venue": "Information Sciences, vol. 369, pp. 317-333, Nov. 2016.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/pii/S0020025516304388"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2016",
+      "title": "Improving Digital Image Watermarking by Means of Optimal Channel Selection",
+      "authors": "Thien Huynh-The, Oresti Banos, Sungyoung Lee, Yongik Yoon, Thuong Le-Tien",
+      "venue": "Expert Systems With Applications, vol. 62, pp. 177-189, Dec. 2016.",
+      "links": [
+        "https://www.sciencedirect.com/science/article/pii/S0957417416302962"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2015",
+      "title": "Traffic Behavior Recognition Using Pachinko Allocation Model",
+      "authors": "Thien Huynh-The, Oresti Banos, Ba-Vui Le, Dinh-Mao Bui, Yongik Yoon, Sungyoung Lee",
+      "venue": "Sensors, vol.15, no.7, pp.16040-16059, 2015.",
+      "links": [
+        "https://www.mdpi.com/1424-8220/15/7/16040"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2014",
+      "title": "Using Weighted Dynamic Range for Histogram Equalization to Improve The Image Contrast",
+      "authors": "Thien Huynh-The, Ba-Vui Lee, Sungyoung Lee, Thuong Le-Tien",
+      "venue": "EURASIP Image and Video Processing, vol. 2014, no. 1, 2014.",
+      "links": [
+        "https://link.springer.com/article/10.1186/1687-5281-2014-44"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2025",
+      "title": "Fusing Gated Spatial-Channel Units and Fractal Cross-Scale Attention for Lightweight Waveform Classification",
+      "authors": "Thanh-Dat Tran, Son Truong, Hoc Phan, Hai-Trang Dang, Thien Huynh-The",
+      "venue": "the 14th International Symposium on Information and Communication Technology (SOICT '25), Nha Trang, Vietnam, Dec. 12-14, 2025.",
+      "links": [
+        "https://link.springer.com/chapter/10.1007/978-981-92-2584-2_48"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2025",
+      "title": "A Lightweight and Robust Framework for Waveform Classification Using Dynamic Warping and State-Space Models",
+      "authors": "Thien Huynh-The, Minh-Thanh Le, Ngoc-Ha Truong, Van-Ca Phan, Truong-Thinh Le",
+      "venue": "the 14th International Symposium on Information and Communication Technology (SOICT '25), Nha Trang, Vietnam, Dec. 12-14, 2025.",
+      "links": [
+        "https://link.springer.com/chapter/10.1007/978-981-92-2597-2_29"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2025",
+      "title": "State-Space Spectrum Sensing: the Asymmetric Multi-Scale Vision Network",
+      "authors": "Truong-Thinh Le, Son Ngoc Truong, Ngoc-Ha Truong, Tan Do-Duy, Thien Huynh-The",
+      "venue": "2025 International Conference on Advanced Technologies for Communications (ATC 2025), Hanoi, Vietnam, 2025, pp. 1-6.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11268626"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2025",
+      "title": "Spectrum Sensing in RadarCommunications Systems for Signal Identification: Deep Learning with ErrorGuided Refinement",
+      "authors": "Huu-Tai Nguyen, Hai-Trang Phuoc Dang, Minh-Thanh Le, Ca V. Phan, Thien Huynh-The",
+      "venue": "2025 International Conference on Advanced Technologies for Communications (ATC 2025), Hanoi, Vietnam, 2025, pp. 1-6.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11268755"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2025",
+      "title": "SSC-YOLO: Spectral-Spatial Fusion Convolution for Ship Detection in SAR Imagery",
+      "authors": "Dung Ngoc-Hoang, Dat Minh-Tien Nguyen, Thien Huynh-The",
+      "venue": "2025 International Conference on Advanced Technologies for Communications (ATC 2025), Hanoi, Vietnam, 2025, pp. 1-6.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11268806"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2025",
+      "title": "Joint Computation Offloading and Target Surveillance for Dual-Function Radar CommunicationEnabled UAV Networks",
+      "authors": "Nguyen Duc Duy Anh, Duc Hai Nguyen, Nguyen Quoc Khanh, Dao Quang Hiep, Thuan Le Van, Thien Huynh-The, Nguyen Cong Luong, Ngoc Hung Nguyen, ﻿",
+      "venue": "2025 International Conference on Advanced Technologies for Communications (ATC 2025), Hanoi, Vietnam, 2025, pp. 1-6.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11268773"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2025",
+      "title": "Weather-Robust Semantic Segmentation via Unsupervised Augmentation: an End-to-End Approach for Multiple Adverse Conditions",
+      "authors": "DucHoc Tran, Sang Van Doan, Thien Huynh-The, ﻿",
+      "venue": "2025 International Conference on Advanced Technologies for Communications (ATC 2025), Hanoi, Vietnam, 2025, pp. 1-6.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11264353"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2025",
+      "title": "A Lightweight Full-Resolution Encoder-Decoder Network for 5G-LTE Spectrogram-Based Spectrum Sensing",
+      "authors": "Huu-Tai Nguyen, Gia-Phat Hoang, Hai-Trang Phuoc Dang, and Thien Huynh-The",
+      "venue": "First International Conference on on Computational Intelligence in Engineering Science (ICCIES 2025), Ho Chi Minh City, Vietnam, July 23–25, 2025, pp. 403–416.",
+      "links": [
+        "https://link.springer.com/chapter/10.1007/978-3-031-98161-6_30"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2025",
+      "title": "Efficient Wheat Head Detection via Lightweight Deep Learning with YOLOv5 Enhancements",
+      "authors": "Phuc-Thinh Huynh, Ngoc-Quy Pham, Van-Phuc Nguyen, Thien Huynh-The",
+      "venue": "First International Conference on on Computational Intelligence in Engineering Science (ICCIES 2025), Ho Chi Minh City, Vietnam, July 23–25, 2025, pp. 70-83.",
+      "links": [
+        "https://link.springer.com/chapter/10.1007/978-3-031-98164-7_6"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2025",
+      "title": "On the Performance of Downlink LoRa Networks with Fountain Codes and Diversity Techniques",
+      "authors": "Thi-Phuong-Anh Hoang, Thi-Tuyet-Hai Nguyen, Thien Huynh-The, and Thi-Dan-Ngoc Pham",
+      "venue": "First International Conference on on Computational Intelligence in Engineering Science (ICCIES 2025), Ho Chi Minh City, Vietnam, July 23–25, 2025, pp. 269–281.",
+      "links": [
+        "https://link.springer.com/chapter/10.1007/978-3-031-98161-6_20"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2025",
+      "title": "RS-YOLOv10: Enhancing YOLOv10 for Accurate Small-Object Detection",
+      "authors": "Dat Minh-Tien Nguyen and Thien Huynh-The",
+      "venue": "2025 19th International Conference on Ubiquitous Information Management and Communication (IMCOM), Bangkok, Thailand, 2025, pp. 1-7.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10857573"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2025",
+      "title": "A Resolution-Preserving Multi-Scale Network for Spectrogram-Based Semantic Segmentation of 5G-LTE Signals in Spectrum Sensing",
+      "authors": "Huu-Tai Nguyen, Hai-Trang Phuoc Dang and Thien Huynh-The",
+      "venue": "2025 19th International Conference on Ubiquitous Information Management and Communication (IMCOM), Bangkok, Thailand, 2025, pp. 1-6.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10857521"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2025",
+      "title": "Cyberattacks Classification by Tuning Deep Hyperparameters Using Bayesian Optimization",
+      "authors": "Truong-Thinh Le and Thien Huynh-The",
+      "venue": "2025 19th International Conference on Ubiquitous Information Management and Communication (IMCOM), Bangkok, Thailand, 2025, pp. 1-7.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10857492"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2024",
+      "title": "Security Improvement for Deep Learning-Based Semantic Communication Systems",
+      "authors": "Hung Ngo Luu Tan, Thien Huynh-The, Toan-Van Nguyen, Phuong L. Vo",
+      "venue": "2024 International Conference on Advanced Technologies for Communications (ATC 2024), Ho Chi Minh, 2024",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10908341"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2024",
+      "title": "Enhancing Spectrum Sensing for 5G and LTE with Improved U-Net Architecture",
+      "authors": "Duy-Huan Nguyen, Toan-Van Nguyen, Thien Huynh-The",
+      "venue": "2024 International Conference on Advanced Technologies for Communications (ATC), Ho Chi Minh City, Vietnam, 2024, pp. 167-172.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10908254"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2024",
+      "title": "Optimized Deep Networks for Indoor Position and Localization Based on IEEE P802.11az",
+      "authors": "Nhat-Tung Nguyen, Quynh-Nhu Thi Tran, Thien Huynh-The",
+      "venue": "2024 International Conference on Advanced Technologies for Communications (ATC), Ho Chi Minh City, Vietnam, 2024, pp. 672-677.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10908196"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2024",
+      "title": "Enhancing Cost-Efficient Image Captioning through ExpansionNet v2 Optimization",
+      "authors": "Anh-Kiet Vo, Minh-Tuan Nguyen, Thien Huynh-The",
+      "venue": "International Conference on Green Technology and Sustainable Development (GTSD 2024), Ho Chi Minh, Vietnam, Jul. 25-26, 2024, pp. 99-110.",
+      "links": [
+        "https://link.springer.com/chapter/10.1007/978-3-031-76197-3_9"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2024",
+      "title": "Lite-GrSeg: Lightweight Architecture for 3D Point Cloud Road-Scene Semantic Segmentation",
+      "authors": "Lam Mai-Thanh, Truong Ngoc Son, Thien Huynh-The",
+      "venue": "International Conference on Green Technology and Sustainable Development (GTSD 2024), Ho Chi Minh, Vietnam, Jul. 25-26, 2024, pp. 111-123.",
+      "links": [
+        "https://link.springer.com/chapter/10.1007/978-3-031-76197-3_10"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2023",
+      "title": "PointGANet: A Lightweight 3D Point Cloud Learning Architecture for Semantic Segmentation",
+      "authors": "Lam Mai-Thanh, Khoi Tran-Minh, Thien Huynh-The",
+      "venue": "the 12th International Symposium on Information and Communication Technology (SOICT '23), Ho Chi Minh, Vietnam, Dec. 7-8, 2023, pp. 351–356.",
+      "links": [
+        "https://dl.acm.org/doi/abs/10.1145/3628797.3628809"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2023",
+      "title": "Accurate Spectrum Sensing with Improved DeepLabV3+ for 5G-LTE Signals Identification",
+      "authors": "Gia-Vuong Nguyen, Ca Van Phan, Thien Huynh-The",
+      "venue": "the 12th International Symposium on Information and Communication Technology (SOICT '23), Ho Chi Minh, Vietnam, Dec. 7-8, 2023, pp. 221–227.",
+      "links": [
+        "https://dl.acm.org/doi/abs/10.1145/3628797.3628798"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2023",
+      "title": "Strategic Improvements of SqueezeSegV2 for Road-Scene Semantic Segmentation Using 3D LiDAR Point Cloud",
+      "authors": "Quang-Thai Le, Quoc-Hung Tran, Thien Huynh-The",
+      "venue": "the 12th International Symposium on Information and Communication Technology (SOICT '23), Ho Chi Minh, Vietnam, Dec. 7-8, 2023, pp. 463–470.",
+      "links": [
+        "https://dl.acm.org/doi/abs/10.1145/3628797.3628915"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2023",
+      "title": "LiPoSeg: A Lightweight Encoder-Decoder Network for LiDAR-based Road-Object Semantic Segmentation",
+      "authors": "Anh-Kiet Vo, Thien Huynh-The",
+      "venue": "the 12th International Symposium on Information and Communication Technology (SOICT '23), Ho Chi Minh, Vietnam, Dec. 7-8, 2023, pp. 422–428.",
+      "links": [
+        "https://dl.acm.org/doi/abs/10.1145/3628797.3628900"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2023",
+      "title": "A Deep CNN Design for Secure Short-Packet Communications in WET IoT Networks with Multiple Eavesdroppers",
+      "authors": "Toan-Van Nguyen, Thien Huynh-The, Tien-Hoa Nguyen",
+      "venue": "2023 International Conference on Advanced Technologies for Communications (ATC), Da Nang, Vietnam, 2023, pp. 521-526.",
+      "links": [
+        "https://ieeexplore.ieee.org/abstract/document/10318924"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2023",
+      "title": "Solving Complex Sequential Decision-Making Problems by Deep Reinforcement Learning with Heuristic Rules",
+      "authors": "Thanh Thi Nguyen, Cuong M Nguyen, Thien Huynh-The, Quoc-Viet Pham, Quoc Viet Hung Nguyen, Imran Razzak, Vijay Janapa Reddi",
+      "venue": "International Conference on Computational Science (ICCS 2023), Prague, Czech Republic, July 3-5, 2023, pp. 298-305.",
+      "links": [
+        "https://link.springer.com/chapter/10.1007/978-3-031-36021-3_30"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2023",
+      "title": "Performance Analysis and Deep Learning Evaluation of URLLC Full-Duplex Energy Harvesting IoT Networks over Nakagami-m Fading Channels",
+      "authors": "Toan-Van Nguyen, Thien Huynh-The, Vo Nguyen Quoc Bao",
+      "venue": "the 22nd IEEE Statistical Signal Processing (SSP) workshop, Hanoi, Vietnam, July 2-5, 2023, pp. 309-313.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10207990"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2023",
+      "title": "Outage Performance of THz-aided NOMA Systems with Spherical Stochastic Model",
+      "authors": "Thai-Hoc Vu, Khac-Tuan Nguyen, Quoc-Viet Pham, Thien Huynh-The, Daniel Benevides da Costa, Vo Nguyen Quoc Bao, Sunghwan Kim",
+      "venue": "the 22nd IEEE Statistical Signal Processing (SSP) workshop, Hanoi, Vietnam, July 2-5, 2023, pp. 135-139.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10207980"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2023",
+      "title": "Intelligent Spectrum Sensing with ConvNet for 5G and LTE Signals Identification",
+      "authors": "Thien Huynh-The, Quoc-Viet Pham, Thai-Hoc Vu, Daniel Benevides da Costa, Van-Phuc Hoang",
+      "venue": "the 22nd IEEE Statistical Signal Processing (SSP) workshop, Hanoi, Vietnam, July 2-5, 2023, pp. 141-144.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10208054"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2023",
+      "title": "An Efficient Deep Network for Modulation Classification in Impaired MIMO-OFDM Systems",
+      "authors": "Thien Huynh-The, Quoc-Viet Pham, Toan-Van Nguyen, Daniel Benevides da Costa, Van-Phuc Hoang",
+      "venue": "the 22nd IEEE Statistical Signal Processing (SSP) workshop, Hanoi, Vietnam, July 2-5, 2023, pp. 130-134.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/10208038"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2022",
+      "title": "A Vision of Distributed Cloud Computing",
+      "authors": "Xuan-Qui Pham, Thien Huynh-The, Dong-Seong Kim",
+      "venue": "2022 13th International Conference on Information and Communication Technology Convergence (ICTC), Jeju Island, Korea, Oct. 19-21, 2022, pp. 1963-1968.",
+      "links": [
+        "https://ieeexplore.ieee.org/abstract/document/9952546"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2022",
+      "title": "2D Skeleton-based Action Recognition Using Action-Snippets and Sequential Deep Learning",
+      "authors": "Aizada Askar, Min-Ho Lee, Thien Huynh-The, Nguyen Anh Tu",
+      "venue": "2022 IEEE International Conference on Systems, Man, and Cybernetics (SMC), Prague, Czech Republic, Oct. 9-12, 2022, pp. 2372-2377.",
+      "links": [
+        "https://ieeexplore.ieee.org/abstract/document/9945402"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2022",
+      "title": "RaComNet: High-Performance Deep Network for Waveform Recognition in Coexistence Radar-Communication Systems",
+      "authors": "Thien Huynh-The, Quoc-Viet Pham, Toan-Van Nguyen, Daniel Benevides da Costa, Dong-Seong Kim",
+      "venue": "IEEE ICC 2022 - IEEE International Conference on Communications (ICC), Seoul, Korea, May. 16-20, 2022.",
+      "links": [
+        "https://drive.google.com/file/d/1TxovEu1Biu0mAi8wlIB4eJ3xQnxY9Dpa/view?usp=sharing",
+        "https://ieeexplore.ieee.org/document/9882292"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2022",
+      "title": "UAV-enabled Wireless Powered Communication for Energy-Efficient Federated Learning",
+      "authors": "Quoc-Viet Pham, Mai Le, Thien Huynh-The, Won-Joo Hwang, Zhu Han",
+      "venue": "IEEE ICC 2022 - IEEE International Conference on Communications (ICC), Seoul, Korea, May. 16-20, 2022.",
+      "links": [
+        "https://drive.google.com/file/d/1VASrOrO82AM-5Z0j7u1haCICmHgtkC7J/view?usp=sharing",
+        "https://ieeexplore.ieee.org/document/9838414"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2022",
+      "title": "An Efficient Deep CNN Design for EH Short-Packet Communications in Multihop Cognitive IoT Networks",
+      "authors": "Toan-Van Nguyen, Thien Huynh-The, Van-Dinh Nguyen, Daniel Benevides da Costa, Rose Qingyang Hu , Bong-Ku An",
+      "venue": "IEEE ICC 2022 - IEEE International Conference on Communications (ICC), Seoul, Korea, May. 16-20, 2022.",
+      "links": [
+        "https://drive.google.com/file/d/1To7C3g1OaFreAPJE2wTV11UkA3nVRfif/view?usp=sharing",
+        "https://ieeexplore.ieee.org/document/9839014"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2022",
+      "title": "Automatic Modulation Classification with Low-Cost Attention Network for Impaired OFDM Signals",
+      "authors": "Thien Huynh-The, Quoc-Viet Pham, Toan-Van Nguyen, Daniel Benevides da Costa, Dong-Seong Kim",
+      "venue": "2022 IEEE Wireless Communications and Networking Conference (WCNC), Austin, USA, Apr. 10-13, 2022.",
+      "links": [
+        "https://ieeexplore.ieee.org/abstract/document/9771946",
+        "https://drive.google.com/file/d/18jQqAVCAXQ3fXego49Mrv5DG4D0DMH7S/view?usp=sharing"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2021",
+      "title": "Deep Learning-based Automatic Modulation Classification for Wireless OFDM Communications",
+      "authors": "Thien Huynh-The, Quoc-Viet Pham, Toan-Van Nguyen, Xuan-Qui Pham, Dong-Seong Kim",
+      "venue": "The 12th International Conference on ICT Convergence, Jeju Island, Korea, Oct. 20-22, 2021.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9620804"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2021",
+      "title": "Deep Learning for Coexistence Radar-Communication Waveform Recognition",
+      "authors": "Thien Huynh-The, Quoc-Viet Pham, Toan-Van Nguyen, Dong-Seong Kim",
+      "venue": "The 12th International Conference on ICT Convergence, Jeju Island, Korea, Oct. 20-22, 2021.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9620950"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2021",
+      "title": "A QoE-based Optimization Approach to Computation Offloading in Vehicle-assisted Multi-access Edge Computing",
+      "authors": "Xuan-Qui Pham, Thien Huynh-The, Dong-Seong Kim",
+      "venue": "The 12th International Conference on ICT Convergence, Jeju Island, Korea, Oct. 20-22, 2021.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9621000"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2021",
+      "title": "Densely-Accumulated Convolutional Network for Accurate LPI Radar Waveform Recognition",
+      "authors": "Thien Huynh-The, Quoc-Viet Pham, Toan-Van Nguyen, Van-Sang Doan, Nhan Thanh Nguyen, Daniel Benevides da Costa, Dong-Seong Kim",
+      "venue": "2021 IEEE Global Communications Conference, Madrid, Spain, Dec. 7-11, 2021.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9685642"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2021",
+      "title": "Machine Learning-based Reconfigurable Intelligent Surface-aided MIMO Systems",
+      "authors": "Nhan Thanh Nguyen, Ly Van Nguyen, Thien Huynh-The, Duy H. N. Nguyen, Lee Swindlehurst, Markku Juntti",
+      "venue": "22nd IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC 2021), Lucca, Italy, Sep. 27-30, 2021.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9593256"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2021",
+      "title": "A Deep CNN-based Relay Selection in EH Full-Duplex IoT Networks with Short-Packet Communications",
+      "authors": "Toan-Van Nguyen, Thien Huynh-The, Bong-Ku An",
+      "venue": "IEEE ICC 2021 - IEEE International Conference on Communications (ICC), Montreal, Canada, Jun. 14-23, 2021.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9500787"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2020",
+      "title": "On the Performance of Multihop D2D Communications in Cognitive IoT Networks with Energy Harvesting: A Deep Leaning Approach",
+      "authors": "Toan-Van Nguyen, Thien Huynh-The, Kyusung Shim, Bong-Ku An",
+      "venue": "International Conference on Consumer Electronics Asia 2020 (ICCE-Asia 2020), Busan, Korea, Nov. 1-3, 2020.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9277311"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2020",
+      "title": "Space-Time Skeletal Analysis with Jointly Dual-Stream ConvNet for Action Recognition",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Nguyen Anh Tu, Dong-Seong Kim",
+      "venue": "2020 International Conference on Digital Image Computing: Techniques and Applications (DICTA), Australia, Nov. 29-Dec. 2, 2020.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9363422"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2020",
+      "title": "Multi-shuffled Convolutional Blocks for Low-complex Modulation Recognition",
+      "authors": "Godwin Brown Tunze, Thien Huynh-The, Jae-Min Lee, Dong-Seong Kim",
+      "venue": "The 11th International Conference on ICT Convergence (ICTC), Jeju, Korea, Oct. 21-23. 2020.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9289170"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2020",
+      "title": "Deep Learning for Constellation-based Modulation Classification under Multipath Fading Channels",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Van-Sang Doan, Quoc-Viet Pham, Toan-Van Nguyen, Dong-Seong Kim",
+      "venue": "The 11th International Conference on ICT Convergence (ICTC), Jeju, Korea, Oct. 21-23. 2020.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9289413"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2020",
+      "title": "Micro-Doppler-Radar-Based UAV Detection Using Inception-Residual Neural Network",
+      "authors": "Hai Le, Van-Sang Doan, Phong Le, Huu-Hung Nguyen, Thien Huynh-The, Le-Ha Khanh, Van-Phuc Hoang",
+      "venue": "2020 International Conference on Advanced Technologies for Communications (ATC 2020), Nha Trang, Vietnam, Oct. 8-10.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9255454"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2020",
+      "title": "Chain-Net: Learning Deep Model for Modulation Classification Under Synthetic Channel Impairment",
+      "authors": "Thien Huynh-The, Van-Sang Doan, Cam-Hao Hua, Quoc-Viet Pham, Dong-Seong Kim",
+      "venue": "GLOBECOM 2020 - 2020 IEEE Global Communications Conference, Taipei, Taiwan, Dec. 7-11, 2020, pp. 1-6.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9322394"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2020",
+      "title": "Learning Constellation Map with Deep CNN for Accurate Modulation Recognition",
+      "authors": "Van-Sang Doan, Thien Huynh-The, Cam-Hao Hua, Quoc-Viet Pham, Dong-Seong Kim",
+      "venue": "GLOBECOM 2020 - 2020 IEEE Global Communications Conference, Taipei, Taiwan, Dec. 7-11, 2020, pp. 1-6.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9348129"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2021",
+      "title": "Accurate Modulation Classification with Reusable-Feature Convolutional Neural Network",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Van-Sang Doan, Dong-Seong Kim",
+      "venue": "The International Conference on Communications and Electronics (ICCE), Phu Quoc Island, Vietnam, Jan. 13-15, 2021, pp. 12-17.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9352042"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2020",
+      "title": "DRAN: Densely Reversed Attention Based Convolutional Network for Diabetic Retinopathy Detection",
+      "authors": "Cam-Hao Hua, Thien Huynh-The, Sungyoung Lee",
+      "venue": "The 42st International Engineering in Medicine and Biology Conference (EMBC), Montréal, Québec, Canada, July 20-24, 2020.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9175355"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2020",
+      "title": "Learning Geometric Features With Dual-Stream CNN For 3D Action Recognition",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Nguyen Anh Tu, Dong-Seong Kim",
+      "venue": "ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Barcelone, Spain, May 4-8, 2020, pp. 2353-2357.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9054392"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2020",
+      "title": "Exploiting a low-cost CNN with skip connection for robust automatic modulation classification",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Jae-Woo Kim, Seung-Hwan Kim, Dong-Seong Kim",
+      "venue": "2020 IEEE Wireless Communications and Networking Conference (WCNC), Seoul, South Korea, April 6-9, 2020, pp. 1-6.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9120667"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2020",
+      "title": "3D Action Recognition Exploiting Hierarchical Deep Feature Fusion Model",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Nguyen Anh Tu, Jae-Woo Kim, Seung-Hwan Kim, Dong-Seong Kim",
+      "venue": "International Conference on Ubiquitous Information Management and Communication (IMCOM), Taichung, Taiwan, Jan. 3-5, 2020, pp. 1-3.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9001766"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2020",
+      "title": "Convolutional Network with Densely Backward Attention for Facial Expression Recognition",
+      "authors": "Cam-Hao Hua, Thien Huynh-The, Hyunseok Seo, Sungyoung Lee",
+      "venue": "International Conference on Ubiquitous Information Management and Communication (IMCOM), Taichung, Taiwan, Jan. 3-5, 2020, pp. 1-6.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9001686"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2020",
+      "title": "Distributed Feature Extraction on Apache Spark for Human Action Recognition",
+      "authors": "Anh Tu Nguyen, Thien Huynh-The, Kok-Seng Wong, Dinh-Mao Bui, Young-Koo Lee",
+      "venue": "International Conference on Ubiquitous Information Management and Communication (IMCOM), Taichung, Taiwan, Jan. 3-5, 2020, pp. 1-6.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/9001680"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2019",
+      "title": "Scalable video classification using bag of visual words on Spark",
+      "authors": "Anh Tu Nguyen, Thien Huynh-The, Young-Koo Lee",
+      "venue": "2019 International Conference on Digital Image Computing: Techniques and Applications (DICTA), Perth, Australia, Dec. 2-4, 2019, pp. 1-8.",
+      "links": [
+        "https://ieeexplore.ieee.org/abstract/document/8945874"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2019",
+      "title": "Robust Image Watermarking Framework Powered by Convolutional Encoder-Decoder Network",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Nguyen Anh Tu, Dong-Seong Kim",
+      "venue": "2019 International Conference on Digital Image Computing: Techniques and Applications (DICTA), Perth, Australia, Dec. 2-4, 2019, pp. 1-7.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/8945866"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2019",
+      "title": "Pose-Based Identification Using Deep Learning for Military Surveillance Systems",
+      "authors": "Ali Aouto, Thien Huynh-The, Jae-Min Lee, Dong-Seong Ki",
+      "venue": "2019 International Conference on Information and Communication Technology Convergence (ICTC), Jeju Island, Korea (South), 2019, pp. 626-629.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/8939983"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2019",
+      "title": "Data Augmentation For CNN-Based 3D Action Recognition on Small-Scale Datasets",
+      "authors": "Thien Huynh-The, Dong-Seong Kim",
+      "venue": "IEEE International Conference on Industrial Informatics (INDIN), Helsinki, Finland, July 22-25, 2019, pp. 239-244.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/8972313"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2019",
+      "title": "Retinal Vessel Segmentation using Round-wise Features Aggregation on Bracket-shaped Convolutional Neural Networks",
+      "authors": "Cam-Hao Hua, Thien Huynh-The, Sungyoung Lee",
+      "venue": "The 41st International Engineering in Medicine and Biology Conference (EMBC), Berlin, Germany, July 23-27, 2019, pp. 36-39.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/8856552"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2019",
+      "title": "Visualizing Inertial Data For Wearable Sensor Based Daily Life Activity Recognition Using Convolutional Neural Network",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Dong-Seong Kim",
+      "venue": "The 41st International Engineering in Medicine and Biology Conference (EMBC), Berlin, Germany, July 23-27, 2019, pp. 2478-2481.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/8857366"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2019",
+      "title": "Learning Action Images Using Deep Convolutional Neural Networks For 3D Action Recognition",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Dong-Seong Kim",
+      "venue": "IEEE Sensors Applications Symposium (SAS), Sophia Antipolis, France, 2019, pp. 1-6.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/8705977"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2018",
+      "title": "Convolutional Networks with Bracket-style Decoder for Semantic Scene Segmentation",
+      "authors": "Cam-Hao Hua, Thien Huynh-The, Sungyoung Lee",
+      "venue": "2018 IEEE International Conference on Systems, Man, and Cybernetics (SMC), Miyazaki, Japan, 2018, pp. 2980-2985.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/8616502"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2017",
+      "title": "ADM-HIPaR: An Efficient Background Subtraction Approach",
+      "authors": "Thien Huynh-The, Sungyoung Lee, Cam-Hao Hua",
+      "venue": "2017 14th IEEE International Conference on Advanced Video and Signal Based Surveillance (AVSS), Lecce, Italy, Aug 29- Sep 1, 2017, pp. 1-6.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/8078536"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2017",
+      "title": "Color Image Watermarking Using Selective MSB-LSB Embedding And 2D Otsu Thresholding",
+      "authors": "Thien Huynh-The, Sungyoung Lee",
+      "venue": "2017 IEEE International Conference on Systems, Man, and Cybernetics (SMC), Banff, Canada, 2017, pp. 1333-1338.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/8122798"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2017",
+      "title": "Improving NIC Algorithm Using Different Binary Structure Elements For Multi-modal Foreground Detection",
+      "authors": "Thien Huynh-The, Cam-Hao Hua, Sungyoung Lee",
+      "venue": "11th International Conference on Ubiquitous Information Management and Communication (IMCOM), Beppu, Japan, 2017.",
+      "links": [
+        "https://dl.acm.org/doi/10.1145/3022227.3022337"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2016",
+      "title": "Describing Body-Pose Feature - Poselet - Activity Relationship Using Pachinko Allocation Model",
+      "authors": "Thien Huynh-The, Ba-Vui Le and Sungyoung Lee",
+      "venue": "2016 IEEE International Conference on Systems, Man, and Cybernetics (SMC), Budapest, Hungary, 2016, pp. 40-45.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/7844218"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2016",
+      "title": "Fuzzy Fault Detection in IaaS Cloud Computing",
+      "authors": "Dinh-Mao Bui, Thien Huynh-The, Sungyoung Lee",
+      "venue": "10th International Conference on Ubiquitous Information Management and Communication (IMCOM), Danang, Vietnam, 2016, pp. 1-6.",
+      "links": [
+        "https://dl.acm.org/doi/10.1145/2857546.2857612"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2016",
+      "title": "An Interactive Activity Recognition Approach Using Articulated-Body Estimation and Pose-Based Features",
+      "authors": "Thuong Le-Tien, Thien Huynh-The, Sungyoung Lee, Yongik Yoon",
+      "venue": "10th International Conference on Ubiquitous Information Management and Communication (IMCOM), Danang, Vietnam, 2016, pp. 1-8.",
+      "links": [
+        "https://dl.acm.org/doi/10.1145/2857546.2857649"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2016",
+      "title": "Improved PAM-based traffic behavior recognition using trajectory-wise features",
+      "authors": "Thien Huynh-The, Dinh-Mao Bui, Sungyoung Lee, Yongik Yoon",
+      "venue": "2016 International Conference on Big Data and Smart Computing (BigComp), Hong Kong, 2016, pp. 257-260.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/7425922"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2016",
+      "title": "Energy savings in processor based on prediction technique",
+      "authors": "Dinh Mao Bui, Thien Huynh-The, Sungyoung Lee, Yongik Yoon, Sungik Jun",
+      "venue": "2016 International Conference on Information Networking (ICOIN), Kota Kinabalu, Malaysia, 2016, pp. 147-150.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/7427104"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2015",
+      "title": "Replication Management Framework for HDFS Based on Prediction Technique",
+      "authors": "Dinh Mao Bui, Thien Huynh-The, Sungyoung Lee, Bin Li, Jin Wang",
+      "venue": "Third International Conference on Advanced Cloud and Big Data, Yangzhou, China, 2015, pp. 58-63.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/7435453"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2015",
+      "title": "EAP: Energy-Awareness Predictor in Multicore CPU",
+      "authors": "Dinh-Mao Bui, Thien Huynh-The, Yongik Yoon, Sungik Jun, Sungyoung Lee",
+      "venue": "10th KIPS International Conference on Ubiquitous Information Technologies and Applications, Cebu, Philippines, 2015, pp. 361-366.",
+      "links": [
+        "https://link.springer.com/chapter/10.1007/978-981-10-0281-6_52"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2015",
+      "title": "Interactive Activity Recognition Using Articulated-Pose Features on Spatio-Temporal Relation",
+      "authors": "Thien Huynh-The, Dinh-Mao Bui, Yongik Yoon, Sungyoung Lee",
+      "venue": "10th KIPS International Conference on Ubiquitous Information Technologies and Applications, Cebu, Philippines, 2015, pp. 345-351.",
+      "links": [
+        "https://link.springer.com/chapter/10.1007%2F978-981-10-0281-6_50"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2015",
+      "title": "Mining human behavior for health promotion",
+      "authors": "Oresti Banos, Jaehun Bang, Taeho Hur, Muhammad Hameed Siddiqi, Huynh-The Thien, Le-Ba Vui, Wajahat Ali Khan, Taqdir Ali, Claudia Villalonga, Sungyoung Lee",
+      "venue": "37th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), Milan, 2015, pp. 5062-5065.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/7319529"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2015",
+      "title": "Complexity reduction for Gaussian process regression in spatio-temporal prediction",
+      "authors": "Dinh Mao Bui, Thien Huynh-The, Sungyoung Lee, Yongik Yoon",
+      "venue": "2015 International Conference on Advanced Technologies for Communications (ATC 2015), Ho Chi Minh, 2015, pp. 326-331.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/7388344"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2015",
+      "title": "PAM-based flexible generative topic model for 3D interactive activity recognition",
+      "authors": "Thien Huynh-The, Oresti Banos, Ba-Vui Le, Dinh-Mao Bui, Sungyoung Lee, Yongik Yoon, Thuong Le-Tien",
+      "venue": "2015 International Conference on Advanced Technologies for Communications (ATC 2015), Ho Chi Minh, 2015, pp. 117-122.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/7388302"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2015",
+      "title": "Background subtraction with neighbor-based intensity correction algorithm",
+      "authors": "Thien Huynh-The, Oresti Banos, Ba-Vui Le, Dinh-Mao Bui, Sungyoung Lee, Yongik Yoon, Thuong Le-Tien",
+      "venue": "2015 International Conference on Advanced Technologies for Communications (ATC 2015), Ho Chi Minh, 2015, pp. 26-31.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/7388331"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2015",
+      "title": "An Innovative Platform for Person-Centric Health and Wellness Support",
+      "authors": "Oresti Banos, Thien Huynh-The et al.",
+      "venue": "International Work-Conference on Bioinformatics and Biomedical Engineering, Granada, Spain, 2015.",
+      "links": [
+        "https://link.springer.com/chapter/10.1007/978-3-319-16480-9_14"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2015",
+      "title": "A novel watermarking scheme for image authentication in social networks",
+      "authors": "Thien Huynh-The, Oresti Banos, Sungyoung Lee, Yongik Yoon, Thuong Le-Tien",
+      "venue": "9th International Conference on Ubiquitous Information Management and Communication (IMCOM), Bali, Indonesia, 2015, pp. 1-8.",
+      "links": [
+        "https://dl.acm.org/doi/10.1145/2701126.2701237"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2014",
+      "title": "PAM-based Behavior Modelling",
+      "authors": "Thien Huynh-The, Ba-Vui Le, Muhammad Fahim, Sungyoung Lee, Yongik Yoon, Byeong Ho Kang",
+      "venue": "6th International Work-Conference Ambient Assisted Living and Daily Activities (IWAAL 2014), Belfast, UK, 2014, pp:34-37.",
+      "links": [
+        "https://link.springer.com/chapter/10.1007/978-3-319-13105-4_6"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2014",
+      "title": "A DWT-based image watermarking approach using quantization on filtered blocks",
+      "authors": "Thien Huynh-The, Sungyoung Lee, Pham-Chi Hieu, Thuong Le-Tien",
+      "venue": "2014 International Conference on Advanced Technologies for Communications (ATC 2014), Hanoi, 2014, pp. 280-285.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/7043398"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2014",
+      "title": "Traffic Sign Recognition using Multi-class morphological detection",
+      "authors": "Thien Huynh-The, Hai Nguyen Thanh, Hung Tran Cong",
+      "venue": "2014 International Conference on Advanced Technologies for Communications (ATC 2014), Hanoi, 2014, pp. 274-279.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/7043397"
+      ]
+    },
+    {
+      "type": 1,
+      "year": "2013",
+      "title": "Brightness preserving weighted dynamic range histogram equalization for image contrast enhancement",
+      "authors": "Thien Huynh-The, Thuong Le-Tien",
+      "venue": "2013 International Conference on Advanced Technologies for Communications (ATC 2013), Ho Chi Minh, 2013, pp. 386-391.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/6698142"
+      ]
+    },
+    {
+      "type": 2,
+      "year": "2016",
+      "title": "Neighbor-based Intensity Correction Device, Thereof Background Acquisition Device and Method Thereof",
+      "authors": "Thien Huynh-The, Sungyoung Lee",
+      "venue": "(이웃 기반의 강도 보정 장치, 백그라운드 획득 장치 및 그 방법), Applicant: University-Industry Cooperation Group of Kyung Hee University, Registration No. 1016310230000 (2016.06.09).",
+      "links": []
+    },
+    {
+      "type": 2,
+      "year": "2017",
+      "title": "Method of Modeling a Video-based Interactive Activity Using The Skeleton Posture Dataset",
+      "authors": "Thien Huynh-The, Sungyoung Lee , YongIk Yoon",
+      "venue": "(스켈레톤 자세 데이터세트를 이용한 비디오 기반 상호 활동 모델링 방법), Applicant: University-Industry Cooperation Group of Kyung Hee University and 숙명여자대학교 산학협력단, Registration No. 1017620100000 (2017.07.28).",
+      "links": []
+    },
+    {
+      "type": 2,
+      "year": "2019",
+      "title": "Method and System for Background Estimation of Scene Comprising At Least One Frame",
+      "authors": "Thien Huynh-The, Sungyoung Lee",
+      "venue": "(하나 이상의 프레임을 포함하는 장면의 배경 추정 방법 및 시스템), Applicant: University-Industry Cooperation Group of Kyung Hee University, Registration No. 1020319410000 (2019.10.07).",
+      "links": []
+    }
+  ]
+};
