@@ -11,20 +11,93 @@ const old='https://sites.google.com/site/thienhuynhthe/';
 const git='https://github.com/ThienHuynhThe';
 const school=()=>t('Ho Chi Minh City University of Technology and Engineering','Trường Đại học Công nghệ Kỹ thuật TP. Hồ Chí Minh');
 const types=()=>t(['Journal','Conference','Patent'],['Tạp chí','Hội nghị','Bằng sáng chế']);
-function paper(p){
- const links=p.links.map(u=>link(u,u.includes('github')?t('Code','Mã nguồn'):u.includes('drive.google')?t('Slides','Trình chiếu'):t('Source','Nguồn'))).join('');
- return row(p.year+' · '+types()[p.type],escapeText(p.title),`<p>${escapeText(p.authors).replace(/Thien Huynh[- ]The/gi,'<strong>$&</strong>')}</p><p><em>${escapeText(p.venue)}</em></p><div class="links">${links}</div>`)
+const byId=id=>db.papers.find(p=>p.id===id);
+const areas=()=>t(['Spectrum sensing & radar','Signal processing & channel estimation','AI, distributed computing & applications','Computer vision & imaging','Human activity & behavior','Wireless networks & IoT'],['Cảm biến phổ và radar','Xử lý tín hiệu và ước lượng kênh','AI, điện toán phân tán và ứng dụng','Thị giác máy tính và xử lý ảnh','Hoạt động và hành vi con người','Mạng vô tuyến và IoT']);
+const selected=['ht001','ht025','ht012','ht023','ht098','ht100','ht110','ht136'];
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('đ','d').replace(/[^\p{L}\d]+/gu,' ').trim();
+const citation=p=>p.authors+', “'+p.title+',” '+p.venue;
+const source=p=>p.links.find(u=>!u.includes('drive.google')&&!u.includes('github.com'));
+function compact(p){
+ return `<li>${source(p)?link(source(p),escapeText(p.title)):escapeText(p.title)} <small>· ${p.year}</small></li>`
 }
-let q='',year='',kind='',limit=12;
+function paper(p){
+ const links=p.links.map(u=>link(u,u.includes('github')?t('Code','Mã nguồn'):u.includes('drive.google')?t('Slides','Trình chiếu'):t('Publisher','Nhà xuất bản'))).join('');
+ const title=escapeText(p.title);
+ return row(`${p.year} · ${types()[p.type]} · ${areas()[p.area]}`,title,`<p>${escapeText(p.authors).replace(/Thien Huynh[- ]The|Huynh-The Thien/gi,'<strong>$&</strong>')}</p><p><em>${escapeText(p.venue)}</em></p><div class="links">${links}<button class="plain" data-copy="${p.id}">${t('Copy citation','Sao chép trích dẫn')}</button></div>`)
+}
+let q='',year='',kind='',area='',limit=12,mode='',order='recent',matches=[];
+const count=typ=>db.papers.filter(p=>p.type===typ).length;
+const options=(items,all)=>`<option value="">${all}</option>`+items.map((n,i)=>`<option value="${i}">${n}</option>`).join('');
 function publications(){
- const all=t('All years','Tất cả các năm'),placeholder=t('Search by title, author or venue','Tìm tiêu đề, tác giả, tạp chí hoặc hội nghị');
- return group(names()[2],types().map((n,i)=>db.papers.filter(p=>p.type===i).length+' '+n.toLowerCase()+(vi?'':i===2?'s':' papers')).join(' &nbsp; · &nbsp; ')+`<div class="filters"><input type="search" aria-label="${placeholder}" placeholder="${placeholder}" id="query"><select id="kind" aria-label="${t('Type','Loại')}"><option value="">${t('All types','Tất cả loại')}</option>${types().map((n,i)=>`<option value="${i}">${n}</option>`).join('')}</select><select id="year" aria-label="${all}"><option value="">${all}</option>${[...new Set(db.papers.map(p=>p.year))].sort().reverse().map(y=>`<option>${y}</option>`).join('')}</select></div><div id="results"></div>`,link(db.urls[1],'Google Scholar'))
+ const ph=t('Title, author, venue or year','Tên bài, tác giả, nơi công bố hoặc năm');
+ return group(names()[2],`<p>${t(count(0)+' journal papers · '+count(1)+' conference papers · '+count(2)+' patents',count(0)+' bài tạp chí · '+count(1)+' bài hội nghị · '+count(2)+' bằng sáng chế')}</p>
+ <div class="filters"><input type="search" aria-label="${ph}" placeholder="${ph}" id="query">
+ <select id="mode" aria-label="${t('Collection','Danh mục')}"><option value="">${t('All works','Tất cả công trình')}</option><option value="selected">${t('Selected works','Công trình tiêu biểu')}</option><option value="code">${t('With code','Có mã nguồn')}</option></select>
+ <select id="area" aria-label="${t('Topic','Chủ đề')}">${options(areas(),t('All topics','Tất cả chủ đề'))}</select>
+ <select id="kind" aria-label="${t('Type','Loại')}">${options(types(),t('All types','Tất cả loại'))}</select>
+ <select id="year" aria-label="${t('Year','Năm')}"><option value="">${t('All years','Tất cả các năm')}</option>${[...new Set(db.papers.map(p=>p.year))].sort().reverse().map(y=>`<option>${y}</option>`).join('')}</select>
+ <select id="order" aria-label="${t('Order','Thứ tự')}"><option value="recent">${t('Newest first','Mới nhất')}</option><option value="old">${t('Oldest first','Cũ nhất')}</option><option value="az">A–Z</option></select>
+ <button id="reset" class="plain">${t('Reset','Đặt lại')}</button></div><div id="results"></div>`,link(db.urls[1],'Google Scholar'))
 }
 function filter(){
- const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('đ','d');
- const items=db.papers.filter(p=>(kind===''||+kind===p.type)&&(!year||year===p.year)&&norm(q).trim().split(/\s+/).every(w=>norm(p.title+' '+p.authors+' '+p.venue).includes(w)));
- $('#results').innerHTML=`<p aria-live="polite">${items.length} ${t('results','kết quả')}</p>`+items.slice(0,limit).map(paper).join('')+(items.length>limit?`<br><button id="more">${t('Show more','Xem thêm')} ↓</button>`:'');
- if($('#more'))$('#more').onclick=()=>{limit+=20;filter()}
+ const words=norm(q).split(' ');
+ matches=db.papers.filter(p=>(kind===''||+kind===p.type)&&(!year||year===p.year)&&(area===''||+area===p.area)&&(!mode||(mode==='selected'?selected.includes(p.id):p.links.some(u=>u.includes('github.com'))))&&words.every(w=>norm(citation(p)+' '+p.year).includes(w)));
+ matches.sort((a,b)=>order==='az'?a.title.localeCompare(b.title):order==='old'?a.year-b.year:b.year-a.year);
+ $('#results').innerHTML=`<div class="status"><span aria-live="polite">${matches.length} ${t('results','kết quả')}</span>${matches.length?'<button class="plain" id="export">'+t('Download citations (.txt)','Tải trích dẫn (.txt)')+'</button>':t('Try another keyword or reset filters.','Thử từ khóa khác hoặc đặt lại bộ lọc.')}</div>`+matches.slice(0,limit).map(paper).join('')+(matches.length>limit?`<br><button id="more">${t('Show more','Xem thêm')} ↓</button>`:'');
+ if($('#more'))$('#more').onclick=()=>{limit+=20;filter()};
+ if($('#export'))$('#export').onclick=()=>{
+ const a=document.createElement('a');a.download='HuynhThe-publications.txt';a.href=URL.createObjectURL(new Blob([matches.map(p=>citation(p)+(source(p)?'\n'+source(p):'')).join('\n\n')],{type:'text/plain;charset=utf-8'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+}
+function initPubs(){
+ const params=new URLSearchParams(location.hash.split('?')[1]);
+ q=params.get('q')||'';kind=params.get('kind')||'';year=params.get('year')||'';area=params.get('area')||'';mode=params.get('mode')||'';order=params.get('order')||'recent';limit=12;
+ for(const [k,v] of Object.entries({query:q,year,kind,area,mode,order}))$('#'+k).value=v;
+ $('.filters').oninput=()=>{
+ q=$('#query').value;kind=$('#kind').value;year=$('#year').value;area=$('#area').value;mode=$('#mode').value;order=$('#order').value;limit=12;
+ const par=new URLSearchParams();for(const [k,v] of Object.entries({q,year,kind,area,mode,order}))if(v&&v!=='recent')par.set(k,v);
+ history.replaceState(null,'','#publications'+(par.size?'?'+par:''));filter()
+ };
+ $('#reset').onclick=()=>{history.replaceState(null,'','#publications');initPubs()};
+ $('#results').onclick=async e=>{
+ const b=e.target.closest('[data-copy]');if(!b)return;
+ const text=citation(byId(b.dataset.copy));
+ try{await navigator.clipboard.writeText(text);b.textContent=t('Copied','Đã sao chép')}
+ catch{const box=document.createElement('textarea');box.value=text;box.readOnly=true;box.setAttribute('aria-label',t('Citation','Trích dẫn'));b.replaceWith(box);box.select()}
+ };filter()
+}
+function topics(){
+ const themes=[
+ ['Radar waveforms and spectrum sensing','Dạng sóng radar và cảm biến phổ','When radar and communication signals overlap, a receiver must locate occupied frequency bands and distinguish the waveforms. We study time–frequency representations and neural networks that classify short observations or segment a spectrogram.','Khi tín hiệu radar và thông tin chồng lấn, máy thu cần xác định vùng phổ bị chiếm dụng và phân biệt các dạng sóng. Nhóm nghiên cứu biểu diễn thời gian – tần số và mạng nơ-ron để phân loại đoạn tín hiệu ngắn hoặc phân đoạn phổ đồ.',0,[0,1],[1,25,86]],
+ ['Modulation recognition and channel estimation','Nhận dạng điều chế và ước lượng kênh','How much can a receiver infer from a short sequence of samples? MCNet uses several convolutional blocks to recognize modulation. Related work studies channel estimation from pilot signals in MIMO systems.','Máy thu có thể suy ra những gì từ một chuỗi mẫu ngắn? MCNet dùng nhiều khối tích chập để nhận dạng điều chế. Một hướng liên quan là ước lượng kênh từ tín hiệu hoa tiêu trong hệ thống MIMO.',1,[2,3],[98,33,12]],
+ ['AI and semantic communications','AI và truyền thông ngữ nghĩa','We study which features of an image to transmit when bandwidth is limited, how to reconstruct an image at the receiver and how to train models across distributed devices.','Nhóm nghiên cứu cách chọn đặc trưng ảnh cần truyền khi băng thông hạn chế, tái tạo ảnh ở máy thu và huấn luyện mô hình trên nhiều thiết bị phân tán.',2,[],[23,4,24]],
+ ['Human activity recognition','Nhận dạng hoạt động của con người','A sequence of 3D joints describes both posture and movement. We encode changes in posture as images and study the distances and angles between joints when two people interact.','Chuỗi tọa độ khớp 3D mô tả tư thế và chuyển động. Nhóm mã hóa sự thay đổi tư thế thành ảnh, đồng thời nghiên cứu khoảng cách và góc giữa các khớp khi hai người tương tác.',4,[4,6],[99,100,112]],
+ ['Scene understanding and image authentication','Phân tích cảnh và xác thực ảnh','We examine how to separate moving objects from a changing background, label points in road scenes and embed a watermark that can later be recovered to verify image content.','Nhóm nghiên cứu cách tách vật thể chuyển động khi nền thay đổi, gán nhãn từng điểm trong cảnh giao thông và nhúng thủy vân có thể trích xuất để xác thực nội dung ảnh.',3,[5,7,8],[110,136,108]],
+ ['Wireless networks and IoT','Mạng vô tuyến và IoT','These studies examine how transmission reliability, delay and energy use change with radio conditions and with the allocation of computing resources.','Các nghiên cứu xem xét độ tin cậy, độ trễ và năng lượng tiêu thụ thay đổi ra sao theo điều kiện truyền sóng và cách phân bổ tài nguyên tính toán.',5,[],[31,54,56]]];
+ const caps=t(['LPI radar recognition system','LPI-Net architecture','MCNet architecture','MCNet convolutional blocks','3D joint sequences for action recognition','NIC foreground detection','Features for human interaction recognition','Watermark embedding','Watermark embedding and extraction'],['Hệ thống nhận dạng radar LPI','Kiến trúc LPI-Net','Kiến trúc MCNet','Các khối tích chập của MCNet','Chuỗi khớp 3D cho nhận dạng hành động','Phát hiện tiền cảnh bằng NIC','Đặc trưng nhận dạng tương tác giữa người với người','Quy trình nhúng thủy vân','Nhúng và trích xuất thủy vân']);
+ return themes.map(([en,v,body,bvi,k,figs,ids],i)=>`<details class="theme" ${i===0?'open':''}><summary>${t(en,v)}</summary><p>${t(body,bvi)}</p>${figs.map(j=>`<figure><button data-fig="${j}" aria-label="${caps[j]}"><img loading="lazy" src="${db.figures[j]}" alt="${caps[j]}"></button><figcaption>${caps[j]}</figcaption></figure>`).join('')}<b>${t('Related papers','Bài báo liên quan')}</b><ul>${ids.map(n=>compact(byId('ht'+String(n).padStart(3,'0')))).join('')}</ul><a href="#publications?area=${k}">${t('Browse this topic','Xem theo chủ đề')} →</a></details>`).join('')
+}
+function lab(){
+ const groups=t(['PhD students','Undergraduate researchers','Alumni'],['Nghiên cứu sinh','Sinh viên nghiên cứu','Cựu thành viên']);
+ const majors=t(['Electronics and Telecommunications','Embedded Systems and IoT','Computer Engineering','Computer Science and Engineering'],['Điện tử viễn thông','Hệ thống nhúng và IoT','Kỹ thuật máy tính','Khoa học và Kỹ thuật máy tính']);
+ const topics=t(['Channel estimation with deep learning','Signal classification and spectrum sensing','Video processing and object detection','Wireless communications and networking','Signal processing, spectrum sensing and deep learning','Intrusion detection and spectrum sensing','Spectrum sensing with deep learning','Road scene segmentation from 3D LiDAR','Intrusion detection and remote sensing','Indoor positioning','Semantic segmentation of aerial LiDAR','Identification of 5G signals','Object detection in LiDAR point clouds','Semantic segmentation of LiDAR point clouds'],['Ước lượng kênh bằng học sâu','Phân loại tín hiệu và cảm biến phổ','Xử lý video và phát hiện vật thể','Truyền thông và mạng vô tuyến','Xử lý tín hiệu, cảm biến phổ và học sâu','Phát hiện xâm nhập và cảm biến phổ','Cảm biến phổ bằng học sâu','Phân đoạn cảnh giao thông từ LiDAR 3D','Phát hiện xâm nhập và viễn thám','Định vị trong nhà','Phân đoạn ngữ nghĩa dữ liệu LiDAR trên không','Nhận dạng tín hiệu 5G','Phát hiện vật thể trong đám mây điểm LiDAR','Phân đoạn ngữ nghĩa đám mây điểm LiDAR']);
+ function member(m){
+ const initials=m.name.replace(/\(.*?\) /,'').split(' ').map(w=>w[0]).slice(-2).join('');
+ return `<article class="member">${m.photo?`<img loading="lazy" src="${m.photo}" alt="${m.name}">`:`<span class="initial">${initials}</span>`}<div><h3>${m.name}</h3><small>${majors[m.major]} · ${m.year}</small>${m.topic===null?'':`<p>${topics[m.topic]}</p>`}
+ ${m.papers.length?`<details><summary>${t('Publications','Công bố')} (${m.papers.length})</summary><ul>${m.papers.map(id=>compact(byId(id))).join('')}</ul></details>`:''}
+ ${m.thesis?`<details><summary>${t('Thesis and materials','Đồ án và tài liệu')}</summary><p>${m.thesis[0]}</p><div class="links">${m.thesis.slice(1).map((url,j)=>link(url,['PDF','LaTeX',t('Slides','Trình chiếu')].slice(4-m.thesis.length)[j])).join('')}</div></details>`:''}</div></article>`
+ }
+ return group('IMAC Lab','<h3>Intelligent Multimedia &amp; Advanced Computing Lab</h3><p>'+t('Our students work on wireless signals, computer vision and learning from multimedia data. Expand a profile to find associated publications and thesis materials.','Nhóm nghiên cứu tín hiệu vô tuyến, thị giác máy tính và học máy trên dữ liệu đa phương tiện. Mở từng mục trong hồ sơ để xem công bố và tài liệu đồ án.')+'</p>'+`<input id="memberQuery" type="search" aria-label="${t('Find a member','Tìm thành viên')}" placeholder="${t('Find a member or topic','Tìm thành viên hoặc chủ đề')}"><span id="memberTotal" aria-live="polite"></span>`,link(old+'imac-lab',t('Lab archive','Tư liệu nhóm')))+groups.map((g,k)=>group(g,db.people.filter(m=>m.group===k).map(member).join(''))).join('')
+}
+function initLab(){
+ const search=$('#memberQuery');
+ search.oninput=()=>{
+ let total=0;
+ for(const el of document.querySelectorAll('.member')){
+ const txt=norm(el.textContent);el.hidden=!norm(search.value).split(' ').every(w=>txt.includes(w));if(!el.hidden)total++
+ }
+ for(const el of document.querySelectorAll('main section:not(:first-child)'))el.hidden=!el.querySelector('.member:not([hidden])');
+ $('#memberTotal').textContent=' '+total+' / '+db.people.length
+ };search.oninput()
 }
 function research(){
  const projects=[
@@ -39,10 +112,6 @@ function research(){
  return group(names()[1],topics(),link(old+'research',t('Research archive','Tư liệu nghiên cứu')))+group(t('Funded projects','Đề tài được tài trợ'),projects.map(([d,id,en,v])=>row(d,t(en,v),'<p>'+id+'</p>')).join(''))+
  group(t('Demos','Video minh họa'),list([link('https://drive.google.com/file/d/1KQ8Qz0WxRIYxYfOUEFXQ7Tgrj0Vv-1Mm/view',t('A virtual classroom','Lớp học ảo')),link('https://drive.google.com/file/d/1rPKH4863Z-pNuggbdYKxsdWmEyh3Ftve/view',t('Controlling IoT devices in VR','Điều khiển thiết bị IoT bằng kính thực tế ảo'))]))
 }
-function lab(){
- return group('IMAC Lab','<h3>Intelligent Multimedia &amp; Advanced Computing Lab</h3><p>'+t('Our group studies how neural networks can interpret radio signals, images and video. Student projects range from estimating wireless channels to identifying objects in LiDAR point clouds.','Nhóm nghiên cứu cách mạng nơ-ron xử lý tín hiệu vô tuyến, ảnh và video. Các đề tài của sinh viên trải rộng từ ước lượng kênh vô tuyến đến phát hiện vật thể trong đám mây điểm LiDAR.')+'</p>',link(old+'imac-lab',t('Student profiles','Hồ sơ thành viên')))+
- [[0,4,t('PhD students','Nghiên cứu sinh')],[4,9,t('Undergraduate researchers','Sinh viên nghiên cứu')],[9,22,t('Alumni','Cựu thành viên')]].map(([a,b,n])=>group(n,'<div class="grid">'+db.people.slice(a,b).map(([name,date])=>`<div class="card"><h3>${name}</h3><p>${date}</p></div>`).join('')+'</div>')).join('')
-}
 function teaching(){
  const courses=t(['AI Foundations and Applications','Machine Learning and AI','Virtual Reality Systems','C Programming','Digital Image Processing','Applied Machine Learning','Advanced Topics in ICC','Blockchain Foundations and Applications','Deep Learning Literature and Applications','Introduction to Embedded Systems and IoT'],['Cơ sở và ứng dụng AI','Học máy và Trí tuệ nhân tạo','Hệ thống thực tế ảo','Lập trình C','Xử lý ảnh số','Học máy ứng dụng','Chuyên đề nâng cao về ICC','Cơ sở và ứng dụng blockchain','Nghiên cứu và ứng dụng học sâu','Nhập môn hệ thống nhúng và IoT']);
  return group(names()[4],[[0,1,5,8],[2,4],[3,9,6,7]].map((ids,i)=>row(['AI & ML',t('Vision & VR','Thị giác & VR'),t('Engineering','Kỹ thuật')][i],'',ids.map(k=>'<p>'+courses[k]+'</p>').join(''))).join(''),link(old+'teaching',t('Semester archive','Lịch sử giảng dạy')))+
@@ -56,7 +125,6 @@ const dept=()=>t('Department of Electronics and Information Engineering','Bộ m
 const lecturer=()=>t('Lecturer','Giảng viên');
 const ul=a=>'<ul>'+a.map(s=>'<li>'+s+'</li>').join('')+'</ul>';
 const section=(id,title,body)=>`<div id="${id}">${group(title,body)}</div>`;
-function topics(){return ul(t(['Radio signal identification, waveform classification and channel estimation','Spectrum sensing for integrated radar and communication systems','Image processing, object detection and human action recognition','Machine learning and deep learning for wireless communications and computer vision'],['Nhận dạng tín hiệu vô tuyến, phân loại dạng sóng và ước lượng kênh','Cảm biến phổ cho hệ thống tích hợp radar và thông tin','Xử lý ảnh, phát hiện vật thể và nhận dạng hành động','Học máy và học sâu trong truyền thông vô tuyến và thị giác máy tính']))}
 function honors(){return ul([
  '2025 · '+t('Exemplary Editor','Biên tập viên tiêu biểu')+', <em>IEEE Communications Letters</em>',
  '2023, 2024, 2025 · '+t('Best Paper Awards','Giải bài báo xuất sắc')+', ATC',
@@ -80,7 +148,7 @@ function home(){
  '<b>09/2022 – '+t('present','nay')+'</b> · '+lecturer()+', HCM-UTE',
  '<b>09/2018 – 05/2022</b> · '+post+', ICT Convergence Research Center, Kumoh National Institute of Technology',
  '<b>03/2018 – 08/2018</b> · '+post+', Ubiquitous Computing Laboratory, Kyung Hee University']))+
- section(ids[2],headings[2],topics()+`<a href="#research">${t('Research projects','Đề tài nghiên cứu')}</a> · <a href="#publications">${names()[2]}</a>`)+
+ section(ids[2],headings[2],ul(t(["Radio and radar signal processing","Machine learning for wireless networks","Vision, human activity recognition and image authentication"],["Xử lý tín hiệu vô tuyến và radar","Học máy cho mạng vô tuyến","Thị giác máy tính, nhận dạng hành động và xác thực ảnh"]))+`<a href="#research">${t('Research projects','Đề tài nghiên cứu')}</a> · <a href="#publications?mode=selected">${t("Selected publications","Công bố tiêu biểu")}</a>`)+
  section(ids[3],headings[3],honors()+`<a href="#awards">${t('Professional service and photos','Hoạt động học thuật và hình ảnh')}</a>`)+
  section(ids[4],headings[4],`<p>${dept()}<br>${school()}<br>${t('Room C401, 1 Vo Van Ngan Street, Ho Chi Minh City, Vietnam','Phòng C401, 1 Võ Văn Ngân, TP. Hồ Chí Minh, Việt Nam')}<br><a href="mailto:thienht@hcmute.edu.vn">thienht@hcmute.edu.vn</a></p>`)
 }
@@ -106,7 +174,7 @@ function closeMenus(){
  }
 }
 function render(){
- const hash=location.hash.slice(1),i=Math.max(0,pages.indexOf(hash));
+ const hash=location.hash.slice(1).split("?")[0],i=Math.max(0,pages.indexOf(hash));
  const labels=names();
  document.documentElement.lang=t('en','vi');document.title=labels[i]+' · '+nameText()+' | HCM-UTE';
  closeMenus();sidebar();
@@ -115,10 +183,7 @@ function render(){
  $('nav').innerHTML=[3,1,2,4,5].map(k=>`<a href="#${pages[k]}" ${k===i?'aria-current="page"':''}>${labels[k]}</a>`).join('')+link(db.urls[0],'CV');
  $('#language').textContent=t('Tiếng Việt','English');
  $('main').innerHTML=[home,research,publications,lab,teaching,awards][i]();
- if(i===2){
- $('#query').value=q;$('#kind').value=kind;$('#year').value=year;
- $('.filters').oninput=()=>{q=$('#query').value;kind=$('#kind').value;year=$('#year').value;limit=12;filter()};filter()
- }
+ if(i===2)initPubs();if(i===3)initLab();
  const anchor=i===0&&document.getElementById(hash);
  if(anchor&&$('main').contains(anchor))anchor.scrollIntoView();else scrollTo(0,0)
 }
@@ -128,4 +193,10 @@ for(const [id,target] of [['menu','nav'],['follow','social']]){
 }
 $('nav').onclick=closeMenus;
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenus()});
+$('main').addEventListener('click',event=>{
+ const b=event.target.closest('[data-fig]');if(!b)return;
+ const viewer=$('dialog');viewer.querySelector('img').src=b.querySelector('img').src;
+ viewer.querySelector('img').alt=b.querySelector('img').alt;viewer.querySelector('button').textContent=t('Close ×','Đóng ×');viewer.showModal()
+});
+$('dialog button').onclick=()=>$('dialog').close();
 window.onhashchange=render;render();

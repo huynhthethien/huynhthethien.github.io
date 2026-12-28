@@ -1,93 +1,312 @@
 const db = {
   "people": [
-    [
-      "Truong Ngoc Ha",
-      "2024"
-    ],
-    [
-      "Dang Phuoc Hai Trang",
-      "2024"
-    ],
-    [
-      "Nguyen Duc Hoc",
-      "2024"
-    ],
-    [
-      "Hoang Thi Phuong Anh",
-      "2025"
-    ],
-    [
-      "Ngoc-Dung Hoang",
-      "2023 - 2027"
-    ],
-    [
-      "Hoai-Thuong Truong",
-      "2022 - 2026"
-    ],
-    [
-      "Thanh-Dat Tran",
-      "2022 - 2026"
-    ],
-    [
-      "Phuoc-Long Huynh",
-      "2022 - 2026"
-    ],
-    [
-      "Ngoc-Hoang Mai",
-      "2022 - 2026"
-    ],
-    [
-      "Ham-Thuat Vo",
-      "2023 - 2024"
-    ],
-    [
-      "Huu-Tai Nguyen",
-      "2021 - 2025"
-    ],
-    [
-      "Truong-Thinh Le",
-      "2021 - 2025"
-    ],
-    [
-      "Phuc-Thinh Huynh",
-      "2021 - 2025"
-    ],
-    [
-      "(M. Eng) Duy-Huan Nguyen",
-      "2024 - 2025"
-    ],
-    [
-      "(M. Eng) Quang-Thai Le",
-      "2023 - 2024"
-    ],
-    [
-      "Dat Minh-Tien Nguyen",
-      "2021 - 2025"
-    ],
-    [
-      "Nhat-Tung Nguyen",
-      "2021 - 2025"
-    ],
-    [
-      "Thanh-Lam Mai",
-      "2020 - 2024"
-    ],
-    [
-      "Minh-Khoi Tran",
-      "2020 - 2024"
-    ],
-    [
-      "Gia-Vuong Nguyen",
-      "2020- 2024"
-    ],
-    [
-      "Anh-Kiet Vo",
-      "2020 - 2024"
-    ],
-    [
-      "Quoc-Hung Tran",
-      "2020 - 2024"
-    ]
+    {
+      "name": "Truong Ngoc Ha",
+      "year": "2024",
+      "group": 0,
+      "photo": "media/imac-lab0.jpg",
+      "major": 0,
+      "topic": 0,
+      "papers": [
+        "ht041",
+        "ht117",
+        "ht118",
+        "rev428"
+      ]
+    },
+    {
+      "name": "Dang Phuoc Hai Trang",
+      "year": "2024",
+      "group": 0,
+      "photo": "media/imac-lab1.jpg",
+      "major": 0,
+      "topic": 1,
+      "papers": [
+        "ht029",
+        "ht030",
+        "ht042",
+        "ht116",
+        "ht119",
+        "ht123"
+      ]
+    },
+    {
+      "name": "Nguyen Duc Hoc",
+      "year": "2024",
+      "group": 0,
+      "photo": null,
+      "major": 0,
+      "topic": 2,
+      "papers": []
+    },
+    {
+      "name": "Hoang Thi Phuong Anh",
+      "year": "2025",
+      "group": 0,
+      "photo": null,
+      "major": 0,
+      "topic": 3,
+      "papers": [
+        "ht031"
+      ]
+    },
+    {
+      "name": "Ngoc-Dung Hoang",
+      "year": "2023 - 2027",
+      "group": 1,
+      "photo": "media/imac-lab4.jpg",
+      "major": 1,
+      "topic": 4,
+      "papers": [
+        "ht120"
+      ]
+    },
+    {
+      "name": "Hoai-Thuong Truong",
+      "year": "2022 - 2026",
+      "group": 1,
+      "photo": "media/imac-lab5.jpg",
+      "major": 2,
+      "topic": 4,
+      "papers": [
+        "ht009"
+      ]
+    },
+    {
+      "name": "Thanh-Dat Tran",
+      "year": "2022 - 2026",
+      "group": 1,
+      "photo": "media/imac-lab6.jpg",
+      "major": 2,
+      "topic": 4,
+      "papers": [
+        "ht012",
+        "ht006",
+        "ht022",
+        "ht116",
+        "ht032",
+        "rev451",
+        "rev428"
+      ],
+      "thesis": [
+        "Phát triển các mô hình học sâu cho bài toán phân loại dạng sóng trong hệ thống radar-truyền thông tích hợp",
+        "https://drive.google.com/file/d/14Ymk4cxmRy_iDczZL65leKVSPDhxmYpK/view?usp=sharing",
+        "https://drive.google.com/file/d/1MDi3JfOPprAo-pofXcp1hkG5I5t4_--B/view?usp=sharing",
+        "https://drive.google.com/file/d/1jaCMWxdBSMEJsQSiDHsJm85Q46vknbge/view?usp=sharing"
+      ]
+    },
+    {
+      "name": "Phuoc-Long Huynh",
+      "year": "2022 - 2026",
+      "group": 1,
+      "photo": "media/imac-lab7.jpg",
+      "major": 1,
+      "topic": 4,
+      "papers": [
+        "ht007",
+        "ht021",
+        "ht025"
+      ],
+      "thesis": [
+        "Nghiên cứu và phát triển mô hình phân đoạn phổ tín hiệu 5G NR, LTE và ASR dựa trên mạng học sâu",
+        "https://drive.google.com/file/d/1r1lovz2tzupJA-MWSxEsYXRa9hMl0VfW/view?usp=sharing",
+        "https://drive.google.com/file/d/1phuLDty8ptjg9Nf5q6OaBEoL85E4jQZW/view?usp=sharing",
+        "https://drive.google.com/file/d/1sgLlhr8hOR3n4Pq1p_kKyFv23cikdKW4/view?usp=sharing"
+      ]
+    },
+    {
+      "name": "Ngoc-Hoang Mai",
+      "year": "2022 - 2026",
+      "group": 1,
+      "photo": "media/imac-lab8.jpg",
+      "major": 1,
+      "topic": 4,
+      "papers": [
+        "ht017",
+        "ht014"
+      ]
+    },
+    {
+      "name": "Ham-Thuat Vo",
+      "year": "2023 - 2024",
+      "group": 2,
+      "photo": null,
+      "major": 3,
+      "topic": null,
+      "papers": []
+    },
+    {
+      "name": "Huu-Tai Nguyen",
+      "year": "2021 - 2025",
+      "group": 2,
+      "photo": "media/imac-lab9.png",
+      "major": 2,
+      "topic": 4,
+      "papers": [
+        "ht023",
+        "ht029",
+        "ht119",
+        "ht030",
+        "ht034",
+        "ht123",
+        "ht042",
+        "ht127"
+      ],
+      "thesis": [
+        "Mạng học sâu đối nghịch cho phân đoạn phổ tín hiệu 5G-LTE trong cảm biến phổ",
+        "https://drive.google.com/file/d/1N4Ev1Za_FFdccPgPpeEq2LZRqH2B8bSR/view?usp=sharing",
+        "https://drive.google.com/file/d/1BD96Zcs7L-92SDIkwQdrb_g19vJQDYPv/view?usp=sharing"
+      ]
+    },
+    {
+      "name": "Truong-Thinh Le",
+      "year": "2021 - 2025",
+      "group": 2,
+      "photo": "media/imac-lab10.jpg",
+      "major": 1,
+      "topic": 4,
+      "papers": [
+        "ht117",
+        "ht118",
+        "ht038",
+        "ht040",
+        "ht128"
+      ],
+      "thesis": [
+        "Phát hiện phổ tín hiệu 5g và lte hiệu quả thông qua mạng phân đoạn hai đường dẫn đa tỷ lệ",
+        "https://drive.google.com/file/d/1cksc0DQM5OY6WymUw_Kv2NcAEf0odw0W/view?usp=sharing",
+        "https://drive.google.com/file/d/15-E5E4tVP2y8gHE8QYu4aaBUmlUyIKMl/view?usp=sharing"
+      ]
+    },
+    {
+      "name": "Phuc-Thinh Huynh",
+      "year": "2021 - 2025",
+      "group": 2,
+      "photo": "media/imac-lab11.jpg",
+      "major": 1,
+      "topic": 5,
+      "papers": [
+        "ht027",
+        "ht036",
+        "ht124"
+      ],
+      "thesis": [
+        "Thiết kế mô hình học sâu phát hiện và nhận dạng chính xác tín hiệu LTE – 5G trong ảnh phổ",
+        "https://drive.google.com/file/d/10sMizzeuwFLg4ZvWPYnXW3NEQnH3ipdw/view?usp=sharing",
+        "https://drive.google.com/file/d/1G1hARKHguVMqFkbDtok8mVtS6QAF7jSM/view?usp=sharing"
+      ]
+    },
+    {
+      "name": "(M. Eng) Duy-Huan Nguyen",
+      "year": "2024 - 2025",
+      "group": 2,
+      "photo": "media/imac-lab12.jpg",
+      "major": 3,
+      "topic": 6,
+      "papers": [
+        "ht130"
+      ]
+    },
+    {
+      "name": "(M. Eng) Quang-Thai Le",
+      "year": "2023 - 2024",
+      "group": 2,
+      "photo": "media/imac-lab13.jpg",
+      "major": 3,
+      "topic": 7,
+      "papers": [
+        "ht136"
+      ]
+    },
+    {
+      "name": "Dat Minh-Tien Nguyen",
+      "year": "2021 - 2025",
+      "group": 2,
+      "photo": "media/imac-lab14.jpg",
+      "major": 1,
+      "topic": 8,
+      "papers": [
+        "ht028",
+        "ht120",
+        "ht126"
+      ]
+    },
+    {
+      "name": "Nhat-Tung Nguyen",
+      "year": "2021 - 2025",
+      "group": 2,
+      "photo": "media/imac-lab15.jpg",
+      "major": 1,
+      "topic": 9,
+      "papers": [
+        "ht131"
+      ]
+    },
+    {
+      "name": "Thanh-Lam Mai",
+      "year": "2020 - 2024",
+      "group": 2,
+      "photo": "media/imac-lab16.jpg",
+      "major": 3,
+      "topic": 10,
+      "papers": [
+        "ht133",
+        "ht134"
+      ]
+    },
+    {
+      "name": "Minh-Khoi Tran",
+      "year": "2020 - 2024",
+      "group": 2,
+      "photo": "media/imac-lab17.jpg",
+      "major": 3,
+      "topic": 10,
+      "papers": [
+        "ht134"
+      ]
+    },
+    {
+      "name": "Gia-Vuong Nguyen",
+      "year": "2020 - 2024",
+      "group": 2,
+      "photo": "media/imac-lab18.jpg",
+      "major": 1,
+      "topic": 11,
+      "papers": [
+        "ht039",
+        "ht041",
+        "ht045",
+        "ht048",
+        "ht049",
+        "ht135",
+        "rev380"
+      ]
+    },
+    {
+      "name": "Anh-Kiet Vo",
+      "year": "2020 - 2024",
+      "group": 2,
+      "photo": "media/imac-lab19.png",
+      "major": 3,
+      "topic": 12,
+      "papers": [
+        "ht035",
+        "ht037",
+        "ht132",
+        "ht137"
+      ]
+    },
+    {
+      "name": "Quoc-Hung Tran",
+      "year": "2020 - 2024",
+      "group": 2,
+      "photo": "media/imac-lab20.jpg",
+      "major": 3,
+      "topic": 13,
+      "papers": [
+        "ht136"
+      ]
+    }
   ],
   "photos": [
     [
@@ -169,7 +388,9 @@ const db = {
       "venue": "IEEE Transactions on Vehicular Technology (Early Access), 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11716177"
-      ]
+      ],
+      "id": "ht001",
+      "area": 0
     },
     {
       "type": 0,
@@ -179,7 +400,9 @@ const db = {
       "venue": "IEEE Internet of Things Journal (Early Access), 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11844584"
-      ]
+      ],
+      "id": "ht002",
+      "area": 0
     },
     {
       "type": 0,
@@ -189,7 +412,9 @@ const db = {
       "venue": "Vehicular Communications, vol. 63, pp. 101102, Feb. 2027.",
       "links": [
         "https://www.sciencedirect.com/science/article/abs/pii/S2214209626001038"
-      ]
+      ],
+      "id": "ht003",
+      "area": 0
     },
     {
       "type": 0,
@@ -199,7 +424,9 @@ const db = {
       "venue": "IEEE Communications Letters, vol. 30, pp. 4008-4012, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11812082"
-      ]
+      ],
+      "id": "ht004",
+      "area": 2
     },
     {
       "type": 0,
@@ -209,7 +436,9 @@ const db = {
       "venue": "IEEE Internet of Things Journal (Early Access), 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11811996"
-      ]
+      ],
+      "id": "ht005",
+      "area": 0
     },
     {
       "type": 0,
@@ -219,7 +448,9 @@ const db = {
       "venue": "IEEE Wireless Communications Letters, vol. 15, pp. 5969-5973, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11743925"
-      ]
+      ],
+      "id": "ht006",
+      "area": 0
     },
     {
       "type": 0,
@@ -229,7 +460,9 @@ const db = {
       "venue": "IEEE Transactions on Vehicular Technology (Early Access), 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11716177"
-      ]
+      ],
+      "id": "ht007",
+      "area": 0
     },
     {
       "type": 0,
@@ -239,17 +472,21 @@ const db = {
       "venue": "IEEE Wireless Communications Letters, vol. 15, pp. 5597-5601, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11712168"
-      ]
+      ],
+      "id": "ht008",
+      "area": 0
     },
     {
       "type": 0,
       "year": "2026",
       "title": "DiffRefiner: Uncertainty-Aware Diffusion-Driven Latent Correction for Robust Spectrogram Analysis",
-      "authors": "Hoai-Thuong Truong, Minh- Thanh Le, Quynh- Nhu Thi Tran and Thien Huynh-The",
+      "authors": "Hoai-Thuong Truong, Minh-Thanh Le, Quynh- Nhu Thi Tran and Thien Huynh-The",
       "venue": "IEEE Communications Letters, vol. 30, pp. 3224-3228, Sep. 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11688052"
-      ]
+      ],
+      "id": "ht009",
+      "area": 0
     },
     {
       "type": 0,
@@ -259,7 +496,9 @@ const db = {
       "venue": "IEEE Internet of Things Journal, vol. 13, no. 21, pp. 51063-51080, 1 Nov.1, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11661321/"
-      ]
+      ],
+      "id": "ht010",
+      "area": 2
     },
     {
       "type": 0,
@@ -269,7 +508,9 @@ const db = {
       "venue": "IEEE Transactions on Vehicular Technology, vol. 75, no. 11, pp. 28956-28961, Nov. 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11643561"
-      ]
+      ],
+      "id": "ht011",
+      "area": 5
     },
     {
       "type": 0,
@@ -279,7 +520,9 @@ const db = {
       "venue": "IEEE Wireless Communications Letters, vol. 15, pp. 4628-4632, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11640810"
-      ]
+      ],
+      "id": "ht012",
+      "area": 1
     },
     {
       "type": 0,
@@ -289,7 +532,9 @@ const db = {
       "venue": "IEEE Internet of Things Journal, vol. 13, no. 19, pp. 44321-44342, 1 Oct.1, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11638083"
-      ]
+      ],
+      "id": "ht013",
+      "area": 2
     },
     {
       "type": 0,
@@ -299,7 +544,9 @@ const db = {
       "venue": "IEEE Wireless Communications Letters, vol. 15, pp. 3866-3870, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11574716"
-      ]
+      ],
+      "id": "ht014",
+      "area": 0
     },
     {
       "type": 0,
@@ -309,7 +556,9 @@ const db = {
       "venue": "IEEE Transactions on Vehicular Technology, vol. 75, no. 10, pp. 25449-25454, Oct. 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11568844"
-      ]
+      ],
+      "id": "ht015",
+      "area": 5
     },
     {
       "type": 0,
@@ -319,7 +568,9 @@ const db = {
       "venue": "IEEE Transactions on Communications, vol. 74, pp. 10033-10048, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11556331"
-      ]
+      ],
+      "id": "ht016",
+      "area": 5
     },
     {
       "type": 0,
@@ -329,7 +580,9 @@ const db = {
       "venue": "IEEE Wireless Communications Letters, vol. 15, pp. 3119-3123, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11515216"
-      ]
+      ],
+      "id": "ht017",
+      "area": 0
     },
     {
       "type": 0,
@@ -339,7 +592,9 @@ const db = {
       "venue": "IEEE Communications Letters,, vol. 30, pp. 1592-1596, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11458685"
-      ]
+      ],
+      "id": "ht018",
+      "area": 0
     },
     {
       "type": 0,
@@ -349,7 +604,9 @@ const db = {
       "venue": "IEEE Wireless Communications Letters, vol. 15, pp. 2874-2878, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11449190"
-      ]
+      ],
+      "id": "ht019",
+      "area": 2
     },
     {
       "type": 0,
@@ -359,7 +616,9 @@ const db = {
       "venue": "IEEE Internet of Things Journal, vol. 13, no. 10, pp. 20558-20582, 15 May15, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11435111"
-      ]
+      ],
+      "id": "ht020",
+      "area": 2
     },
     {
       "type": 0,
@@ -369,7 +628,9 @@ const db = {
       "venue": "IEEE Wireless Communications Letters, vol. 15, pp. 1926-1930, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11397655"
-      ]
+      ],
+      "id": "ht021",
+      "area": 0
     },
     {
       "type": 0,
@@ -379,7 +640,9 @@ const db = {
       "venue": "IEEE Internet of Things Journal, vol. 13, no. 7, pp. 12613-12624, 1 April1, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11345574"
-      ]
+      ],
+      "id": "ht022",
+      "area": 0
     },
     {
       "type": 0,
@@ -389,7 +652,9 @@ const db = {
       "venue": "ICT Express, vol. 12, no. 1, pp. 175-179, Feb. 2026.",
       "links": [
         "https://www.sciencedirect.com/science/article/pii/S2405959525002127"
-      ]
+      ],
+      "id": "ht023",
+      "area": 2
     },
     {
       "type": 0,
@@ -399,7 +664,9 @@ const db = {
       "venue": "Engineering Applications of Artificial Intelligence,, vol. 166, part B, Feb. 2026.",
       "links": [
         "https://www.sciencedirect.com/science/article/abs/pii/S0952197625036462"
-      ]
+      ],
+      "id": "ht024",
+      "area": 2
     },
     {
       "type": 0,
@@ -409,7 +676,9 @@ const db = {
       "venue": "IEEE Wireless Communications Letters,, vol. 15, pp. 1025-1029, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11309760/"
-      ]
+      ],
+      "id": "ht025",
+      "area": 0
     },
     {
       "type": 0,
@@ -419,7 +688,9 @@ const db = {
       "venue": "IEEE Transactions on Vehicular Technology,, vol. 75, no. 6, pp. 11786-11791, June 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11264353"
-      ]
+      ],
+      "id": "ht026",
+      "area": 0
     },
     {
       "type": 0,
@@ -429,7 +700,9 @@ const db = {
       "venue": "Signal, Image and Video Processing,, vol. 19, article number 1346, Nov. 2025.",
       "links": [
         "https://link.springer.com/article/10.1007/s11760-025-04932-9"
-      ]
+      ],
+      "id": "ht027",
+      "area": 3
     },
     {
       "type": 0,
@@ -439,7 +712,9 @@ const db = {
       "venue": "IEEE Geoscience and Remote Sensing Letters,, vol. 22, pp. 1-5, 2025, Art no. 8004005, 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/11222125"
-      ]
+      ],
+      "id": "ht028",
+      "area": 3
     },
     {
       "type": 0,
@@ -449,7 +724,9 @@ const db = {
       "venue": "IEEE Wireless Communications Letters,, vol. 15, pp. 390-394, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11222698"
-      ]
+      ],
+      "id": "ht029",
+      "area": 0
     },
     {
       "type": 0,
@@ -459,7 +736,9 @@ const db = {
       "venue": "IEEE Transactions on Vehicular Technology,, vol. 75, no. 4, pp. 5819-5830, Apr. 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11192647"
-      ]
+      ],
+      "id": "ht030",
+      "area": 0
     },
     {
       "type": 0,
@@ -469,7 +748,9 @@ const db = {
       "venue": "Computer Communications,, vol. 243, pp. 108319, Nov. 2025.",
       "links": [
         "https://www.sciencedirect.com/science/article/abs/pii/S0140366425002762"
-      ]
+      ],
+      "id": "ht031",
+      "area": 5
     },
     {
       "type": 0,
@@ -479,7 +760,9 @@ const db = {
       "venue": "IEEE Communications Letters,, vol. 29, no. 11, pp. 2741-2745, Nov. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/11168412"
-      ]
+      ],
+      "id": "ht032",
+      "area": 0
     },
     {
       "type": 0,
@@ -489,7 +772,9 @@ const db = {
       "venue": "ACM Transactions on Intelligent Systems and Technology,, vol. 17, no. 3, Article No. 65, pp. 1-25, Mar. 2026.",
       "links": [
         "https://dl.acm.org/doi/10.1145/3770082"
-      ]
+      ],
+      "id": "ht033",
+      "area": 1
     },
     {
       "type": 0,
@@ -499,7 +784,9 @@ const db = {
       "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 12, pp. 3942-3946, Dec. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/11157776"
-      ]
+      ],
+      "id": "ht034",
+      "area": 0
     },
     {
       "type": 0,
@@ -509,7 +796,9 @@ const db = {
       "venue": "IEEE Communications Letters,, vol. 29, no. 11, pp. 2651-2655, Nov. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/11153617"
-      ]
+      ],
+      "id": "ht035",
+      "area": 1
     },
     {
       "type": 0,
@@ -519,7 +808,9 @@ const db = {
       "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 11, pp. 3550-3554, Nov. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/11123513"
-      ]
+      ],
+      "id": "ht036",
+      "area": 0
     },
     {
       "type": 0,
@@ -529,7 +820,9 @@ const db = {
       "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing,, vol. 18, pp. 18614-18632, 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/11084937"
-      ]
+      ],
+      "id": "ht037",
+      "area": 3
     },
     {
       "type": 0,
@@ -539,7 +832,9 @@ const db = {
       "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 9, pp. 2997-3001, Sep. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/11063395"
-      ]
+      ],
+      "id": "ht038",
+      "area": 0
     },
     {
       "type": 0,
@@ -549,7 +844,9 @@ const db = {
       "venue": "IEEE Communications Surveys & Tutorials, vol. 28, pp. 2572-2611, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11062661"
-      ]
+      ],
+      "id": "ht039",
+      "area": 0
     },
     {
       "type": 0,
@@ -559,7 +856,9 @@ const db = {
       "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 7, pp. 2134-2138, Jul. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/10975795"
-      ]
+      ],
+      "id": "ht040",
+      "area": 0
     },
     {
       "type": 0,
@@ -569,7 +868,9 @@ const db = {
       "venue": "IEEE Communications Letters,, vol. 29, no. 6, pp. 1305-1309, Jun. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/10962197"
-      ]
+      ],
+      "id": "ht041",
+      "area": 1
     },
     {
       "type": 0,
@@ -579,7 +880,9 @@ const db = {
       "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 6, Jun. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/10930430"
-      ]
+      ],
+      "id": "ht042",
+      "area": 0
     },
     {
       "type": 0,
@@ -589,7 +892,9 @@ const db = {
       "venue": "IEEE Transactions on Vehicular Technology, vol. 74, no. 8, pp. 13284-13289, Aug. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/10937277"
-      ]
+      ],
+      "id": "ht043",
+      "area": 5
     },
     {
       "type": 0,
@@ -599,7 +904,9 @@ const db = {
       "venue": "IEEE Internet of Things Journal, vol. 12, no. 7, pp. 8508-8522, 1 Apr., 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/10757366"
-      ]
+      ],
+      "id": "ht044",
+      "area": 5
     },
     {
       "type": 0,
@@ -609,7 +916,9 @@ const db = {
       "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 2, pp. 355-359, Feb. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/10756604"
-      ]
+      ],
+      "id": "ht045",
+      "area": 0
     },
     {
       "type": 0,
@@ -619,7 +928,9 @@ const db = {
       "venue": "IEEE Open Journal of the Computer Society, vol. 6, pp. 4-24, 2025.",
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/10752374"
-      ]
+      ],
+      "id": "ht046",
+      "area": 2
     },
     {
       "type": 0,
@@ -629,7 +940,9 @@ const db = {
       "venue": "IEEE Transactions on Vehicular Technology, vol. 74, no. 2, pp. 3345-3358 , Feb. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/10720523"
-      ]
+      ],
+      "id": "ht047",
+      "area": 5
     },
     {
       "type": 0,
@@ -639,7 +952,9 @@ const db = {
       "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, vol. 17, pp. 14179-14193, Aug. 2024.",
       "links": [
         "https://ieeexplore.ieee.org/document/10621598"
-      ]
+      ],
+      "id": "ht048",
+      "area": 3
     },
     {
       "type": 0,
@@ -649,7 +964,9 @@ const db = {
       "venue": "IEEE Geoscience and Remote Sensing Letters, vol. 21, pp. 1-5, Jul. 2024.",
       "links": [
         "https://ieeexplore.ieee.org/document/10608051"
-      ]
+      ],
+      "id": "ht049",
+      "area": 3
     },
     {
       "type": 0,
@@ -659,7 +976,9 @@ const db = {
       "venue": "IEEE Communications Surveys & Tutorials, vol. 27, no. 5, pp. 1053-1100, Apr. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/10597395"
-      ]
+      ],
+      "id": "ht050",
+      "area": 2
     },
     {
       "type": 0,
@@ -669,7 +988,9 @@ const db = {
       "venue": "IEEE Internet of Things Journal, vol. 11, no. 14, pp. 25111-25123, Jul. 2024.",
       "links": [
         "https://ieeexplore.ieee.org/document/10506215"
-      ]
+      ],
+      "id": "ht051",
+      "area": 0
     },
     {
       "type": 0,
@@ -679,7 +1000,9 @@ const db = {
       "venue": "IEEE Open Journal of the Communications Society, vol. 5, pp. 2490-2540, Apr. 2024.",
       "links": [
         "https://ieeexplore.ieee.org/document/10499970"
-      ]
+      ],
+      "id": "ht052",
+      "area": 2
     },
     {
       "type": 0,
@@ -689,7 +1012,9 @@ const db = {
       "venue": "IEEE Transactions on Vehicular Technology, vol. 73, no. 9, pp. 13921-13925, Sep. 2024.",
       "links": [
         "https://ieeexplore.ieee.org/document/10491355"
-      ]
+      ],
+      "id": "ht053",
+      "area": 0
     },
     {
       "type": 0,
@@ -699,7 +1024,9 @@ const db = {
       "venue": "Journal of Communications and Networks,, vol. 26, no. 3, pp. 297-307, Jun. 2024.",
       "links": [
         "https://ieeexplore.ieee.org/document/10579721"
-      ]
+      ],
+      "id": "ht054",
+      "area": 5
     },
     {
       "type": 0,
@@ -709,7 +1036,9 @@ const db = {
       "venue": "IEEE Wireless Communications Letters,, vol. 14, no.4, pp. 1093-1097, Apr. 2024.",
       "links": [
         "https://ieeexplore.ieee.org/document/10418474"
-      ]
+      ],
+      "id": "ht055",
+      "area": 5
     },
     {
       "type": 0,
@@ -719,7 +1048,9 @@ const db = {
       "venue": "IEEE Transactions on Emerging Topics in Computing, vol. 13, no. 3, pp. 918-923, Jul.-Sep. 2024.",
       "links": [
         "https://ieeexplore.ieee.org/document/10373790"
-      ]
+      ],
+      "id": "ht056",
+      "area": 5
     },
     {
       "type": 0,
@@ -729,7 +1060,9 @@ const db = {
       "venue": "IEEE Network Magazine, vol. 36, no. 3, pp. 277-284, May 2024.",
       "links": [
         "https://ieeexplore.ieee.org/document/10322742"
-      ]
+      ],
+      "id": "ht057",
+      "area": 2
     },
     {
       "type": 0,
@@ -739,7 +1072,9 @@ const db = {
       "venue": "Computer Methods and Programs in Biomedicine, vol. 243, pp. 107584, Jan. 2024.",
       "links": [
         "https://www.sciencedirect.com/science/article/abs/pii/S0169260723005205"
-      ]
+      ],
+      "id": "ht058",
+      "area": 4
     },
     {
       "type": 0,
@@ -749,7 +1084,9 @@ const db = {
       "venue": "IEEE Internet of Things Journal, vol. 10, no. 24, pp. 21873-21891, Dec. 2023.",
       "links": [
         "https://ieeexplore.ieee.org/document/10215363"
-      ]
+      ],
+      "id": "ht059",
+      "area": 2
     },
     {
       "type": 0,
@@ -759,7 +1096,9 @@ const db = {
       "venue": "Future Generation Computer Systems, vol. 143, pp. 401-419, Jun. 2023.",
       "links": [
         "https://www.sciencedirect.com/science/article/pii/S0167739X23000493"
-      ]
+      ],
+      "id": "ht060",
+      "area": 2
     },
     {
       "type": 0,
@@ -769,7 +1108,9 @@ const db = {
       "venue": "IEEE Access, vol. 11, pp. 12765-12795, Feb. 2023.",
       "links": [
         "https://ieeexplore.ieee.org/document/10034994"
-      ]
+      ],
+      "id": "ht061",
+      "area": 2
     },
     {
       "type": 0,
@@ -779,7 +1120,9 @@ const db = {
       "venue": "IEEE Access, vol. 10, pp. 134785-134798, Dec. 2022.",
       "links": [
         "https://ieeexplore.ieee.org/document/9998502/"
-      ]
+      ],
+      "id": "ht062",
+      "area": 1
     },
     {
       "type": 0,
@@ -789,7 +1132,9 @@ const db = {
       "venue": "Engineering Applications of Artificial Intelligence, vol. 117, part A, pp. 105581, Jan. 2023.",
       "links": [
         "https://www.sciencedirect.com/science/article/abs/pii/S0952197622005711"
-      ]
+      ],
+      "id": "ht063",
+      "area": 2
     },
     {
       "type": 0,
@@ -799,7 +1144,9 @@ const db = {
       "venue": "IET Radar, Sonar & Navigation, vol.17, no. 3, pp. 449-465, Mar. 2023.",
       "links": [
         "https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/rsn2.12352"
-      ]
+      ],
+      "id": "ht064",
+      "area": 1
     },
     {
       "type": 0,
@@ -809,7 +1156,9 @@ const db = {
       "venue": "IEEE Systems Journal, vol. 17, no. 1, Mar. 2023.",
       "links": [
         "https://ieeexplore.ieee.org/document/9908294/"
-      ]
+      ],
+      "id": "ht065",
+      "area": 1
     },
     {
       "type": 0,
@@ -819,7 +1168,9 @@ const db = {
       "venue": "Computer Vision and Image Understanding, vol. 233, pp. 103525, Oct. 2022.",
       "links": [
         "https://www.sciencedirect.com/science/article/abs/pii/S1077314222001114"
-      ]
+      ],
+      "id": "ht066",
+      "area": 3
     },
     {
       "type": 0,
@@ -829,7 +1180,9 @@ const db = {
       "venue": "IEEE Transactions on Wireless Communications, vol. 22, no. 1, pp. 439-456, Jan. 2023.",
       "links": [
         "https://ieeexplore.ieee.org/document/9852154"
-      ]
+      ],
+      "id": "ht067",
+      "area": 5
     },
     {
       "type": 0,
@@ -839,7 +1192,9 @@ const db = {
       "venue": "IEEE Consumer Electronics Magazine, vol. 12, no. 3, pp. 98-106, May 2023.",
       "links": [
         "https://ieeexplore.ieee.org/document/9833227"
-      ]
+      ],
+      "id": "ht068",
+      "area": 2
     },
     {
       "type": 0,
@@ -849,7 +1204,9 @@ const db = {
       "venue": "Journal of Network and Computer Applications, vol. 206, pp. 103464, Oct. 2022.",
       "links": [
         "https://www.sciencedirect.com/science/article/abs/pii/S1084804522001138"
-      ]
+      ],
+      "id": "ht069",
+      "area": 2
     },
     {
       "type": 0,
@@ -859,7 +1216,9 @@ const db = {
       "venue": "IEEE Transactions on Vehicular Technology, vol. 71, no. 9, pp. 10220-10225, Sep. 2022.",
       "links": [
         "https://ieeexplore.ieee.org/document/9795919"
-      ]
+      ],
+      "id": "ht070",
+      "area": 5
     },
     {
       "type": 0,
@@ -869,7 +1228,9 @@ const db = {
       "venue": "Computer Networks, vol. 212, pp. 109048, Jul. 2022.",
       "links": [
         "https://www.sciencedirect.com/science/article/pii/S1389128622001955"
-      ]
+      ],
+      "id": "ht071",
+      "area": 2
     },
     {
       "type": 0,
@@ -880,7 +1241,9 @@ const db = {
       "links": [
         "https://ieeexplore.ieee.org/document/9768809",
         "https://github.com/ThienHuynhThe/RF-based-Drone-Surveillance-with-DL"
-      ]
+      ],
+      "id": "ht072",
+      "area": 1
     },
     {
       "type": 0,
@@ -890,7 +1253,9 @@ const db = {
       "venue": "IEEE Wireless Communications Letters, vol.11, no.6, pp. 1243-1247, Jun. 2022.",
       "links": [
         "https://ieeexplore.ieee.org/document/9743401"
-      ]
+      ],
+      "id": "ht073",
+      "area": 1
     },
     {
       "type": 0,
@@ -900,7 +1265,9 @@ const db = {
       "venue": "IEEE Transactions on Vehicular Technology, vol. 71, no. 6, pp. 6738-6743, Jun. 2022.",
       "links": [
         "https://ieeexplore.ieee.org/document/9735404"
-      ]
+      ],
+      "id": "ht074",
+      "area": 1
     },
     {
       "type": 0,
@@ -910,7 +1277,9 @@ const db = {
       "venue": "IEEE Internet of Things Journal, vol. 10, no.7, pp. 5689-5706, Apr. 2023.",
       "links": [
         "https://ieeexplore.ieee.org/document/9729110"
-      ]
+      ],
+      "id": "ht075",
+      "area": 5
     },
     {
       "type": 0,
@@ -920,7 +1289,9 @@ const db = {
       "venue": "IEEE Transactions on Vehicular Technology, vol. 71, no. 5, pp. 4977-4990, May 2022.",
       "links": [
         "https://ieeexplore.ieee.org/document/9709639"
-      ]
+      ],
+      "id": "ht076",
+      "area": 2
     },
     {
       "type": 0,
@@ -930,7 +1301,9 @@ const db = {
       "venue": "IEEE Network, vol.36, no.3, pp. 159-166, May/Jun. 2022.",
       "links": [
         "https://ieeexplore.ieee.org/document/9829367"
-      ]
+      ],
+      "id": "ht077",
+      "area": 2
     },
     {
       "type": 0,
@@ -940,7 +1313,9 @@ const db = {
       "venue": "Sustainable Cities and Society, vol. 79, pp. 103663, Apr. 2022.",
       "links": [
         "https://www.sciencedirect.com/science/article/pii/S2210670721009264"
-      ]
+      ],
+      "id": "ht078",
+      "area": 2
     },
     {
       "type": 0,
@@ -950,7 +1325,9 @@ const db = {
       "venue": "IETE Technical Review, vol. 39, no. 6, pp. 1277-1308, 2022.",
       "links": [
         "https://www.tandfonline.com/doi/abs/10.1080/02564602.2022.2028586?journalCode=titr20"
-      ]
+      ],
+      "id": "ht079",
+      "area": 5
     },
     {
       "type": 0,
@@ -960,7 +1337,9 @@ const db = {
       "venue": "IEEE Communications Letters, vol. 26, no. 2, pp. 335-339, 2022.",
       "links": [
         "https://ieeexplore.ieee.org/document/9632584"
-      ]
+      ],
+      "id": "ht080",
+      "area": 1
     },
     {
       "type": 0,
@@ -970,7 +1349,9 @@ const db = {
       "venue": "IEEE Access, vol. 9, pp. 142950-142971, 2021.",
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/9576081"
-      ]
+      ],
+      "id": "ht081",
+      "area": 1
     },
     {
       "type": 0,
@@ -980,7 +1361,9 @@ const db = {
       "venue": "IEEE Transactions on Vehicular Technology, vol. 70, no. 11, pp. 12209-12214, Nov. 2021.",
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/9543551"
-      ]
+      ],
+      "id": "ht082",
+      "area": 1
     },
     {
       "type": 0,
@@ -990,7 +1373,9 @@ const db = {
       "venue": "IEEE Communications Letters, vol. 25, no. 9, pp. 2938-2942, Sept. 2021.",
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/9475953"
-      ]
+      ],
+      "id": "ht083",
+      "area": 0
     },
     {
       "type": 0,
@@ -1000,7 +1385,9 @@ const db = {
       "venue": "IEEE Access, vol. 9, pp. 83818-83850, 2021.",
       "links": [
         "https://ieeexplore.ieee.org/document/9448043"
-      ]
+      ],
+      "id": "ht084",
+      "area": 1
     },
     {
       "type": 0,
@@ -1010,7 +1397,9 @@ const db = {
       "venue": "The Journal of Supercomputing, vol. 77, no. 12, pp. 14374-14404, May 2021.",
       "links": [
         "https://link.springer.com/article/10.1007/s11227-021-03865-7"
-      ]
+      ],
+      "id": "ht085",
+      "area": 3
     },
     {
       "type": 0,
@@ -1021,7 +1410,9 @@ const db = {
       "links": [
         "https://ieeexplore.ieee.org/document/9416299",
         "https://github.com/vannguyentoan/LPI-Radar-Waveform-Recognition"
-      ]
+      ],
+      "id": "ht086",
+      "area": 0
     },
     {
       "type": 0,
@@ -1031,7 +1422,9 @@ const db = {
       "venue": "IEEE Transactions on Vehicular Technology, vol. 70, no. 4, pp. 3944-3948, Apr. 2021.",
       "links": [
         "https://ieeexplore.ieee.org/document/9374105"
-      ]
+      ],
+      "id": "ht087",
+      "area": 2
     },
     {
       "type": 0,
@@ -1041,7 +1434,9 @@ const db = {
       "venue": "IEEE Transactions on Vehicular Technology, vol. 70, no.3, pp. 2894-2899, Mar. 2021.",
       "links": [
         "https://ieeexplore.ieee.org/document/9361389"
-      ]
+      ],
+      "id": "ht088",
+      "area": 5
     },
     {
       "type": 0,
@@ -1051,7 +1446,9 @@ const db = {
       "venue": "IEEE Transactions on Vehicular Technology, vol. 69, no. 12, pp. 15557-15568, Dec. 2020.",
       "links": [
         "https://ieeexplore.ieee.org/document/9282198"
-      ]
+      ],
+      "id": "ht089",
+      "area": 1
     },
     {
       "type": 0,
@@ -1061,7 +1458,9 @@ const db = {
       "venue": "IEEE Journal of Biomedical and Health Informatics, vol.25, no. 7, pp. 2686-2697, Jul. 2021.",
       "links": [
         "https://ieeexplore.ieee.org/document/9277518"
-      ]
+      ],
+      "id": "ht090",
+      "area": 3
     },
     {
       "type": 0,
@@ -1071,7 +1470,9 @@ const db = {
       "venue": "IEEE Internet of Things Journal, vol. 8, no.9, pp. 7423 - 7436, May 2021.",
       "links": [
         "https://ieeexplore.ieee.org/document/9263248"
-      ]
+      ],
+      "id": "ht091",
+      "area": 5
     },
     {
       "type": 0,
@@ -1081,7 +1482,9 @@ const db = {
       "venue": "IEEE Geoscience and Remote Sensing Letters vol. 19, pp. 1-5, 2022, Art no. 1500905.",
       "links": [
         "https://ieeexplore.ieee.org/document/9229102"
-      ]
+      ],
+      "id": "ht092",
+      "area": 1
     },
     {
       "type": 0,
@@ -1091,7 +1494,9 @@ const db = {
       "venue": "IEEE Internet of Things Journal, vol. 8, no. 3, pp. 1533-1543, Feb. 2021.",
       "links": [
         "https://ieeexplore.ieee.org/document/9153758"
-      ]
+      ],
+      "id": "ht093",
+      "area": 4
     },
     {
       "type": 0,
@@ -1101,7 +1506,9 @@ const db = {
       "venue": "IEEE Access, vol. 8, pp. 130820-130839, 2020.",
       "links": [
         "https://ieeexplore.ieee.org/document/9141265"
-      ]
+      ],
+      "id": "ht094",
+      "area": 2
     },
     {
       "type": 0,
@@ -1111,7 +1518,9 @@ const db = {
       "venue": "Information Sciences, vol. 539, pp. 277-294, Oct. 2020.",
       "links": [
         "https://www.sciencedirect.com/science/article/pii/S0020025520306101?dgcid=rss_sd_all"
-      ]
+      ],
+      "id": "ht095",
+      "area": 3
     },
     {
       "type": 0,
@@ -1121,7 +1530,9 @@ const db = {
       "venue": "IEEE Internet of Things Journal, vol. 7, no. 10, pp. 10375-10387, Oct. 2020.",
       "links": [
         "https://ieeexplore.ieee.org/document/9075277"
-      ]
+      ],
+      "id": "ht096",
+      "area": 5
     },
     {
       "type": 0,
@@ -1131,7 +1542,9 @@ const db = {
       "venue": "Neurocomputing, vol. 397, pp. 192-202, Jul. 2020.",
       "links": [
         "https://www.sciencedirect.com/science/article/pii/S0925231220302381"
-      ]
+      ],
+      "id": "ht097",
+      "area": 4
     },
     {
       "type": 0,
@@ -1142,7 +1555,9 @@ const db = {
       "links": [
         "https://ieeexplore.ieee.org/document/8963964",
         "https://github.com/ThienHuynhThe/MCNet"
-      ]
+      ],
+      "id": "ht098",
+      "area": 1
     },
     {
       "type": 0,
@@ -1152,7 +1567,9 @@ const db = {
       "venue": "IEEE Transactions on Industrial Informatics, vol. 16, no. 5, pp. 3100-3111, May 2020.",
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/8691567"
-      ]
+      ],
+      "id": "ht099",
+      "area": 4
     },
     {
       "type": 0,
@@ -1162,7 +1579,9 @@ const db = {
       "venue": "Information Sciences, vol. 513, pp. 112-126, Mar. 2020.",
       "links": [
         "https://www.sciencedirect.com/science/article/pii/S0020025519310151"
-      ]
+      ],
+      "id": "ht100",
+      "area": 4
     },
     {
       "type": 0,
@@ -1172,7 +1591,9 @@ const db = {
       "venue": "International Journal of Medical Informatics, vol. 132, pp. 103926, Dec. 2019.",
       "links": [
         "https://www.sciencedirect.com/science/article/pii/S1386505619303557"
-      ]
+      ],
+      "id": "ht101",
+      "area": 3
     },
     {
       "type": 0,
@@ -1182,7 +1603,9 @@ const db = {
       "venue": "IEEE Transactions on Circuits and Systems for Video Technology, vol. 29, no. 3, pp. 800-814, March 2019.",
       "links": [
         "https://ieeexplore.ieee.org/document/8319448"
-      ]
+      ],
+      "id": "ht102",
+      "area": 4
     },
     {
       "type": 0,
@@ -1192,7 +1615,9 @@ const db = {
       "venue": "IEEE Access, vol. 7, pp. 22175 - 22185, 2019.",
       "links": [
         "https://ieeexplore.ieee.org/document/8604037"
-      ]
+      ],
+      "id": "ht103",
+      "area": 5
     },
     {
       "type": 0,
@@ -1202,7 +1627,9 @@ const db = {
       "venue": "IEEE Access, vol. 7, pp. 9769-9782, 2019.",
       "links": [
         "https://ieeexplore.ieee.org/document/8604120"
-      ]
+      ],
+      "id": "ht104",
+      "area": 3
     },
     {
       "type": 0,
@@ -1212,7 +1639,9 @@ const db = {
       "venue": "Sensors, vol.18, no. 11: 3910, 2018.",
       "links": [
         "https://www.mdpi.com/1424-8220/18/11/3910"
-      ]
+      ],
+      "id": "ht105",
+      "area": 4
     },
     {
       "type": 0,
@@ -1222,7 +1651,9 @@ const db = {
       "venue": "Sensors, vol.18, no.11: 3744, 2018.",
       "links": [
         "https://www.mdpi.com/1424-8220/18/11/3744"
-      ]
+      ],
+      "id": "ht106",
+      "area": 4
     },
     {
       "type": 0,
@@ -1232,7 +1663,9 @@ const db = {
       "venue": "Information Sciences, vol. 444, pp.20-35, May 2018.",
       "links": [
         "https://www.sciencedirect.com/science/article/pii/S0020025518301269"
-      ]
+      ],
+      "id": "ht107",
+      "area": 4
     },
     {
       "type": 0,
@@ -1242,7 +1675,9 @@ const db = {
       "venue": "Information Sciences, vol. 426, pp.1-18, Feb 2018.",
       "links": [
         "https://www.sciencedirect.com/science/article/pii/S002002551731006X"
-      ]
+      ],
+      "id": "ht108",
+      "area": 3
     },
     {
       "type": 0,
@@ -1252,7 +1687,9 @@ const db = {
       "venue": "The Journal of Supercomputing, vol.74, no. 11, pp. 5730-5745, Apr. 2017.",
       "links": [
         "https://link.springer.com/article/10.1007/s11227-017-2053-3"
-      ]
+      ],
+      "id": "ht109",
+      "area": 2
     },
     {
       "type": 0,
@@ -1262,7 +1699,9 @@ const db = {
       "venue": "IEEE Transactions on Circuits and Systems for Video Technology, vol. 27, no. 7, pp. 1478-1490, Jul. 2017.",
       "links": [
         "https://ieeexplore.ieee.org/document/7434630"
-      ]
+      ],
+      "id": "ht110",
+      "area": 3
     },
     {
       "type": 0,
@@ -1272,7 +1711,9 @@ const db = {
       "venue": "Sensors, vol. 16, no. 8: 1264, 2016.",
       "links": [
         "https://www.mdpi.com/1424-8220/16/8/1264"
-      ]
+      ],
+      "id": "ht111",
+      "area": 4
     },
     {
       "type": 0,
@@ -1282,7 +1723,9 @@ const db = {
       "venue": "Information Sciences, vol. 369, pp. 317-333, Nov. 2016.",
       "links": [
         "https://www.sciencedirect.com/science/article/pii/S0020025516304388"
-      ]
+      ],
+      "id": "ht112",
+      "area": 4
     },
     {
       "type": 0,
@@ -1292,7 +1735,9 @@ const db = {
       "venue": "Expert Systems With Applications, vol. 62, pp. 177-189, Dec. 2016.",
       "links": [
         "https://www.sciencedirect.com/science/article/pii/S0957417416302962"
-      ]
+      ],
+      "id": "ht113",
+      "area": 3
     },
     {
       "type": 0,
@@ -1302,7 +1747,9 @@ const db = {
       "venue": "Sensors, vol.15, no.7, pp.16040-16059, 2015.",
       "links": [
         "https://www.mdpi.com/1424-8220/15/7/16040"
-      ]
+      ],
+      "id": "ht114",
+      "area": 4
     },
     {
       "type": 0,
@@ -1312,7 +1759,9 @@ const db = {
       "venue": "EURASIP Image and Video Processing, vol. 2014, no. 1, 2014.",
       "links": [
         "https://link.springer.com/article/10.1186/1687-5281-2014-44"
-      ]
+      ],
+      "id": "ht115",
+      "area": 3
     },
     {
       "type": 1,
@@ -1322,7 +1771,9 @@ const db = {
       "venue": "the 14th International Symposium on Information and Communication Technology (SOICT '25), Nha Trang, Vietnam, Dec. 12-14, 2025.",
       "links": [
         "https://link.springer.com/chapter/10.1007/978-981-92-2584-2_48"
-      ]
+      ],
+      "id": "ht116",
+      "area": 0
     },
     {
       "type": 1,
@@ -1332,7 +1783,9 @@ const db = {
       "venue": "the 14th International Symposium on Information and Communication Technology (SOICT '25), Nha Trang, Vietnam, Dec. 12-14, 2025.",
       "links": [
         "https://link.springer.com/chapter/10.1007/978-981-92-2597-2_29"
-      ]
+      ],
+      "id": "ht117",
+      "area": 0
     },
     {
       "type": 1,
@@ -1342,7 +1795,9 @@ const db = {
       "venue": "2025 International Conference on Advanced Technologies for Communications (ATC 2025), Hanoi, Vietnam, 2025, pp. 1-6.",
       "links": [
         "https://ieeexplore.ieee.org/document/11268626"
-      ]
+      ],
+      "id": "ht118",
+      "area": 0
     },
     {
       "type": 1,
@@ -1352,7 +1807,9 @@ const db = {
       "venue": "2025 International Conference on Advanced Technologies for Communications (ATC 2025), Hanoi, Vietnam, 2025, pp. 1-6.",
       "links": [
         "https://ieeexplore.ieee.org/document/11268755"
-      ]
+      ],
+      "id": "ht119",
+      "area": 0
     },
     {
       "type": 1,
@@ -1362,7 +1819,9 @@ const db = {
       "venue": "2025 International Conference on Advanced Technologies for Communications (ATC 2025), Hanoi, Vietnam, 2025, pp. 1-6.",
       "links": [
         "https://ieeexplore.ieee.org/document/11268806"
-      ]
+      ],
+      "id": "ht120",
+      "area": 3
     },
     {
       "type": 1,
@@ -1372,7 +1831,9 @@ const db = {
       "venue": "2025 International Conference on Advanced Technologies for Communications (ATC 2025), Hanoi, Vietnam, 2025, pp. 1-6.",
       "links": [
         "https://ieeexplore.ieee.org/document/11268773"
-      ]
+      ],
+      "id": "ht121",
+      "area": 5
     },
     {
       "type": 1,
@@ -1382,7 +1843,9 @@ const db = {
       "venue": "2025 International Conference on Advanced Technologies for Communications (ATC 2025), Hanoi, Vietnam, 2025, pp. 1-6.",
       "links": [
         "https://ieeexplore.ieee.org/document/11264353"
-      ]
+      ],
+      "id": "ht122",
+      "area": 3
     },
     {
       "type": 1,
@@ -1392,7 +1855,9 @@ const db = {
       "venue": "First International Conference on on Computational Intelligence in Engineering Science (ICCIES 2025), Ho Chi Minh City, Vietnam, July 23–25, 2025, pp. 403–416.",
       "links": [
         "https://link.springer.com/chapter/10.1007/978-3-031-98161-6_30"
-      ]
+      ],
+      "id": "ht123",
+      "area": 0
     },
     {
       "type": 1,
@@ -1402,7 +1867,9 @@ const db = {
       "venue": "First International Conference on on Computational Intelligence in Engineering Science (ICCIES 2025), Ho Chi Minh City, Vietnam, July 23–25, 2025, pp. 70-83.",
       "links": [
         "https://link.springer.com/chapter/10.1007/978-3-031-98164-7_6"
-      ]
+      ],
+      "id": "ht124",
+      "area": 3
     },
     {
       "type": 1,
@@ -1412,7 +1879,9 @@ const db = {
       "venue": "First International Conference on on Computational Intelligence in Engineering Science (ICCIES 2025), Ho Chi Minh City, Vietnam, July 23–25, 2025, pp. 269–281.",
       "links": [
         "https://link.springer.com/chapter/10.1007/978-3-031-98161-6_20"
-      ]
+      ],
+      "id": "ht125",
+      "area": 5
     },
     {
       "type": 1,
@@ -1422,7 +1891,9 @@ const db = {
       "venue": "2025 19th International Conference on Ubiquitous Information Management and Communication (IMCOM), Bangkok, Thailand, 2025, pp. 1-7.",
       "links": [
         "https://ieeexplore.ieee.org/document/10857573"
-      ]
+      ],
+      "id": "ht126",
+      "area": 3
     },
     {
       "type": 1,
@@ -1432,7 +1903,9 @@ const db = {
       "venue": "2025 19th International Conference on Ubiquitous Information Management and Communication (IMCOM), Bangkok, Thailand, 2025, pp. 1-6.",
       "links": [
         "https://ieeexplore.ieee.org/document/10857521"
-      ]
+      ],
+      "id": "ht127",
+      "area": 0
     },
     {
       "type": 1,
@@ -1442,7 +1915,9 @@ const db = {
       "venue": "2025 19th International Conference on Ubiquitous Information Management and Communication (IMCOM), Bangkok, Thailand, 2025, pp. 1-7.",
       "links": [
         "https://ieeexplore.ieee.org/document/10857492"
-      ]
+      ],
+      "id": "ht128",
+      "area": 2
     },
     {
       "type": 1,
@@ -1452,7 +1927,9 @@ const db = {
       "venue": "2024 International Conference on Advanced Technologies for Communications (ATC 2024), Ho Chi Minh, 2024",
       "links": [
         "https://ieeexplore.ieee.org/document/10908341"
-      ]
+      ],
+      "id": "ht129",
+      "area": 2
     },
     {
       "type": 1,
@@ -1462,7 +1939,9 @@ const db = {
       "venue": "2024 International Conference on Advanced Technologies for Communications (ATC), Ho Chi Minh City, Vietnam, 2024, pp. 167-172.",
       "links": [
         "https://ieeexplore.ieee.org/document/10908254"
-      ]
+      ],
+      "id": "ht130",
+      "area": 0
     },
     {
       "type": 1,
@@ -1472,7 +1951,9 @@ const db = {
       "venue": "2024 International Conference on Advanced Technologies for Communications (ATC), Ho Chi Minh City, Vietnam, 2024, pp. 672-677.",
       "links": [
         "https://ieeexplore.ieee.org/document/10908196"
-      ]
+      ],
+      "id": "ht131",
+      "area": 1
     },
     {
       "type": 1,
@@ -1482,7 +1963,9 @@ const db = {
       "venue": "International Conference on Green Technology and Sustainable Development (GTSD 2024), Ho Chi Minh, Vietnam, Jul. 25-26, 2024, pp. 99-110.",
       "links": [
         "https://link.springer.com/chapter/10.1007/978-3-031-76197-3_9"
-      ]
+      ],
+      "id": "ht132",
+      "area": 3
     },
     {
       "type": 1,
@@ -1492,7 +1975,9 @@ const db = {
       "venue": "International Conference on Green Technology and Sustainable Development (GTSD 2024), Ho Chi Minh, Vietnam, Jul. 25-26, 2024, pp. 111-123.",
       "links": [
         "https://link.springer.com/chapter/10.1007/978-3-031-76197-3_10"
-      ]
+      ],
+      "id": "ht133",
+      "area": 3
     },
     {
       "type": 1,
@@ -1502,7 +1987,9 @@ const db = {
       "venue": "the 12th International Symposium on Information and Communication Technology (SOICT '23), Ho Chi Minh, Vietnam, Dec. 7-8, 2023, pp. 351–356.",
       "links": [
         "https://dl.acm.org/doi/abs/10.1145/3628797.3628809"
-      ]
+      ],
+      "id": "ht134",
+      "area": 3
     },
     {
       "type": 1,
@@ -1512,7 +1999,9 @@ const db = {
       "venue": "the 12th International Symposium on Information and Communication Technology (SOICT '23), Ho Chi Minh, Vietnam, Dec. 7-8, 2023, pp. 221–227.",
       "links": [
         "https://dl.acm.org/doi/abs/10.1145/3628797.3628798"
-      ]
+      ],
+      "id": "ht135",
+      "area": 0
     },
     {
       "type": 1,
@@ -1522,7 +2011,9 @@ const db = {
       "venue": "the 12th International Symposium on Information and Communication Technology (SOICT '23), Ho Chi Minh, Vietnam, Dec. 7-8, 2023, pp. 463–470.",
       "links": [
         "https://dl.acm.org/doi/abs/10.1145/3628797.3628915"
-      ]
+      ],
+      "id": "ht136",
+      "area": 3
     },
     {
       "type": 1,
@@ -1532,7 +2023,9 @@ const db = {
       "venue": "the 12th International Symposium on Information and Communication Technology (SOICT '23), Ho Chi Minh, Vietnam, Dec. 7-8, 2023, pp. 422–428.",
       "links": [
         "https://dl.acm.org/doi/abs/10.1145/3628797.3628900"
-      ]
+      ],
+      "id": "ht137",
+      "area": 3
     },
     {
       "type": 1,
@@ -1542,7 +2035,9 @@ const db = {
       "venue": "2023 International Conference on Advanced Technologies for Communications (ATC), Da Nang, Vietnam, 2023, pp. 521-526.",
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/10318924"
-      ]
+      ],
+      "id": "ht138",
+      "area": 5
     },
     {
       "type": 1,
@@ -1552,7 +2047,9 @@ const db = {
       "venue": "International Conference on Computational Science (ICCS 2023), Prague, Czech Republic, July 3-5, 2023, pp. 298-305.",
       "links": [
         "https://link.springer.com/chapter/10.1007/978-3-031-36021-3_30"
-      ]
+      ],
+      "id": "ht139",
+      "area": 2
     },
     {
       "type": 1,
@@ -1562,7 +2059,9 @@ const db = {
       "venue": "the 22nd IEEE Statistical Signal Processing (SSP) workshop, Hanoi, Vietnam, July 2-5, 2023, pp. 309-313.",
       "links": [
         "https://ieeexplore.ieee.org/document/10207990"
-      ]
+      ],
+      "id": "ht140",
+      "area": 5
     },
     {
       "type": 1,
@@ -1572,7 +2071,9 @@ const db = {
       "venue": "the 22nd IEEE Statistical Signal Processing (SSP) workshop, Hanoi, Vietnam, July 2-5, 2023, pp. 135-139.",
       "links": [
         "https://ieeexplore.ieee.org/document/10207980"
-      ]
+      ],
+      "id": "ht141",
+      "area": 5
     },
     {
       "type": 1,
@@ -1582,7 +2083,9 @@ const db = {
       "venue": "the 22nd IEEE Statistical Signal Processing (SSP) workshop, Hanoi, Vietnam, July 2-5, 2023, pp. 141-144.",
       "links": [
         "https://ieeexplore.ieee.org/document/10208054"
-      ]
+      ],
+      "id": "ht142",
+      "area": 0
     },
     {
       "type": 1,
@@ -1592,7 +2095,9 @@ const db = {
       "venue": "the 22nd IEEE Statistical Signal Processing (SSP) workshop, Hanoi, Vietnam, July 2-5, 2023, pp. 130-134.",
       "links": [
         "https://ieeexplore.ieee.org/document/10208038"
-      ]
+      ],
+      "id": "ht143",
+      "area": 1
     },
     {
       "type": 1,
@@ -1602,7 +2107,9 @@ const db = {
       "venue": "2022 13th International Conference on Information and Communication Technology Convergence (ICTC), Jeju Island, Korea, Oct. 19-21, 2022, pp. 1963-1968.",
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/9952546"
-      ]
+      ],
+      "id": "ht144",
+      "area": 2
     },
     {
       "type": 1,
@@ -1612,7 +2119,9 @@ const db = {
       "venue": "2022 IEEE International Conference on Systems, Man, and Cybernetics (SMC), Prague, Czech Republic, Oct. 9-12, 2022, pp. 2372-2377.",
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/9945402"
-      ]
+      ],
+      "id": "ht145",
+      "area": 4
     },
     {
       "type": 1,
@@ -1623,7 +2132,9 @@ const db = {
       "links": [
         "https://drive.google.com/file/d/1TxovEu1Biu0mAi8wlIB4eJ3xQnxY9Dpa/view?usp=sharing",
         "https://ieeexplore.ieee.org/document/9882292"
-      ]
+      ],
+      "id": "ht146",
+      "area": 0
     },
     {
       "type": 1,
@@ -1634,7 +2145,9 @@ const db = {
       "links": [
         "https://drive.google.com/file/d/1VASrOrO82AM-5Z0j7u1haCICmHgtkC7J/view?usp=sharing",
         "https://ieeexplore.ieee.org/document/9838414"
-      ]
+      ],
+      "id": "ht147",
+      "area": 5
     },
     {
       "type": 1,
@@ -1645,7 +2158,9 @@ const db = {
       "links": [
         "https://drive.google.com/file/d/1To7C3g1OaFreAPJE2wTV11UkA3nVRfif/view?usp=sharing",
         "https://ieeexplore.ieee.org/document/9839014"
-      ]
+      ],
+      "id": "ht148",
+      "area": 5
     },
     {
       "type": 1,
@@ -1656,7 +2171,9 @@ const db = {
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/9771946",
         "https://drive.google.com/file/d/18jQqAVCAXQ3fXego49Mrv5DG4D0DMH7S/view?usp=sharing"
-      ]
+      ],
+      "id": "ht149",
+      "area": 1
     },
     {
       "type": 1,
@@ -1666,7 +2183,9 @@ const db = {
       "venue": "The 12th International Conference on ICT Convergence, Jeju Island, Korea, Oct. 20-22, 2021.",
       "links": [
         "https://ieeexplore.ieee.org/document/9620804"
-      ]
+      ],
+      "id": "ht150",
+      "area": 1
     },
     {
       "type": 1,
@@ -1676,7 +2195,9 @@ const db = {
       "venue": "The 12th International Conference on ICT Convergence, Jeju Island, Korea, Oct. 20-22, 2021.",
       "links": [
         "https://ieeexplore.ieee.org/document/9620950"
-      ]
+      ],
+      "id": "ht151",
+      "area": 0
     },
     {
       "type": 1,
@@ -1686,7 +2207,9 @@ const db = {
       "venue": "The 12th International Conference on ICT Convergence, Jeju Island, Korea, Oct. 20-22, 2021.",
       "links": [
         "https://ieeexplore.ieee.org/document/9621000"
-      ]
+      ],
+      "id": "ht152",
+      "area": 5
     },
     {
       "type": 1,
@@ -1696,7 +2219,9 @@ const db = {
       "venue": "2021 IEEE Global Communications Conference, Madrid, Spain, Dec. 7-11, 2021.",
       "links": [
         "https://ieeexplore.ieee.org/document/9685642"
-      ]
+      ],
+      "id": "ht153",
+      "area": 0
     },
     {
       "type": 1,
@@ -1706,7 +2231,9 @@ const db = {
       "venue": "22nd IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC 2021), Lucca, Italy, Sep. 27-30, 2021.",
       "links": [
         "https://ieeexplore.ieee.org/document/9593256"
-      ]
+      ],
+      "id": "ht154",
+      "area": 5
     },
     {
       "type": 1,
@@ -1716,7 +2243,9 @@ const db = {
       "venue": "IEEE ICC 2021 - IEEE International Conference on Communications (ICC), Montreal, Canada, Jun. 14-23, 2021.",
       "links": [
         "https://ieeexplore.ieee.org/document/9500787"
-      ]
+      ],
+      "id": "ht155",
+      "area": 5
     },
     {
       "type": 1,
@@ -1726,7 +2255,9 @@ const db = {
       "venue": "International Conference on Consumer Electronics Asia 2020 (ICCE-Asia 2020), Busan, Korea, Nov. 1-3, 2020.",
       "links": [
         "https://ieeexplore.ieee.org/document/9277311"
-      ]
+      ],
+      "id": "ht156",
+      "area": 5
     },
     {
       "type": 1,
@@ -1736,7 +2267,9 @@ const db = {
       "venue": "2020 International Conference on Digital Image Computing: Techniques and Applications (DICTA), Australia, Nov. 29-Dec. 2, 2020.",
       "links": [
         "https://ieeexplore.ieee.org/document/9363422"
-      ]
+      ],
+      "id": "ht157",
+      "area": 4
     },
     {
       "type": 1,
@@ -1746,7 +2279,9 @@ const db = {
       "venue": "The 11th International Conference on ICT Convergence (ICTC), Jeju, Korea, Oct. 21-23. 2020.",
       "links": [
         "https://ieeexplore.ieee.org/document/9289170"
-      ]
+      ],
+      "id": "ht158",
+      "area": 1
     },
     {
       "type": 1,
@@ -1756,7 +2291,9 @@ const db = {
       "venue": "The 11th International Conference on ICT Convergence (ICTC), Jeju, Korea, Oct. 21-23. 2020.",
       "links": [
         "https://ieeexplore.ieee.org/document/9289413"
-      ]
+      ],
+      "id": "ht159",
+      "area": 1
     },
     {
       "type": 1,
@@ -1766,7 +2303,9 @@ const db = {
       "venue": "2020 International Conference on Advanced Technologies for Communications (ATC 2020), Nha Trang, Vietnam, Oct. 8-10.",
       "links": [
         "https://ieeexplore.ieee.org/document/9255454"
-      ]
+      ],
+      "id": "ht160",
+      "area": 0
     },
     {
       "type": 1,
@@ -1776,7 +2315,9 @@ const db = {
       "venue": "GLOBECOM 2020 - 2020 IEEE Global Communications Conference, Taipei, Taiwan, Dec. 7-11, 2020, pp. 1-6.",
       "links": [
         "https://ieeexplore.ieee.org/document/9322394"
-      ]
+      ],
+      "id": "ht161",
+      "area": 1
     },
     {
       "type": 1,
@@ -1786,7 +2327,9 @@ const db = {
       "venue": "GLOBECOM 2020 - 2020 IEEE Global Communications Conference, Taipei, Taiwan, Dec. 7-11, 2020, pp. 1-6.",
       "links": [
         "https://ieeexplore.ieee.org/document/9348129"
-      ]
+      ],
+      "id": "ht162",
+      "area": 1
     },
     {
       "type": 1,
@@ -1796,7 +2339,9 @@ const db = {
       "venue": "The International Conference on Communications and Electronics (ICCE), Phu Quoc Island, Vietnam, Jan. 13-15, 2021, pp. 12-17.",
       "links": [
         "https://ieeexplore.ieee.org/document/9352042"
-      ]
+      ],
+      "id": "ht163",
+      "area": 1
     },
     {
       "type": 1,
@@ -1806,7 +2351,9 @@ const db = {
       "venue": "The 42st International Engineering in Medicine and Biology Conference (EMBC), Montréal, Québec, Canada, July 20-24, 2020.",
       "links": [
         "https://ieeexplore.ieee.org/document/9175355"
-      ]
+      ],
+      "id": "ht164",
+      "area": 3
     },
     {
       "type": 1,
@@ -1816,7 +2363,9 @@ const db = {
       "venue": "ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Barcelone, Spain, May 4-8, 2020, pp. 2353-2357.",
       "links": [
         "https://ieeexplore.ieee.org/document/9054392"
-      ]
+      ],
+      "id": "ht165",
+      "area": 4
     },
     {
       "type": 1,
@@ -1826,7 +2375,9 @@ const db = {
       "venue": "2020 IEEE Wireless Communications and Networking Conference (WCNC), Seoul, South Korea, April 6-9, 2020, pp. 1-6.",
       "links": [
         "https://ieeexplore.ieee.org/document/9120667"
-      ]
+      ],
+      "id": "ht166",
+      "area": 1
     },
     {
       "type": 1,
@@ -1836,7 +2387,9 @@ const db = {
       "venue": "International Conference on Ubiquitous Information Management and Communication (IMCOM), Taichung, Taiwan, Jan. 3-5, 2020, pp. 1-3.",
       "links": [
         "https://ieeexplore.ieee.org/document/9001766"
-      ]
+      ],
+      "id": "ht167",
+      "area": 4
     },
     {
       "type": 1,
@@ -1846,7 +2399,9 @@ const db = {
       "venue": "International Conference on Ubiquitous Information Management and Communication (IMCOM), Taichung, Taiwan, Jan. 3-5, 2020, pp. 1-6.",
       "links": [
         "https://ieeexplore.ieee.org/document/9001686"
-      ]
+      ],
+      "id": "ht168",
+      "area": 4
     },
     {
       "type": 1,
@@ -1856,7 +2411,9 @@ const db = {
       "venue": "International Conference on Ubiquitous Information Management and Communication (IMCOM), Taichung, Taiwan, Jan. 3-5, 2020, pp. 1-6.",
       "links": [
         "https://ieeexplore.ieee.org/document/9001680"
-      ]
+      ],
+      "id": "ht169",
+      "area": 2
     },
     {
       "type": 1,
@@ -1866,7 +2423,9 @@ const db = {
       "venue": "2019 International Conference on Digital Image Computing: Techniques and Applications (DICTA), Perth, Australia, Dec. 2-4, 2019, pp. 1-8.",
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/8945874"
-      ]
+      ],
+      "id": "ht170",
+      "area": 3
     },
     {
       "type": 1,
@@ -1876,7 +2435,9 @@ const db = {
       "venue": "2019 International Conference on Digital Image Computing: Techniques and Applications (DICTA), Perth, Australia, Dec. 2-4, 2019, pp. 1-7.",
       "links": [
         "https://ieeexplore.ieee.org/document/8945866"
-      ]
+      ],
+      "id": "ht171",
+      "area": 3
     },
     {
       "type": 1,
@@ -1886,7 +2447,9 @@ const db = {
       "venue": "2019 International Conference on Information and Communication Technology Convergence (ICTC), Jeju Island, Korea (South), 2019, pp. 626-629.",
       "links": [
         "https://ieeexplore.ieee.org/document/8939983"
-      ]
+      ],
+      "id": "ht172",
+      "area": 4
     },
     {
       "type": 1,
@@ -1896,7 +2459,9 @@ const db = {
       "venue": "IEEE International Conference on Industrial Informatics (INDIN), Helsinki, Finland, July 22-25, 2019, pp. 239-244.",
       "links": [
         "https://ieeexplore.ieee.org/document/8972313"
-      ]
+      ],
+      "id": "ht173",
+      "area": 4
     },
     {
       "type": 1,
@@ -1906,7 +2471,9 @@ const db = {
       "venue": "The 41st International Engineering in Medicine and Biology Conference (EMBC), Berlin, Germany, July 23-27, 2019, pp. 36-39.",
       "links": [
         "https://ieeexplore.ieee.org/document/8856552"
-      ]
+      ],
+      "id": "ht174",
+      "area": 3
     },
     {
       "type": 1,
@@ -1916,7 +2483,9 @@ const db = {
       "venue": "The 41st International Engineering in Medicine and Biology Conference (EMBC), Berlin, Germany, July 23-27, 2019, pp. 2478-2481.",
       "links": [
         "https://ieeexplore.ieee.org/document/8857366"
-      ]
+      ],
+      "id": "ht175",
+      "area": 4
     },
     {
       "type": 1,
@@ -1926,7 +2495,9 @@ const db = {
       "venue": "IEEE Sensors Applications Symposium (SAS), Sophia Antipolis, France, 2019, pp. 1-6.",
       "links": [
         "https://ieeexplore.ieee.org/document/8705977"
-      ]
+      ],
+      "id": "ht176",
+      "area": 4
     },
     {
       "type": 1,
@@ -1936,7 +2507,9 @@ const db = {
       "venue": "2018 IEEE International Conference on Systems, Man, and Cybernetics (SMC), Miyazaki, Japan, 2018, pp. 2980-2985.",
       "links": [
         "https://ieeexplore.ieee.org/document/8616502"
-      ]
+      ],
+      "id": "ht177",
+      "area": 3
     },
     {
       "type": 1,
@@ -1946,7 +2519,9 @@ const db = {
       "venue": "2017 14th IEEE International Conference on Advanced Video and Signal Based Surveillance (AVSS), Lecce, Italy, Aug 29- Sep 1, 2017, pp. 1-6.",
       "links": [
         "https://ieeexplore.ieee.org/document/8078536"
-      ]
+      ],
+      "id": "ht178",
+      "area": 3
     },
     {
       "type": 1,
@@ -1956,7 +2531,9 @@ const db = {
       "venue": "2017 IEEE International Conference on Systems, Man, and Cybernetics (SMC), Banff, Canada, 2017, pp. 1333-1338.",
       "links": [
         "https://ieeexplore.ieee.org/document/8122798"
-      ]
+      ],
+      "id": "ht179",
+      "area": 3
     },
     {
       "type": 1,
@@ -1966,7 +2543,9 @@ const db = {
       "venue": "11th International Conference on Ubiquitous Information Management and Communication (IMCOM), Beppu, Japan, 2017.",
       "links": [
         "https://dl.acm.org/doi/10.1145/3022227.3022337"
-      ]
+      ],
+      "id": "ht180",
+      "area": 3
     },
     {
       "type": 1,
@@ -1976,7 +2555,9 @@ const db = {
       "venue": "2016 IEEE International Conference on Systems, Man, and Cybernetics (SMC), Budapest, Hungary, 2016, pp. 40-45.",
       "links": [
         "https://ieeexplore.ieee.org/document/7844218"
-      ]
+      ],
+      "id": "ht181",
+      "area": 4
     },
     {
       "type": 1,
@@ -1986,7 +2567,9 @@ const db = {
       "venue": "10th International Conference on Ubiquitous Information Management and Communication (IMCOM), Danang, Vietnam, 2016, pp. 1-6.",
       "links": [
         "https://dl.acm.org/doi/10.1145/2857546.2857612"
-      ]
+      ],
+      "id": "ht182",
+      "area": 2
     },
     {
       "type": 1,
@@ -1996,7 +2579,9 @@ const db = {
       "venue": "10th International Conference on Ubiquitous Information Management and Communication (IMCOM), Danang, Vietnam, 2016, pp. 1-8.",
       "links": [
         "https://dl.acm.org/doi/10.1145/2857546.2857649"
-      ]
+      ],
+      "id": "ht183",
+      "area": 4
     },
     {
       "type": 1,
@@ -2006,7 +2591,9 @@ const db = {
       "venue": "2016 International Conference on Big Data and Smart Computing (BigComp), Hong Kong, 2016, pp. 257-260.",
       "links": [
         "https://ieeexplore.ieee.org/document/7425922"
-      ]
+      ],
+      "id": "ht184",
+      "area": 4
     },
     {
       "type": 1,
@@ -2016,7 +2603,9 @@ const db = {
       "venue": "2016 International Conference on Information Networking (ICOIN), Kota Kinabalu, Malaysia, 2016, pp. 147-150.",
       "links": [
         "https://ieeexplore.ieee.org/document/7427104"
-      ]
+      ],
+      "id": "ht185",
+      "area": 2
     },
     {
       "type": 1,
@@ -2026,7 +2615,9 @@ const db = {
       "venue": "Third International Conference on Advanced Cloud and Big Data, Yangzhou, China, 2015, pp. 58-63.",
       "links": [
         "https://ieeexplore.ieee.org/document/7435453"
-      ]
+      ],
+      "id": "ht186",
+      "area": 2
     },
     {
       "type": 1,
@@ -2036,7 +2627,9 @@ const db = {
       "venue": "10th KIPS International Conference on Ubiquitous Information Technologies and Applications, Cebu, Philippines, 2015, pp. 361-366.",
       "links": [
         "https://link.springer.com/chapter/10.1007/978-981-10-0281-6_52"
-      ]
+      ],
+      "id": "ht187",
+      "area": 2
     },
     {
       "type": 1,
@@ -2046,7 +2639,9 @@ const db = {
       "venue": "10th KIPS International Conference on Ubiquitous Information Technologies and Applications, Cebu, Philippines, 2015, pp. 345-351.",
       "links": [
         "https://link.springer.com/chapter/10.1007%2F978-981-10-0281-6_50"
-      ]
+      ],
+      "id": "ht188",
+      "area": 4
     },
     {
       "type": 1,
@@ -2056,7 +2651,9 @@ const db = {
       "venue": "37th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), Milan, 2015, pp. 5062-5065.",
       "links": [
         "https://ieeexplore.ieee.org/document/7319529"
-      ]
+      ],
+      "id": "ht189",
+      "area": 4
     },
     {
       "type": 1,
@@ -2066,7 +2663,9 @@ const db = {
       "venue": "2015 International Conference on Advanced Technologies for Communications (ATC 2015), Ho Chi Minh, 2015, pp. 326-331.",
       "links": [
         "https://ieeexplore.ieee.org/document/7388344"
-      ]
+      ],
+      "id": "ht190",
+      "area": 2
     },
     {
       "type": 1,
@@ -2076,7 +2675,9 @@ const db = {
       "venue": "2015 International Conference on Advanced Technologies for Communications (ATC 2015), Ho Chi Minh, 2015, pp. 117-122.",
       "links": [
         "https://ieeexplore.ieee.org/document/7388302"
-      ]
+      ],
+      "id": "ht191",
+      "area": 4
     },
     {
       "type": 1,
@@ -2086,7 +2687,9 @@ const db = {
       "venue": "2015 International Conference on Advanced Technologies for Communications (ATC 2015), Ho Chi Minh, 2015, pp. 26-31.",
       "links": [
         "https://ieeexplore.ieee.org/document/7388331"
-      ]
+      ],
+      "id": "ht192",
+      "area": 3
     },
     {
       "type": 1,
@@ -2096,7 +2699,9 @@ const db = {
       "venue": "International Work-Conference on Bioinformatics and Biomedical Engineering, Granada, Spain, 2015.",
       "links": [
         "https://link.springer.com/chapter/10.1007/978-3-319-16480-9_14"
-      ]
+      ],
+      "id": "ht193",
+      "area": 2
     },
     {
       "type": 1,
@@ -2106,7 +2711,9 @@ const db = {
       "venue": "9th International Conference on Ubiquitous Information Management and Communication (IMCOM), Bali, Indonesia, 2015, pp. 1-8.",
       "links": [
         "https://dl.acm.org/doi/10.1145/2701126.2701237"
-      ]
+      ],
+      "id": "ht194",
+      "area": 3
     },
     {
       "type": 1,
@@ -2116,7 +2723,9 @@ const db = {
       "venue": "6th International Work-Conference Ambient Assisted Living and Daily Activities (IWAAL 2014), Belfast, UK, 2014, pp:34-37.",
       "links": [
         "https://link.springer.com/chapter/10.1007/978-3-319-13105-4_6"
-      ]
+      ],
+      "id": "ht195",
+      "area": 4
     },
     {
       "type": 1,
@@ -2126,7 +2735,9 @@ const db = {
       "venue": "2014 International Conference on Advanced Technologies for Communications (ATC 2014), Hanoi, 2014, pp. 280-285.",
       "links": [
         "https://ieeexplore.ieee.org/document/7043398"
-      ]
+      ],
+      "id": "ht196",
+      "area": 3
     },
     {
       "type": 1,
@@ -2136,7 +2747,9 @@ const db = {
       "venue": "2014 International Conference on Advanced Technologies for Communications (ATC 2014), Hanoi, 2014, pp. 274-279.",
       "links": [
         "https://ieeexplore.ieee.org/document/7043397"
-      ]
+      ],
+      "id": "ht197",
+      "area": 3
     },
     {
       "type": 1,
@@ -2146,7 +2759,9 @@ const db = {
       "venue": "2013 International Conference on Advanced Technologies for Communications (ATC 2013), Ho Chi Minh, 2013, pp. 386-391.",
       "links": [
         "https://ieeexplore.ieee.org/document/6698142"
-      ]
+      ],
+      "id": "ht198",
+      "area": 3
     },
     {
       "type": 2,
@@ -2154,7 +2769,9 @@ const db = {
       "title": "Neighbor-based Intensity Correction Device, Thereof Background Acquisition Device and Method Thereof",
       "authors": "Thien Huynh-The, Sungyoung Lee",
       "venue": "(이웃 기반의 강도 보정 장치, 백그라운드 획득 장치 및 그 방법), Applicant: University-Industry Cooperation Group of Kyung Hee University, Registration No. 1016310230000 (2016.06.09).",
-      "links": []
+      "links": [],
+      "id": "ht199",
+      "area": 3
     },
     {
       "type": 2,
@@ -2162,7 +2779,9 @@ const db = {
       "title": "Method of Modeling a Video-based Interactive Activity Using The Skeleton Posture Dataset",
       "authors": "Thien Huynh-The, Sungyoung Lee , YongIk Yoon",
       "venue": "(스켈레톤 자세 데이터세트를 이용한 비디오 기반 상호 활동 모델링 방법), Applicant: University-Industry Cooperation Group of Kyung Hee University and 숙명여자대학교 산학협력단, Registration No. 1017620100000 (2017.07.28).",
-      "links": []
+      "links": [],
+      "id": "ht200",
+      "area": 4
     },
     {
       "type": 2,
@@ -2170,7 +2789,56 @@ const db = {
       "title": "Method and System for Background Estimation of Scene Comprising At Least One Frame",
       "authors": "Thien Huynh-The, Sungyoung Lee",
       "venue": "(하나 이상의 프레임을 포함하는 장면의 배경 추정 방법 및 시스템), Applicant: University-Industry Cooperation Group of Kyung Hee University, Registration No. 1020319410000 (2019.10.07).",
-      "links": []
+      "links": [],
+      "id": "ht201",
+      "area": 3
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "Efficient Multimodal Feature Refinement via Adaptive RGB-IR Interaction for Robust Drone Detection and Classification",
+      "authors": "Van-Phuc Hoang, Thien Huynh-The, Thanh-Dat Tran, Xuan Tinh Hoang",
+      "venue": "REV Journal on Electronics and Communications, vol. 16, no. 2, pp. 73–82, 2026.",
+      "area": 3,
+      "id": "rev451",
+      "links": [
+        "https://doi.org/10.21553/rev-jec.451"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2026",
+      "title": "CoDeX-Net: A Coordinate-Gated and Deformable Cross-Scale Network for Efficient Waveform Classification in Integrated Radar-Communication Systems",
+      "authors": "Thanh-Dat Tran, Minh-Thanh Le, Son Ngoc Truong, Ngoc-Ha Truong, Pham Ngoc Son, Hoc Phan, Tan Do-Duy, Thien Huynh-The",
+      "venue": "REV Journal on Electronics and Communications, vol. 16, no. 1, pp. 12–23, 2026.",
+      "area": 0,
+      "id": "rev428",
+      "links": [
+        "https://doi.org/10.21553/rev-jec.428"
+      ]
+    },
+    {
+      "type": 0,
+      "year": "2024",
+      "title": "Prune and Quantize Semantic Segmentation Network for Aerial Objects Recognition",
+      "authors": "Gia-Vuong Nguyen, Thien Huynh-The",
+      "venue": "REV Journal on Electronics and Communications, vol. 14, no. 3, 2024.",
+      "area": 3,
+      "id": "rev380",
+      "links": [
+        "https://doi.org/10.21553/rev-jec.380"
+      ]
     }
+  ],
+  "figures": [
+    "media/research0.png",
+    "media/research1.png",
+    "media/research2.png",
+    "media/research3.png",
+    "media/research4.gif",
+    "media/research5.gif",
+    "media/research6.jpg",
+    "media/research7.png",
+    "media/research8.png"
   ]
 };
