@@ -139,7 +139,7 @@ const db = {
       "name": "Huu-Tai Nguyen",
       "year": "2021 - 2025",
       "group": 2,
-      "photo": "media/imac-lab9.png",
+      "photo": "media/imac-lab9.webp",
       "major": 2,
       "topic": 4,
       "papers": [
@@ -310,7 +310,7 @@ const db = {
   ],
   "photos": [
     [
-      "photos/0.png",
+      "photos/0.webp",
       "Best Paper Award - ATC 2025"
     ],
     [
@@ -322,7 +322,7 @@ const db = {
       "ICCIES 2025"
     ],
     [
-      "photos/3.png",
+      "photos/3.webp",
       "Best Paper Award - ATC 2024"
     ],
     [
@@ -394,7 +394,9 @@ const db = {
         "https://ieeexplore.ieee.org/document/11716177"
       ],
       "id": "ht001",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/tvt.2026.3765573",
+      "outlet": "IEEE Transactions on Vehicular Technology"
     },
     {
       "type": 0,
@@ -406,7 +408,9 @@ const db = {
         "https://ieeexplore.ieee.org/document/11844584"
       ],
       "id": "ht002",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/jiot.2026.3763980",
+      "outlet": "IEEE Internet of Things Journal"
     },
     {
       "type": 0,
@@ -418,7 +422,11 @@ const db = {
         "https://www.sciencedirect.com/science/article/abs/pii/S2214209626001038"
       ],
       "id": "ht003",
-      "area": 0
+      "area": 0,
+      "doi": "10.1016/j.vehcom.2026.101102",
+      "outlet": "Vehicular Communications",
+      "volume": "63",
+      "pages": "101102"
     },
     {
       "type": 0,
@@ -430,19 +438,25 @@ const db = {
         "https://ieeexplore.ieee.org/document/11812082"
       ],
       "id": "ht004",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/lcomm.2026.3757149",
+      "outlet": "IEEE Communications Letters",
+      "volume": "30",
+      "pages": "4008-4012"
     },
     {
       "type": 0,
       "year": "2026",
       "title": "Harmonizing Global Context and Focal Sparsity: A Selective State Space Approach to IRC Waveform Recognition",
-      "authors": "Thien Huynh The, Truong- Thinh Le, Tehong Kim, Taejoon Kim",
+      "authors": "Thien Huynh-The, Truong-Thinh Le, Taehong Kim, Taejoon Kim",
       "venue": "IEEE Internet of Things Journal (Early Access), 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11811996"
       ],
       "id": "ht005",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/jiot.2026.3756701",
+      "outlet": "IEEE Internet of Things Journal"
     },
     {
       "type": 0,
@@ -454,7 +468,11 @@ const db = {
         "https://ieeexplore.ieee.org/document/11743925"
       ],
       "id": "ht006",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lwc.2026.3745416",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "15",
+      "pages": "5969-5973"
     },
     {
       "type": 0,
@@ -466,43 +484,58 @@ const db = {
         "https://ieeexplore.ieee.org/document/11716177"
       ],
       "id": "ht007",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/tvt.2026.3739201",
+      "outlet": "IEEE Transactions on Vehicular Technology"
     },
     {
       "type": 0,
       "year": "2026",
       "title": "Deep Spectrum Sensing via Residual One-For-All Group Convolutions and Hierarchical Auxiliary Fusion",
-      "authors": "Thien Huynh-The, Nguyen Cong Luong, Taejoon Kim, Phuc- Thinh Huynh",
+      "authors": "Thien Huynh-The, Nguyen Cong Luong, Taejoon Kim, Phuc-Thinh Huynh",
       "venue": "IEEE Wireless Communications Letters, vol. 15, pp. 5597-5601, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11712168"
       ],
       "id": "ht008",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lwc.2026.3737138",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "15",
+      "pages": "5597-5601"
     },
     {
       "type": 0,
       "year": "2026",
       "title": "DiffRefiner: Uncertainty-Aware Diffusion-Driven Latent Correction for Robust Spectrogram Analysis",
-      "authors": "Hoai-Thuong Truong, Minh-Thanh Le, Quynh- Nhu Thi Tran and Thien Huynh-The",
+      "authors": "Hoai-Thuong Truong, Minh-Thanh Le, Quynh-Nhu Thi Tran, Thien Huynh-The",
       "venue": "IEEE Communications Letters, vol. 30, pp. 3224-3228, Sep. 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11688052"
       ],
       "id": "ht009",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lcomm.2026.3733310",
+      "outlet": "IEEE Communications Letters",
+      "volume": "30",
+      "pages": "3224-3228"
     },
     {
       "type": 0,
       "year": "2026",
       "title": "FedIPSA: Personalized Federated Learning via Importance-Based Parameter Masking and Selective Alignment",
-      "authors": "Anh-Kiet Vo, Thien Huynh The, Taehong Kim",
-      "venue": "IEEE Internet of Things Journal, vol. 13, no. 21, pp. 51063-51080, 1 Nov.1, 2026.",
+      "authors": "Anh-Kiet Vo, Thien Huynh-The, Taehong Kim",
+      "venue": "IEEE Internet of Things Journal, vol. 13, no. 21, pp. 51063-51080, Nov. 1, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11661321/"
       ],
       "id": "ht010",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/jiot.2026.3725871",
+      "outlet": "IEEE Internet of Things Journal",
+      "volume": "13",
+      "number": "21",
+      "pages": "51063-51080"
     },
     {
       "type": 0,
@@ -514,7 +547,12 @@ const db = {
         "https://ieeexplore.ieee.org/document/11643561"
       ],
       "id": "ht011",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/tvt.2026.3721407",
+      "outlet": "IEEE Transactions on Vehicular Technology",
+      "volume": "75",
+      "number": "11",
+      "pages": "28956-28961"
     },
     {
       "type": 0,
@@ -526,19 +564,28 @@ const db = {
         "https://ieeexplore.ieee.org/document/11640810"
       ],
       "id": "ht012",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/lwc.2026.3719441",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "15",
+      "pages": "4628-4632"
     },
     {
       "type": 0,
       "year": "2026",
       "title": "Agentic AI in Healthcare 5.0: Reference Architecture, Applications, and Challenges",
-      "authors": "Thippa Reddy Gadekallu, Thien Huynh-The, Abdellah Chehri, Sahar Yousif Mohammed, Hadeel M Saleh, Pronaya Bhattacharya Member, IEEE, Dheeraj Kodati, Praveen Kumar Donta, Md Masuduzzaman, Gokul Yenduri, Ahmed M. Abdelmoniem, Kai Fang, Hailin Feng",
+      "authors": "Thippa Reddy Gadekallu, Thien Huynh-The, Abdellah Chehri, Sahar Yousif Mohammed, Hadeel M. Saleh, Pronaya Bhattacharya, Dheeraj Kodati, Praveen Kumar Donta, Md Masuduzzaman, Gokul Yenduri, Ahmed M. Abdelmoniem, Kai Fang, Hailin Feng",
       "venue": "IEEE Internet of Things Journal, vol. 13, no. 19, pp. 44321-44342, 1 Oct.1, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11638083"
       ],
       "id": "ht013",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/jiot.2026.3718925",
+      "outlet": "IEEE Internet of Things Journal",
+      "volume": "13",
+      "number": "19",
+      "pages": "44321-44342"
     },
     {
       "type": 0,
@@ -550,7 +597,11 @@ const db = {
         "https://ieeexplore.ieee.org/document/11574716"
       ],
       "id": "ht014",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lwc.2026.3706092",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "15",
+      "pages": "3866-3870"
     },
     {
       "type": 0,
@@ -562,19 +613,28 @@ const db = {
         "https://ieeexplore.ieee.org/document/11568844"
       ],
       "id": "ht015",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/tvt.2026.3704602",
+      "outlet": "IEEE Transactions on Vehicular Technology",
+      "volume": "75",
+      "number": "10",
+      "pages": "25449-25454"
     },
     {
       "type": 0,
       "year": "2026",
       "title": "Analysis and Optimization Framework for STAR-RIS-aided Short-Packet Systems with Covert Rate-Splitting Signaling",
-      "authors": "Anh-Tu Le, Thai-Hoc Vu, Thien Huynh-The, and Miroslav Voznak",
+      "authors": "Anh-Tu Le, Thai-Hoc Vu, Thien Huynh-The, Miroslav Voznak",
       "venue": "IEEE Transactions on Communications, vol. 74, pp. 10033-10048, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11556331"
       ],
       "id": "ht016",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/tcomm.2026.3701862",
+      "outlet": "IEEE Transactions on Communications",
+      "volume": "74",
+      "pages": "10033-10048"
     },
     {
       "type": 0,
@@ -586,19 +646,27 @@ const db = {
         "https://ieeexplore.ieee.org/document/11515216"
       ],
       "id": "ht017",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lwc.2026.3692384",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "15",
+      "pages": "3119-3123"
     },
     {
       "type": 0,
       "year": "2026",
       "title": "RecSpecUNet: A Recycled and Selective Architecture for Efficient Spectrogram Segmentation",
-      "authors": "Thien Huynh-The, Quoc-Viet Pham, Son Ngoc Truong, Van-Ca Phan, and Phuc-Thinh Huynh",
-      "venue": "IEEE Communications Letters,, vol. 30, pp. 1592-1596, 2026.",
+      "authors": "Thien Huynh-The, Quoc-Viet Pham, Son Ngoc Truong, Van-Ca Phan, Phuc-Thinh Huynh",
+      "venue": "IEEE Communications Letters, vol. 30, pp. 1592-1596, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11458685"
       ],
       "id": "ht018",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lcomm.2026.3679529",
+      "outlet": "IEEE Communications Letters",
+      "volume": "30",
+      "pages": "1592-1596"
     },
     {
       "type": 0,
@@ -610,7 +678,11 @@ const db = {
         "https://ieeexplore.ieee.org/document/11449190"
       ],
       "id": "ht019",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/lwc.2026.3676041",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "15",
+      "pages": "2874-2878"
     },
     {
       "type": 0,
@@ -622,7 +694,12 @@ const db = {
         "https://ieeexplore.ieee.org/document/11435111"
       ],
       "id": "ht020",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/jiot.2026.3674358",
+      "outlet": "IEEE Internet of Things Journal",
+      "volume": "13",
+      "number": "10",
+      "pages": "20558-20582"
     },
     {
       "type": 0,
@@ -634,7 +711,11 @@ const db = {
         "https://ieeexplore.ieee.org/document/11397655"
       ],
       "id": "ht021",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lwc.2026.3665832",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "15",
+      "pages": "1926-1930"
     },
     {
       "type": 0,
@@ -646,7 +727,12 @@ const db = {
         "https://ieeexplore.ieee.org/document/11345574"
       ],
       "id": "ht022",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/jiot.2026.3652958",
+      "outlet": "IEEE Internet of Things Journal",
+      "volume": "13",
+      "number": "7",
+      "pages": "12613-12624"
     },
     {
       "type": 0,
@@ -658,235 +744,327 @@ const db = {
         "https://www.sciencedirect.com/science/article/pii/S2405959525002127"
       ],
       "id": "ht023",
-      "area": 2
+      "area": 2,
+      "doi": "10.1016/j.icte.2025.12.013",
+      "outlet": "ICT Express",
+      "volume": "12",
+      "number": "1",
+      "pages": "175-179"
     },
     {
       "type": 0,
       "year": "2026",
-      "title": "Federated Learning for Big Data: A Survey on Opportunities",
+      "title": "Federated learning for big data: A survey on opportunities, applications, and future directions",
       "authors": "Thippa Reddy Gadekallu, Quoc-Viet Pham, Thien Huynh-The, Hailin Feng, Kai Fang, Sharnil Pandya, Madhusanka Liyanage, Wei Wang, Thanh Thi Nguyen",
-      "venue": "Engineering Applications of Artificial Intelligence,, vol. 166, part B, Feb. 2026.",
+      "venue": "Engineering Applications of Artificial Intelligence, vol. 166, part B, Feb. 2026.",
       "links": [
         "https://www.sciencedirect.com/science/article/abs/pii/S0952197625036462"
       ],
       "id": "ht024",
-      "area": 2
+      "area": 2,
+      "doi": "10.1016/j.engappai.2025.113614",
+      "outlet": "Engineering Applications of Artificial Intelligence",
+      "volume": "166",
+      "pages": "113614"
     },
     {
       "type": 0,
       "year": "2026",
       "title": "Latent Diffusion for Spectrum Sensing of Coexisting Radar and Communication Signals",
       "authors": "Thien Huynh-The, Phuoc-Long Huynh, Van-Ca Phan, Thai-Hoc Vu, Daniel Benevides da Costa",
-      "venue": "IEEE Wireless Communications Letters,, vol. 15, pp. 1025-1029, 2026.",
+      "venue": "IEEE Wireless Communications Letters, vol. 15, pp. 1025-1029, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11309760/"
       ],
       "id": "ht025",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lwc.2025.3646878",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "15",
+      "pages": "1025-1029"
     },
     {
       "type": 0,
       "year": "2026",
       "title": "Robust Covertness in Joint Radar and Multicast-Unicast Communication with Non-orthogonal Multiple Access",
       "authors": "Thai-Hoc Vu, Daniel Benevides da Costa, Thien Huynh-The, Sunghwan Kim",
-      "venue": "IEEE Transactions on Vehicular Technology,, vol. 75, no. 6, pp. 11786-11791, June 2026.",
+      "venue": "IEEE Transactions on Vehicular Technology, vol. 75, no. 6, pp. 11786-11791, June 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11264353"
       ],
       "id": "ht026",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/tvt.2025.3635166",
+      "outlet": "IEEE Transactions on Vehicular Technology",
+      "volume": "75",
+      "number": "6",
+      "pages": "11786-11791"
     },
     {
       "type": 0,
       "year": "2025",
       "title": "SD-YOLO: A Lightweight and High-Performance Deep Model for Small and Dense Object Detection",
       "authors": "Phuc-Thinh Huynh, Minh-Thanh Le, Tran Duc Tan, Thien Huynh-The",
-      "venue": "Signal, Image and Video Processing,, vol. 19, article number 1346, Nov. 2025.",
+      "venue": "Signal, Image and Video Processing, vol. 19, article number 1346, Nov. 2025.",
       "links": [
         "https://link.springer.com/article/10.1007/s11760-025-04932-9"
       ],
       "id": "ht027",
-      "area": 3
+      "area": 3,
+      "doi": "10.1007/s11760-025-04932-9",
+      "outlet": "Signal, Image and Video Processing",
+      "volume": "19"
     },
     {
       "type": 0,
       "year": "2025",
       "title": "XSNet: Lightweight Object Detection Model Using x-shaped Architecture in Remote Sensing Images",
       "authors": "Dat Minh-Tien Nguyen, Thien Huynh-The",
-      "venue": "IEEE Geoscience and Remote Sensing Letters,, vol. 22, pp. 1-5, 2025, Art no. 8004005, 2025.",
+      "venue": "IEEE Geoscience and Remote Sensing Letters, vol. 22, pp. 1-5, 2025, Art no. 8004005, 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/11222125"
       ],
       "id": "ht028",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/lgrs.2025.3626855",
+      "outlet": "IEEE Geoscience and Remote Sensing Letters",
+      "volume": "22",
+      "number": "8004005",
+      "pages": "1-5"
     },
     {
       "type": 0,
       "year": "2026",
       "title": "Adversarial Training Approach for Signal Identification in 5G-LTE Spectrum Sensing",
       "authors": "Hai-Trang Phuoc Dang, Huu-Tai Nguyen, Quoc-Viet Pham, Van-Ca Phan, Thien Huynh-The",
-      "venue": "IEEE Wireless Communications Letters,, vol. 15, pp. 390-394, 2026.",
+      "venue": "IEEE Wireless Communications Letters, vol. 15, pp. 390-394, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11222698"
       ],
       "id": "ht029",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lwc.2025.3626806",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "15",
+      "pages": "390-394"
     },
     {
       "type": 0,
       "year": "2026",
       "title": "Compact Spectrum Sensing with RPNet+CLRu: Reducing Model Size for 5G-LTE Signal Identification",
       "authors": "Hai-Trang Phuoc Dang, Huu-Tai Nguyen, Quoc-Viet Pham, Van-Ca Phan, Thien Huynh-The",
-      "venue": "IEEE Transactions on Vehicular Technology,, vol. 75, no. 4, pp. 5819-5830, Apr. 2026.",
+      "venue": "IEEE Transactions on Vehicular Technology, vol. 75, no. 4, pp. 5819-5830, Apr. 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11192647"
       ],
       "id": "ht030",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/tvt.2025.3617378",
+      "outlet": "IEEE Transactions on Vehicular Technology",
+      "volume": "75",
+      "number": "4",
+      "pages": "5819-5830"
     },
     {
       "type": 0,
       "year": "2025",
       "title": "RIS-assisted LoRa Networks with Diversity: Impact of Hardware Impairments and Phase Noise",
       "authors": "Thi-Phuong-Anh Hoang, Thien Huynh-The, Tien Hoa Nguyn, Trong-Thua Huynh, Nguyen-Son Vo, Lam-Thanh Tu",
-      "venue": "Computer Communications,, vol. 243, pp. 108319, Nov. 2025.",
+      "venue": "Computer Communications, vol. 243, pp. 108319, Nov. 2025.",
       "links": [
         "https://www.sciencedirect.com/science/article/abs/pii/S0140366425002762"
       ],
       "id": "ht031",
-      "area": 5
+      "area": 5,
+      "doi": "10.1016/j.comcom.2025.108319",
+      "outlet": "Computer Communications",
+      "volume": "243",
+      "pages": "108319"
     },
     {
       "type": 0,
       "year": "2025",
       "title": "DTANet: High-Performance Network with Decoupled Three-Dimensional Attention for Radar-Communications Waveform Classification",
       "authors": "Thanh-Dat Tran, Thien Huynh-The",
-      "venue": "IEEE Communications Letters,, vol. 29, no. 11, pp. 2741-2745, Nov. 2025.",
+      "venue": "IEEE Communications Letters, vol. 29, no. 11, pp. 2741-2745, Nov. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/11168412"
       ],
       "id": "ht032",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lcomm.2025.3611243",
+      "outlet": "IEEE Communications Letters",
+      "volume": "29",
+      "number": "11",
+      "pages": "2741-2745"
     },
     {
       "type": 0,
       "year": "2026",
       "title": "Transformer Model Embedding Dual Stream for Modulation Classification of Short Signal Samples",
       "authors": "Thien-Thanh Dao, Quoc-Viet Pham, Thien Huynh-The, Won-Joo Hwang",
-      "venue": "ACM Transactions on Intelligent Systems and Technology,, vol. 17, no. 3, Article No. 65, pp. 1-25, Mar. 2026.",
+      "venue": "ACM Transactions on Intelligent Systems and Technology, vol. 17, no. 3, Article No. 65, pp. 1-25, Mar. 2026.",
       "links": [
         "https://dl.acm.org/doi/10.1145/3770082"
       ],
       "id": "ht033",
-      "area": 1
+      "area": 1,
+      "doi": "10.1145/3770082",
+      "outlet": "ACM Transactions on Intelligent Systems and Technology",
+      "volume": "17",
+      "number": "3",
+      "pages": "1-25"
     },
     {
       "type": 0,
       "year": "2025",
       "title": "D2SNet: A Denoising-to-Segmentation Network for Enhanced 5G-LTE Spectrum Awareness",
-      "authors": "Thien Huynh-The, Huu-Tai Nguyen, Thai-Hoc Vu, Daniel Benevides da Costa, and Quoc-Viet Pham",
-      "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 12, pp. 3942-3946, Dec. 2025.",
+      "authors": "Thien Huynh-The, Huu-Tai Nguyen, Thai-Hoc Vu, Daniel Benevides da Costa, Quoc-Viet Pham",
+      "venue": "IEEE Wireless Communications Letters, vol. 14, no. 12, pp. 3942-3946, Dec. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/11157776"
       ],
       "id": "ht034",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lwc.2025.3608332",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "14",
+      "number": "12",
+      "pages": "3942-3946"
     },
     {
       "type": 0,
       "year": "2025",
       "title": "Multi-Task Deep Learning with Transpose Processing Pipeline for Joint Modulation Classification and DOA Estimation",
       "authors": "Van-Sang Doan, Anh-Kiet Vo, Thien Huynh-The",
-      "venue": "IEEE Communications Letters,, vol. 29, no. 11, pp. 2651-2655, Nov. 2025.",
+      "venue": "IEEE Communications Letters, vol. 29, no. 11, pp. 2651-2655, Nov. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/11153617"
       ],
       "id": "ht035",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/lcomm.2025.3607417",
+      "outlet": "IEEE Communications Letters",
+      "volume": "29",
+      "number": "11",
+      "pages": "2651-2655"
     },
     {
       "type": 0,
       "year": "2025",
       "title": "Spec-YOLO: An Efficient Deep Network for Spectrogram-based Signals Identification",
       "authors": "Thien Huynh-The, Phuc-Thinh Huynh, Quoc-Viet Pham",
-      "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 11, pp. 3550-3554, Nov. 2025.",
+      "venue": "IEEE Wireless Communications Letters, vol. 14, no. 11, pp. 3550-3554, Nov. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/11123513"
       ],
       "id": "ht036",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lwc.2025.3598052",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "14",
+      "number": "11",
+      "pages": "3550-3554"
     },
     {
       "type": 0,
       "year": "2025",
       "title": "CosPoint Transformer: Enhancing 3D Semantic Segmentation With Cosine Similarity Attention and Cross-Attention",
       "authors": "Thien Huynh-The, Minh-Thanh Le, Won Jae Ryu, Anh-Kiet Vo",
-      "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing,, vol. 18, pp. 18614-18632, 2025.",
+      "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, vol. 18, pp. 18614-18632, 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/11084937"
       ],
       "id": "ht037",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/jstars.2025.3590351",
+      "outlet": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+      "volume": "18",
+      "pages": "18614-18632"
     },
     {
       "type": 0,
       "year": "2025",
       "title": "CMNet: Radar-Communication Waveform Recognition via Convolution and Mamba Networks",
       "authors": "Thien Huynh-The, Truong-Thinh Le, Thai-Hoc Vu, Daniel Benevides da Costa",
-      "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 9, pp. 2997-3001, Sep. 2025.",
+      "venue": "IEEE Wireless Communications Letters, vol. 14, no. 9, pp. 2997-3001, Sep. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/11063395"
       ],
       "id": "ht038",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lwc.2025.3585243",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "14",
+      "number": "9",
+      "pages": "2997-3001"
     },
     {
       "type": 0,
       "year": "2026",
       "title": "Advanced Learning Algorithms for Integrated Sensing and Communication (ISAC) Systems in 6G and Beyond: A Comprehensive Survey",
-      "authors": "Nguyen Cong Luong, Thien Huynh-The, Thai-Hoc Vu, Huy T. Nguyen, Nguyen Duc Hai, Gia-Vuong Nguyen, Nguyen Duc Duy Anh, Dusit Niyato, Dong In Kim, and Quoc-Viet Pham",
-      "venue": "IEEE Communications Surveys & Tutorials, vol. 28, pp. 2572-2611, 2026.",
+      "authors": "Nguyen Cong Luong, Thien Huynh-The, Thai-Hoc Vu, Duc Van Le, Huy T. Nguyen, Nguyen Duc Hai, Gia-Vuong Nguyen, Nguyen Duc Duy Anh, Dusit Niyato, Dong In Kim, Quoc-Viet Pham",
+      "venue": "IEEE Communications Surveys &amp; Tutorials, vol. 28, pp. 2572-2611, 2026.",
       "links": [
         "https://ieeexplore.ieee.org/document/11062661"
       ],
       "id": "ht039",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/comst.2025.3584333",
+      "outlet": "IEEE Communications Surveys &amp; Tutorials",
+      "volume": "28",
+      "pages": "2572-2611"
     },
     {
       "type": 0,
       "year": "2025",
       "title": "Efficient Spectrum Sensing via a Multi-Scale Dual-Path Segmentation Network",
       "authors": "Truong-Thinh Le, Daniel Benevides da Costa, Thien Huynh-The",
-      "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 7, pp. 2134-2138, Jul. 2025.",
+      "venue": "IEEE Wireless Communications Letters, vol. 14, no. 7, pp. 2134-2138, Jul. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/10975795"
       ],
       "id": "ht040",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lwc.2025.3564151",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "14",
+      "number": "7",
+      "pages": "2134-2138"
     },
     {
       "type": 0,
       "year": "2025",
-      "title": "Towards Robust Channel Estimation in 5G with Atrous Pyramid Attention Networks",
+      "title": "Toward Robust Channel Estimation in 5G With Atrous Pyramid Attention Networks",
       "authors": "Ngoc-Ha Truong, Gia-Vuong Nguyen, Ngoc Son Truong, Thien Huynh-The",
-      "venue": "IEEE Communications Letters,, vol. 29, no. 6, pp. 1305-1309, Jun. 2025.",
+      "venue": "IEEE Communications Letters, vol. 29, no. 6, pp. 1305-1309, Jun. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/10962197"
       ],
       "id": "ht041",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/lcomm.2025.3559597",
+      "outlet": "IEEE Communications Letters",
+      "volume": "29",
+      "number": "6",
+      "pages": "1305-1309"
     },
     {
       "type": 0,
       "year": "2025",
       "title": "Resolution-Preserving Multi-Scale Network for 5G-LTE Spectrogram-based Spectrum Sensing",
       "authors": "Huu-Tai Nguyen, Hai-Trang Phuoc Dang, Quoc-Viet Pham, Thien Huynh-The",
-      "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 6, Jun. 2025.",
+      "venue": "IEEE Wireless Communications Letters, vol. 14, no. 6, Jun. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/10930430"
       ],
       "id": "ht042",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lwc.2025.3552193",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "14",
+      "number": "6",
+      "pages": "1673-1677"
     },
     {
       "type": 0,
@@ -898,7 +1076,12 @@ const db = {
         "https://ieeexplore.ieee.org/document/10937277"
       ],
       "id": "ht043",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/tvt.2025.3553509",
+      "outlet": "IEEE Transactions on Vehicular Technology",
+      "volume": "74",
+      "number": "8",
+      "pages": "13284-13289"
     },
     {
       "type": 0,
@@ -910,43 +1093,62 @@ const db = {
         "https://ieeexplore.ieee.org/document/10757366"
       ],
       "id": "ht044",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/jiot.2024.3502222",
+      "outlet": "IEEE Internet of Things Journal",
+      "volume": "12",
+      "number": "7",
+      "pages": "8508-8522"
     },
     {
       "type": 0,
       "year": "2025",
       "title": "SRNet: Deep Semantic Segmentation Network for Spectrum Sensing in Wireless Communications",
       "authors": "Thien Huynh-The, Gia-Vuong Nguyen, Thai-Hoc Vu, Daniel Benevides da Costa, Quoc-Viet Pham",
-      "venue": "IEEE Wireless Communications Letters,, vol. 14, no. 2, pp. 355-359, Feb. 2025.",
+      "venue": "IEEE Wireless Communications Letters, vol. 14, no. 2, pp. 355-359, Feb. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/10756604"
       ],
       "id": "ht045",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lwc.2024.3502003",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "14",
+      "number": "2",
+      "pages": "355-359"
     },
     {
       "type": 0,
       "year": "2025",
       "title": "The Metaverse for Industry 5.0 in NextG Communications: Potential Applications and Future Challenges",
-      "authors": "Prabadevi Boopathy, Natarajan Deepa, Praveen Kumar Reddy Maddikunta, Nancy Victor, Thippa Reddy Gadekallu, Gokul Yenduri, Wei Wang, Quoc-Viet Pham, Thien Huynh-The, and Madhusanka Liyanage",
+      "authors": "Prabadevi Boopathy, Natarajan Deepa, Praveen Kumar Reddy Maddikunta, Nancy Victor, Thippa Reddy Gadekallu, Gokul Yenduri, Wei Wang, Quoc-Viet Pham, Thien Huynh-The, Madhusanka Liyanage",
       "venue": "IEEE Open Journal of the Computer Society, vol. 6, pp. 4-24, 2025.",
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/10752374"
       ],
       "id": "ht046",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/ojcs.2024.3497335",
+      "outlet": "IEEE Open Journal of the Computer Society",
+      "volume": "6",
+      "pages": "4-24"
     },
     {
       "type": 0,
       "year": "2025",
       "title": "Total Computational Bits Maximization for STAR-RIS Aided Wireless Power Transfer Mobile Edge Computing Networks: TDMA or NOMA?",
       "authors": "MohammadHossein Alishahi, Paul Fortier, Ming Zeng, Quoc-Viet Pham, Thien Huynh-The",
-      "venue": "IEEE Transactions on Vehicular Technology, vol. 74, no. 2, pp. 3345-3358 , Feb. 2025.",
+      "venue": "IEEE Transactions on Vehicular Technology, vol. 74, no. 2, pp. 3345-3358, Feb. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/10720523"
       ],
       "id": "ht047",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/tvt.2024.3481462",
+      "outlet": "IEEE Transactions on Vehicular Technology",
+      "volume": "74",
+      "number": "2",
+      "pages": "3345-3358"
     },
     {
       "type": 0,
@@ -958,7 +1160,11 @@ const db = {
         "https://ieeexplore.ieee.org/document/10621598"
       ],
       "id": "ht048",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/jstars.2024.3437737",
+      "outlet": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+      "volume": "17",
+      "pages": "14179-14193"
     },
     {
       "type": 0,
@@ -970,43 +1176,61 @@ const db = {
         "https://ieeexplore.ieee.org/document/10608051"
       ],
       "id": "ht049",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/lgrs.2024.3432922",
+      "outlet": "IEEE Geoscience and Remote Sensing Letters",
+      "volume": "21",
+      "pages": "1-5"
     },
     {
       "type": 0,
       "year": "2025",
       "title": "Applications of Distributed Machine Learning for the Internet-of-Things: A Comprehensive Survey",
-      "authors": "Mai Le, Thien Huynh-The, Tan Do-Duy, Thai-Hoc Vu, Won-Joo Hwang, and Quoc-Viet~Pham",
-      "venue": "IEEE Communications Surveys & Tutorials, vol. 27, no. 5, pp. 1053-1100, Apr. 2025.",
+      "authors": "Mai Le, Thien Huynh-The, Tan Do-Duy, Thai-Hoc Vu, Won-Joo Hwang, Quoc-Viet~Pham",
+      "venue": "IEEE Communications Surveys &amp; Tutorials, vol. 27, no. 5, pp. 1053-1100, Apr. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/10597395"
       ],
       "id": "ht050",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/comst.2024.3427324",
+      "outlet": "IEEE Communications Surveys &amp; Tutorials",
+      "volume": "27",
+      "number": "5",
+      "pages": "1053-1100"
     },
     {
       "type": 0,
       "year": "2024",
-      "title": "WaveNet: Towards Waveform Classification in Integrated Radar-Communication Systems with Improved Accuracy and Reduced Complexity",
+      "title": "WaveNet: Toward Waveform Classification in Integrated Radar–Communication Systems With Improved Accuracy and Reduced Complexity",
       "authors": "Thien Huynh-The, Van-Phuc Hoang, Jae-Woo Kim, Minh-Thanh Le, Ming Zeng",
       "venue": "IEEE Internet of Things Journal, vol. 11, no. 14, pp. 25111-25123, Jul. 2024.",
       "links": [
         "https://ieeexplore.ieee.org/document/10506215"
       ],
       "id": "ht051",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/jiot.2024.3391752",
+      "outlet": "IEEE Internet of Things Journal",
+      "volume": "11",
+      "number": "14",
+      "pages": "25111-25123"
     },
     {
       "type": 0,
       "year": "2024",
       "title": "Explainable AI for 6G Use Cases: Technical Aspects and Research Challenges",
-      "authors": "Shen Wang, M. Atif Qureshi, Luis Miralles-Pechuan, Thien Huynh-The, Thippa Reddy Gadekallu, and Madhusanka Liyanage",
+      "authors": "Shen Wang, M. Atif Qureshi, Luis Miralles-Pechuan, Thien Huynh-The, Thippa Reddy Gadekallu, Madhusanka Liyanage",
       "venue": "IEEE Open Journal of the Communications Society, vol. 5, pp. 2490-2540, Apr. 2024.",
       "links": [
         "https://ieeexplore.ieee.org/document/10499970"
       ],
       "id": "ht052",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/ojcoms.2024.3386872",
+      "outlet": "IEEE Open Journal of the Communications Society",
+      "volume": "5",
+      "pages": "2490-2540"
     },
     {
       "type": 0,
@@ -1018,67 +1242,96 @@ const db = {
         "https://ieeexplore.ieee.org/document/10491355"
       ],
       "id": "ht053",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/tvt.2024.3384918",
+      "outlet": "IEEE Transactions on Vehicular Technology",
+      "volume": "73",
+      "number": "9",
+      "pages": "13921-13925"
     },
     {
       "type": 0,
       "year": "2024",
       "title": "Short-Packet Communications in Wireless Energy Transfer Full-Duplex IoT Networks with Deep Learning Design",
       "authors": "Toan-Van Nguyen, Thien Huynh-The, Vo Nguyen Quoc Bao",
-      "venue": "Journal of Communications and Networks,, vol. 26, no. 3, pp. 297-307, Jun. 2024.",
+      "venue": "Journal of Communications and Networks, vol. 26, no. 3, pp. 297-307, Jun. 2024.",
       "links": [
         "https://ieeexplore.ieee.org/document/10579721"
       ],
       "id": "ht054",
-      "area": 5
+      "area": 5,
+      "doi": "10.23919/jcn.2024.000015",
+      "outlet": "Journal of Communications and Networks",
+      "volume": "26",
+      "number": "3",
+      "pages": "297-307"
     },
     {
       "type": 0,
       "year": "2024",
       "title": "Secrecy Performance of Short-Packet Communications in MultiHop IoT Networks with Imperfect CSI",
       "authors": "Toan-Van Nguyen, Thai-Hoc Vu, Thien Huynh-The, Daniel Benevides da Costa",
-      "venue": "IEEE Wireless Communications Letters,, vol. 14, no.4, pp. 1093-1097, Apr. 2024.",
+      "venue": "IEEE Wireless Communications Letters, vol. 13, no. 4, pp. 1093-1097, Apr. 2024.",
       "links": [
         "https://ieeexplore.ieee.org/document/10418474"
       ],
       "id": "ht055",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/lwc.2024.3361379",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "13",
+      "number": "4",
+      "pages": "1093-1097"
     },
     {
       "type": 0,
       "year": "2024",
       "title": "Joint Partial Offloading and Resource Allocation for Parked Vehicle-assisted Multi-access Edge Computing",
       "authors": "Xuan-Qui Pham, Thien Huynh-The, Dong-Seong Kim",
-      "venue": "IEEE Transactions on Emerging Topics in Computing, vol. 13, no. 3, pp. 918-923, Jul.-Sep. 2024.",
+      "venue": "IEEE Transactions on Emerging Topics in Computing, vol. 12, no. 3, pp. 918-923, Jul.-Sep. 2024.",
       "links": [
         "https://ieeexplore.ieee.org/document/10373790"
       ],
       "id": "ht056",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/tetc.2023.3344133",
+      "outlet": "IEEE Transactions on Emerging Topics in Computing",
+      "volume": "12",
+      "number": "3",
+      "pages": "918-923"
     },
     {
       "type": 0,
       "year": "2024",
       "title": "Incentive Mechanism and Semantic Communication for Edge Computing-assisted Metaverse",
-      "authors": "Nguyen Cong Luong, Thien Huynh-The, Van-Dinh Nguyen, Derrick Wing Kwan Ng, Symeon Chatzinotas, Dusit Niyato, and Quoc-Viet Pham",
-      "venue": "IEEE Network Magazine, vol. 36, no. 3, pp. 277-284, May 2024.",
+      "authors": "Nguyen Cong Luong, Thien Huynh-The, Van-Dinh Nguyen, Derrick Wing Kwan Ng, Symeon Chatzinotas, Dusit Niyato, Quoc-Viet Pham",
+      "venue": "IEEE Network, vol. 38, no. 3, pp. 277-284, May 2024.",
       "links": [
         "https://ieeexplore.ieee.org/document/10322742"
       ],
       "id": "ht057",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/mnet.2023.3334285",
+      "outlet": "IEEE Network",
+      "volume": "38",
+      "number": "3",
+      "pages": "277-284"
     },
     {
       "type": 0,
       "year": "2024",
       "title": "Extension of physical activity recognition with 3D CNN using encrypted multiple sensory data to federated learning based on multi-key homomorphic encryption",
       "authors": "Chi-Hieu Pham, Thien Huynh-The, Ehsan Sedgh-Gooya, Marwa El-Bouz, Ayman Alfalou",
-      "venue": "Computer Methods and Programs in Biomedicine, vol. 243, pp. 107584, Jan. 2024.",
+      "venue": "Computer Methods and Programs in Biomedicine, vol. 243, pp. 107854, Jan. 2024.",
       "links": [
         "https://www.sciencedirect.com/science/article/abs/pii/S0169260723005205"
       ],
       "id": "ht058",
-      "area": 4
+      "area": 4,
+      "doi": "10.1016/j.cmpb.2023.107854",
+      "outlet": "Computer Methods and Programs in Biomedicine",
+      "volume": "243",
+      "pages": "107854"
     },
     {
       "type": 0,
@@ -1090,7 +1343,12 @@ const db = {
         "https://ieeexplore.ieee.org/document/10215363"
       ],
       "id": "ht059",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/jiot.2023.3304790",
+      "outlet": "IEEE Internet of Things Journal",
+      "volume": "10",
+      "number": "24",
+      "pages": "21873-21891"
     },
     {
       "type": 0,
@@ -1102,7 +1360,11 @@ const db = {
         "https://www.sciencedirect.com/science/article/pii/S0167739X23000493"
       ],
       "id": "ht060",
-      "area": 2
+      "area": 2,
+      "doi": "10.1016/j.future.2023.02.008",
+      "outlet": "Future Generation Computer Systems",
+      "volume": "143",
+      "pages": "401-419"
     },
     {
       "type": 0,
@@ -1114,19 +1376,27 @@ const db = {
         "https://ieeexplore.ieee.org/document/10034994"
       ],
       "id": "ht061",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/access.2023.3241628",
+      "outlet": "IEEE Access",
+      "volume": "11",
+      "pages": "12765-12795"
     },
     {
       "type": 0,
       "year": "2022",
-      "title": "Signal Processing Technique with Noise-Tolerant for RF-based UAV Signal Classification",
-      "authors": "Dae-il Noh, Seon-Geun Jeong, Huu-Trung Hoang, Quoc-Viet Pham, Thien Huynh-The, Mikio Hasegawa, Hiroo Sekiya, Sun-young Kwon, Sang-hwa Chung, and Won-Joo Hwang",
+      "title": "Signal Preprocessing Technique With Noise-Tolerant for RF-Based UAV Signal Classification",
+      "authors": "Dae-il Noh, Seon-Geun Jeong, Huu-Trung Hoang, Quoc-Viet Pham, Thien Huynh-The, Mikio Hasegawa, Hiroo Sekiya, Sun-young Kwon, Sang-hwa Chung, Won-Joo Hwang",
       "venue": "IEEE Access, vol. 10, pp. 134785-134798, Dec. 2022.",
       "links": [
         "https://ieeexplore.ieee.org/document/9998502/"
       ],
       "id": "ht062",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/access.2022.3232036",
+      "outlet": "IEEE Access",
+      "volume": "10",
+      "pages": "134785-134798"
     },
     {
       "type": 0,
@@ -1138,43 +1408,61 @@ const db = {
         "https://www.sciencedirect.com/science/article/abs/pii/S0952197622005711"
       ],
       "id": "ht063",
-      "area": 2
+      "area": 2,
+      "doi": "10.1016/j.engappai.2022.105581",
+      "outlet": "Engineering Applications of Artificial Intelligence",
+      "volume": "117",
+      "pages": "105581"
     },
     {
       "type": 0,
       "year": "2023",
       "title": "Phase-Difference Measurement-based Angle of Arrival Estimation Using Long-baseline Interferometer",
       "authors": "Van-Sang Doan, Thien Huynh-The, Van-Phuc Hoang, Jiri Vesely",
-      "venue": "IET Radar, Sonar & Navigation, vol.17, no. 3, pp. 449-465, Mar. 2023.",
+      "venue": "IET Radar, Sonar &amp; Navigation, vol. 17, no. 3, pp. 449-465, Mar. 2023.",
       "links": [
         "https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/rsn2.12352"
       ],
       "id": "ht064",
-      "area": 1
+      "area": 1,
+      "doi": "10.1049/rsn2.12352",
+      "outlet": "IET Radar, Sonar &amp; Navigation",
+      "volume": "17",
+      "number": "3",
+      "pages": "449-465"
     },
     {
       "type": 0,
       "year": "2023",
       "title": "Efficient Convolutional Networks for Robust Automatic Modulation Classification in OFDM-Based Wireless Systems",
-      "authors": "Thien Huynh-The, Toan-Van Nguyen, Quoc-Viet Pham, Daniel Benevides da Costa, Ki-Hyeob Kwon, and Dong-Seong Kim",
+      "authors": "Thien Huynh-The, Toan-Van Nguyen, Quoc-Viet Pham, Daniel Benevides da Costa, Ki-Hyeob Kwon, Dong-Seong Kim",
       "venue": "IEEE Systems Journal, vol. 17, no. 1, Mar. 2023.",
       "links": [
         "https://ieeexplore.ieee.org/document/9908294/"
       ],
       "id": "ht065",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/jsyst.2022.3207377",
+      "outlet": "IEEE Systems Journal",
+      "volume": "17",
+      "number": "1",
+      "pages": "964-975"
     },
     {
       "type": 0,
       "year": "2022",
       "title": "Deep Learning for Deepfakes Creation and Detection: A Survey",
       "authors": "Thanh Thi Nguyen, Quoc Viet Hung Nguyen, Dung Tien Nguyen, Duc Thanh Nguyen, Thien Huynh-The, Saeid Nahavandi, Thanh Tam Nguyen, Quoc-Viet Pham, Cuong M. Nguyen",
-      "venue": "Computer Vision and Image Understanding, vol. 233, pp. 103525, Oct. 2022.",
+      "venue": "Computer Vision and Image Understanding, vol. 223, pp. 103525, Oct. 2022.",
       "links": [
         "https://www.sciencedirect.com/science/article/abs/pii/S1077314222001114"
       ],
       "id": "ht066",
-      "area": 3
+      "area": 3,
+      "doi": "10.1016/j.cviu.2022.103525",
+      "outlet": "Computer Vision and Image Understanding",
+      "volume": "223",
+      "pages": "103525"
     },
     {
       "type": 0,
@@ -1186,7 +1474,12 @@ const db = {
         "https://ieeexplore.ieee.org/document/9852154"
       ],
       "id": "ht067",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/twc.2022.3195234",
+      "outlet": "IEEE Transactions on Wireless Communications",
+      "volume": "22",
+      "number": "1",
+      "pages": "439-456"
     },
     {
       "type": 0,
@@ -1198,19 +1491,28 @@ const db = {
         "https://ieeexplore.ieee.org/document/9833227"
       ],
       "id": "ht068",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/mce.2022.3192132",
+      "outlet": "IEEE Consumer Electronics Magazine",
+      "volume": "12",
+      "number": "3",
+      "pages": "98-106"
     },
     {
       "type": 0,
       "year": "2022",
       "title": "Incentive Techniques for the Internet of Things: A Survey",
-      "authors": "Praveen Kumar Reddy Maddikunta, Quoc-Viet Pham, Dinh C. Nguyen, Thien Huynh-The, Ons Aoued, Gokul Yenduri, and Thippa Reddy Gadekallu",
+      "authors": "Praveen Kumar Reddy Maddikunta, Quoc-Viet Pham, Dinh C. Nguyen, Thien Huynh-The, Ons Aouedi, Gokul Yenduri, Sweta Bhattacharya, Thippa Reddy Gadekallu",
       "venue": "Journal of Network and Computer Applications, vol. 206, pp. 103464, Oct. 2022.",
       "links": [
         "https://www.sciencedirect.com/science/article/abs/pii/S1084804522001138"
       ],
       "id": "ht069",
-      "area": 2
+      "area": 2,
+      "doi": "10.1016/j.jnca.2022.103464",
+      "outlet": "Journal of Network and Computer Applications",
+      "volume": "206",
+      "pages": "103464"
     },
     {
       "type": 0,
@@ -1222,7 +1524,12 @@ const db = {
         "https://ieeexplore.ieee.org/document/9795919"
       ],
       "id": "ht070",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/tvt.2022.3182378",
+      "outlet": "IEEE Transactions on Vehicular Technology",
+      "volume": "71",
+      "number": "9",
+      "pages": "10220-10225"
     },
     {
       "type": 0,
@@ -1234,7 +1541,11 @@ const db = {
         "https://www.sciencedirect.com/science/article/pii/S1389128622001955"
       ],
       "id": "ht071",
-      "area": 2
+      "area": 2,
+      "doi": "10.1016/j.comnet.2022.109048",
+      "outlet": "Computer Networks",
+      "volume": "212",
+      "pages": "109048"
     },
     {
       "type": 0,
@@ -1247,19 +1558,28 @@ const db = {
         "https://github.com/ThienHuynhThe/RF-based-Drone-Surveillance-with-DL"
       ],
       "id": "ht072",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/access.2022.3172787",
+      "outlet": "IEEE Access",
+      "volume": "10",
+      "pages": "49696-49707"
     },
     {
       "type": 0,
       "year": "2022",
       "title": "RanNet: Learning Residual-Attention Structure in CNNs for Automatic Modulation Classification",
       "authors": "Thien Huynh-The, Quoc-Viet Pham, Toan-Van Nguyen, Nguyen Thanh Thi, Daniel Benevides da Costa, Dong-Seong Kim",
-      "venue": "IEEE Wireless Communications Letters, vol.11, no.6, pp. 1243-1247, Jun. 2022.",
+      "venue": "IEEE Wireless Communications Letters, vol. 11, no. 6, pp. 1243-1247, Jun. 2022.",
       "links": [
         "https://ieeexplore.ieee.org/document/9743401"
       ],
       "id": "ht073",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/lwc.2022.3162422",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "11",
+      "number": "6",
+      "pages": "1243-1247"
     },
     {
       "type": 0,
@@ -1271,43 +1591,63 @@ const db = {
         "https://ieeexplore.ieee.org/document/9735404"
       ],
       "id": "ht074",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/tvt.2022.3159254",
+      "outlet": "IEEE Transactions on Vehicular Technology",
+      "volume": "71",
+      "number": "6",
+      "pages": "6738-6743"
     },
     {
       "type": 0,
       "year": "2023",
       "title": "Energy-Efficient Multi-Processor-based Computation and Communication Resource Allocation in Two-Tier Federated Learning Networks",
       "authors": "Rukhsana Ruby, Hailiang Yang, Felipe A. P. de Figueiredo, Thien Huynh-The, Kaishun Wu",
-      "venue": "IEEE Internet of Things Journal, vol. 10, no.7, pp. 5689-5706, Apr. 2023.",
+      "venue": "IEEE Internet of Things Journal, vol. 10, no. 7, pp. 5689-5706, Apr. 2023.",
       "links": [
         "https://ieeexplore.ieee.org/document/9729110"
       ],
       "id": "ht075",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/jiot.2022.3153996",
+      "outlet": "IEEE Internet of Things Journal",
+      "volume": "10",
+      "number": "7",
+      "pages": "5689-5703"
     },
     {
       "type": 0,
       "year": "2022",
       "title": "Energy-Efficient Federated Learning over UAV-Enabled Wireless Powered Communications",
-      "authors": "Quoc-Viet Pham, Mai Le, Thien Huynh-The, Zhu Han, and Won-Joo Hwang",
+      "authors": "Quoc-Viet Pham, Mai Le, Thien Huynh-The, Zhu Han, Won-Joo Hwang",
       "venue": "IEEE Transactions on Vehicular Technology, vol. 71, no. 5, pp. 4977-4990, May 2022.",
       "links": [
         "https://ieeexplore.ieee.org/document/9709639"
       ],
       "id": "ht076",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/tvt.2022.3150004",
+      "outlet": "IEEE Transactions on Vehicular Technology",
+      "volume": "71",
+      "number": "5",
+      "pages": "4977-4990"
     },
     {
       "type": 0,
       "year": "2022",
       "title": "Aerial Access Networks for Federated Learning: Applications and Challenges",
       "authors": "Quoc-Viet Pham, Ming Zeng, Thien Huynh-The, Zhu Han, Won-Joo Hwang",
-      "venue": "IEEE Network, vol.36, no.3, pp. 159-166, May/Jun. 2022.",
+      "venue": "IEEE Network, vol. 36, no. 3, pp. 159-166, May/Jun. 2022.",
       "links": [
         "https://ieeexplore.ieee.org/document/9829367"
       ],
       "id": "ht077",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/mnet.013.2100311",
+      "outlet": "IEEE Network",
+      "volume": "36",
+      "number": "3",
+      "pages": "159-166"
     },
     {
       "type": 0,
@@ -1319,7 +1659,11 @@ const db = {
         "https://www.sciencedirect.com/science/article/pii/S2210670721009264"
       ],
       "id": "ht078",
-      "area": 2
+      "area": 2,
+      "doi": "10.1016/j.scs.2021.103663",
+      "outlet": "Sustainable Cities and Society",
+      "volume": "79",
+      "pages": "103663"
     },
     {
       "type": 0,
@@ -1331,7 +1675,12 @@ const db = {
         "https://www.tandfonline.com/doi/abs/10.1080/02564602.2022.2028586?journalCode=titr20"
       ],
       "id": "ht079",
-      "area": 5
+      "area": 5,
+      "doi": "10.1080/02564602.2022.2028586",
+      "outlet": "IETE Technical Review",
+      "volume": "39",
+      "number": "6",
+      "pages": "1277-1308"
     },
     {
       "type": 0,
@@ -1343,7 +1692,12 @@ const db = {
         "https://ieeexplore.ieee.org/document/9632584"
       ],
       "id": "ht080",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/lcomm.2021.3132018",
+      "outlet": "IEEE Communications Letters",
+      "volume": "26",
+      "number": "2",
+      "pages": "335-339"
     },
     {
       "type": 0,
@@ -1355,7 +1709,11 @@ const db = {
         "https://ieeexplore.ieee.org/abstract/document/9576081"
       ],
       "id": "ht081",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/access.2021.3120419",
+      "outlet": "IEEE Access",
+      "volume": "9",
+      "pages": "142950-142971"
     },
     {
       "type": 0,
@@ -1367,7 +1725,12 @@ const db = {
         "https://ieeexplore.ieee.org/abstract/document/9543551"
       ],
       "id": "ht082",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/tvt.2021.3114058",
+      "outlet": "IEEE Transactions on Vehicular Technology",
+      "volume": "70",
+      "number": "11",
+      "pages": "12209-12214"
     },
     {
       "type": 0,
@@ -1379,7 +1742,12 @@ const db = {
         "https://ieeexplore.ieee.org/abstract/document/9475953"
       ],
       "id": "ht083",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lcomm.2021.3095278",
+      "outlet": "IEEE Communications Letters",
+      "volume": "25",
+      "number": "9",
+      "pages": "2938-2942"
     },
     {
       "type": 0,
@@ -1391,7 +1759,11 @@ const db = {
         "https://ieeexplore.ieee.org/document/9448043"
       ],
       "id": "ht084",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/access.2021.3087136",
+      "outlet": "IEEE Access",
+      "volume": "9",
+      "pages": "83818-83850"
     },
     {
       "type": 0,
@@ -1403,7 +1775,12 @@ const db = {
         "https://link.springer.com/article/10.1007/s11227-021-03865-7"
       ],
       "id": "ht085",
-      "area": 3
+      "area": 3,
+      "doi": "10.1007/s11227-021-03865-7",
+      "outlet": "The Journal of Supercomputing",
+      "volume": "77",
+      "number": "12",
+      "pages": "14374-14404"
     },
     {
       "type": 0,
@@ -1416,7 +1793,12 @@ const db = {
         "https://github.com/vannguyentoan/LPI-Radar-Waveform-Recognition"
       ],
       "id": "ht086",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/lwc.2021.3075880",
+      "outlet": "IEEE Wireless Communications Letters",
+      "volume": "10",
+      "number": "8",
+      "pages": "1638-1642"
     },
     {
       "type": 0,
@@ -1428,19 +1810,29 @@ const db = {
         "https://ieeexplore.ieee.org/document/9374105"
       ],
       "id": "ht087",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/tvt.2021.3065084",
+      "outlet": "IEEE Transactions on Vehicular Technology",
+      "volume": "70",
+      "number": "4",
+      "pages": "3944-3948"
     },
     {
       "type": 0,
       "year": "2021",
       "title": "Short-Packet Communications in Wireless-Powered Cognitive IoT Networks: Performance Analysis and Deep Learning Evaluation",
       "authors": "Chung Duc Ho, Toan-Van Nguyen, Thien Huynh-The, Tien-Tung Nguyen, Daniel Benevides da Costa, Beongku An",
-      "venue": "IEEE Transactions on Vehicular Technology, vol. 70, no.3, pp. 2894-2899, Mar. 2021.",
+      "venue": "IEEE Transactions on Vehicular Technology, vol. 70, no. 3, pp. 2894-2899, Mar. 2021.",
       "links": [
         "https://ieeexplore.ieee.org/document/9361389"
       ],
       "id": "ht088",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/tvt.2021.3061157",
+      "outlet": "IEEE Transactions on Vehicular Technology",
+      "volume": "70",
+      "number": "3",
+      "pages": "2894-2899"
     },
     {
       "type": 0,
@@ -1452,43 +1844,63 @@ const db = {
         "https://ieeexplore.ieee.org/document/9282198"
       ],
       "id": "ht089",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/tvt.2020.3042638",
+      "outlet": "IEEE Transactions on Vehicular Technology",
+      "volume": "69",
+      "number": "12",
+      "pages": "15557-15568"
     },
     {
       "type": 0,
       "year": "2021",
       "title": "Convolutional Network with Twofold Feature Augmentation for Diabetic Retinopathy Recognition from Multi-modal Images",
       "authors": "Cam-Hao Hua, Kiyoung Kim, Thien Huynh-The, Jong In You, Seung-Young Yu, Thuong Le-Tien, Sung-Ho Bae, Sungyoung Lee",
-      "venue": "IEEE Journal of Biomedical and Health Informatics, vol.25, no. 7, pp. 2686-2697, Jul. 2021.",
+      "venue": "IEEE Journal of Biomedical and Health Informatics, vol. 25, no. 7, pp. 2686-2697, Jul. 2021.",
       "links": [
         "https://ieeexplore.ieee.org/document/9277518"
       ],
       "id": "ht090",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/jbhi.2020.3041848",
+      "outlet": "IEEE Journal of Biomedical and Health Informatics",
+      "volume": "25",
+      "number": "7",
+      "pages": "2686-2697"
     },
     {
       "type": 0,
       "year": "2021",
       "title": "A Deep-Neural-Network-based Relay Selection Scheme in Wireless-Powered Cognitive IoT Networks",
       "authors": "Toan-Van Nguyen, Thong-Nhat Tran, Kyusung Shim, Thien Huynh-The, Beongku An",
-      "venue": "IEEE Internet of Things Journal, vol. 8, no.9, pp. 7423 - 7436, May 2021.",
+      "venue": "IEEE Internet of Things Journal, vol. 8, no. 9, pp. 7423 - 7436, May 2021.",
       "links": [
         "https://ieeexplore.ieee.org/document/9263248"
       ],
       "id": "ht091",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/jiot.2020.3038907",
+      "outlet": "IEEE Internet of Things Journal",
+      "volume": "8",
+      "number": "9",
+      "pages": "7423-7436"
     },
     {
       "type": 0,
       "year": "2022",
       "title": "Underwater Acoustic Target Classification Based on Dense Convolutional Neural Network",
       "authors": "Van-Sang Doan, Thien Huynh-The, Dong-Seong Kim",
-      "venue": "IEEE Geoscience and Remote Sensing Letters vol. 19, pp. 1-5, 2022, Art no. 1500905.",
+      "venue": "IEEE Geoscience and Remote Sensing Letters, 2022, Art no. 1500905.",
       "links": [
         "https://ieeexplore.ieee.org/document/9229102"
       ],
       "id": "ht092",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/lgrs.2020.3029584",
+      "outlet": "IEEE Geoscience and Remote Sensing Letters",
+      "volume": "19",
+      "number": "1500905",
+      "pages": "1-5"
     },
     {
       "type": 0,
@@ -1500,7 +1912,12 @@ const db = {
         "https://ieeexplore.ieee.org/document/9153758"
       ],
       "id": "ht093",
-      "area": 4
+      "area": 4,
+      "doi": "10.1109/jiot.2020.3013272",
+      "outlet": "IEEE Internet of Things Journal",
+      "volume": "8",
+      "number": "3",
+      "pages": "1533-1543"
     },
     {
       "type": 0,
@@ -1512,7 +1929,11 @@ const db = {
         "https://ieeexplore.ieee.org/document/9141265"
       ],
       "id": "ht094",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/access.2020.3009328",
+      "outlet": "IEEE Access",
+      "volume": "8",
+      "pages": "130820-130839"
     },
     {
       "type": 0,
@@ -1524,7 +1945,11 @@ const db = {
         "https://www.sciencedirect.com/science/article/pii/S0020025520306101?dgcid=rss_sd_all"
       ],
       "id": "ht095",
-      "area": 3
+      "area": 3,
+      "doi": "10.1016/j.ins.2020.06.023",
+      "outlet": "Information Sciences",
+      "volume": "539",
+      "pages": "277-294"
     },
     {
       "type": 0,
@@ -1536,7 +1961,12 @@ const db = {
         "https://ieeexplore.ieee.org/document/9075277"
       ],
       "id": "ht096",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/jiot.2020.2988930",
+      "outlet": "IEEE Internet of Things Journal",
+      "volume": "7",
+      "number": "10",
+      "pages": "10375-10387"
     },
     {
       "type": 0,
@@ -1548,7 +1978,11 @@ const db = {
         "https://www.sciencedirect.com/science/article/pii/S0925231220302381"
       ],
       "id": "ht097",
-      "area": 4
+      "area": 4,
+      "doi": "10.1016/j.neucom.2020.02.048",
+      "outlet": "Neurocomputing",
+      "volume": "397",
+      "pages": "192-202"
     },
     {
       "type": 0,
@@ -1561,7 +1995,12 @@ const db = {
         "https://github.com/ThienHuynhThe/MCNet"
       ],
       "id": "ht098",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/lcomm.2020.2968030",
+      "outlet": "IEEE Communications Letters",
+      "volume": "24",
+      "number": "4",
+      "pages": "811-815"
     },
     {
       "type": 0,
@@ -1573,7 +2012,12 @@ const db = {
         "https://ieeexplore.ieee.org/abstract/document/8691567"
       ],
       "id": "ht099",
-      "area": 4
+      "area": 4,
+      "doi": "10.1109/tii.2019.2910876",
+      "outlet": "IEEE Transactions on Industrial Informatics",
+      "volume": "16",
+      "number": "5",
+      "pages": "3100-3111"
     },
     {
       "type": 0,
@@ -1585,7 +2029,11 @@ const db = {
         "https://www.sciencedirect.com/science/article/pii/S0020025519310151"
       ],
       "id": "ht100",
-      "area": 4
+      "area": 4,
+      "doi": "10.1016/j.ins.2019.10.047",
+      "outlet": "Information Sciences",
+      "volume": "513",
+      "pages": "112-126"
     },
     {
       "type": 0,
@@ -1597,7 +2045,11 @@ const db = {
         "https://www.sciencedirect.com/science/article/pii/S1386505619303557"
       ],
       "id": "ht101",
-      "area": 3
+      "area": 3,
+      "doi": "10.1016/j.ijmedinf.2019.07.005",
+      "outlet": "International Journal of Medical Informatics",
+      "volume": "132",
+      "pages": "103926"
     },
     {
       "type": 0,
@@ -1609,7 +2061,12 @@ const db = {
         "https://ieeexplore.ieee.org/document/8319448"
       ],
       "id": "ht102",
-      "area": 4
+      "area": 4,
+      "doi": "10.1109/tcsvt.2018.2816960",
+      "outlet": "IEEE Transactions on Circuits and Systems for Video Technology",
+      "volume": "29",
+      "number": "3",
+      "pages": "800-814"
     },
     {
       "type": 0,
@@ -1621,7 +2078,11 @@ const db = {
         "https://ieeexplore.ieee.org/document/8604037"
       ],
       "id": "ht103",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/access.2019.2891250",
+      "outlet": "IEEE Access",
+      "volume": "7",
+      "pages": "22175-22185"
     },
     {
       "type": 0,
@@ -1633,79 +2094,111 @@ const db = {
         "https://ieeexplore.ieee.org/document/8604120"
       ],
       "id": "ht104",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/access.2019.2891084",
+      "outlet": "IEEE Access",
+      "volume": "7",
+      "pages": "9769-9782"
     },
     {
       "type": 0,
       "year": "2018",
       "title": "Iss2Image: A Novel Signal-Encoding Technique for CNN-Based Human Activity Recognition",
       "authors": "Taeho Hur, Jaehun Bang, Thien Huynh-The, Jongwon Lee, Jee-In Kim, Sungyoung Lee",
-      "venue": "Sensors, vol.18, no. 11: 3910, 2018.",
+      "venue": "Sensors, vol. 18, no. 11: 3910, 2018.",
       "links": [
         "https://www.mdpi.com/1424-8220/18/11/3910"
       ],
       "id": "ht105",
-      "area": 4
+      "area": 4,
+      "doi": "10.3390/s18113910",
+      "outlet": "Sensors",
+      "volume": "18",
+      "number": "11",
+      "pages": "3910"
     },
     {
       "type": 0,
       "year": "2018",
       "title": "Adaptive Data Boosting Technique for Robust Personalized Speech Emotion in Emotionally-Imbalanced Small-Sample Environments",
       "authors": "Jaehun Bang, Taeho Hur, Doyeong Kim, Thien Huynh-The, Jongwon Lee, Yongkoo Han, Oresti Banos, Jee-In Kim, Sungyoung Lee",
-      "venue": "Sensors, vol.18, no.11: 3744, 2018.",
+      "venue": "Sensors, vol. 18, no. 11: 3744, 2018.",
       "links": [
         "https://www.mdpi.com/1424-8220/18/11/3744"
       ],
       "id": "ht106",
-      "area": 4
+      "area": 4,
+      "doi": "10.3390/s18113744",
+      "outlet": "Sensors",
+      "volume": "18",
+      "number": "11",
+      "pages": "3744"
     },
     {
       "type": 0,
       "year": "2018",
       "title": "Hierarchical Topic Modeling With Pose-Transition Feature For Action Recognition Using 3D Skeleton Data",
       "authors": "Thien Huynh-The, Cam-Hao Hua, Anh Tu Nguyen, Taeho Hur, Jaehun Bang, Dohyeong Kim, Muhammad B. Amin, Byeong Ho Kang, Hyonwoo Seung, Soo-Yong Shin, Eun-Soo Kim, Sungyoung Lee",
-      "venue": "Information Sciences, vol. 444, pp.20-35, May 2018.",
+      "venue": "Information Sciences, vol. 444, pp. 20-35, May 2018.",
       "links": [
         "https://www.sciencedirect.com/science/article/pii/S0020025518301269"
       ],
       "id": "ht107",
-      "area": 4
+      "area": 4,
+      "doi": "10.1016/j.ins.2018.02.042",
+      "outlet": "Information Sciences",
+      "volume": "444",
+      "pages": "20-35"
     },
     {
       "type": 0,
       "year": "2018",
       "title": "Selective Bit Embedding Scheme For Robust Blind Color Image Watermarking",
       "authors": "Thien Huynh-The, Cam-Hao Hua, Anh Tu Nguyen, Taeho Hur, Jaehun Bang, Dohyeong Kim, Muhammad B. Amin, Byeong Ho Kang, Hyonwoo Seung, Sungyoung Lee",
-      "venue": "Information Sciences, vol. 426, pp.1-18, Feb 2018.",
+      "venue": "Information Sciences, vol. 426, pp. 1-18, Feb 2018.",
       "links": [
         "https://www.sciencedirect.com/science/article/pii/S002002551731006X"
       ],
       "id": "ht108",
-      "area": 3
+      "area": 3,
+      "doi": "10.1016/j.ins.2017.10.016",
+      "outlet": "Information Sciences",
+      "volume": "426",
+      "pages": "1-18"
     },
     {
       "type": 0,
       "year": "2017",
       "title": "Early fault detection in IaaS cloud computing based on fuzzy logic and prediction technique",
       "authors": "Dinh-Mao Bui, Thien Huynh-The, Sungyoung Lee",
-      "venue": "The Journal of Supercomputing, vol.74, no. 11, pp. 5730-5745, Apr. 2017.",
+      "venue": "The Journal of Supercomputing, vol. 74, no. 11, pp. 5730-5745, Apr. 2017.",
       "links": [
         "https://link.springer.com/article/10.1007/s11227-017-2053-3"
       ],
       "id": "ht109",
-      "area": 2
+      "area": 2,
+      "doi": "10.1007/s11227-017-2053-3",
+      "outlet": "The Journal of Supercomputing",
+      "volume": "74",
+      "number": "11",
+      "pages": "5730-5745"
     },
     {
       "type": 0,
       "year": "2017",
       "title": "NIC: A Robust Background Extraction Algorithm for Foreground Detection in Dynamic Scenes",
-      "authors": "Thien Huynh-The, Oresti Banos, Sungyoung Lee, Byeong Ho Kang, Eun-So Kim, and Thuong Le-Tien",
+      "authors": "Thien Huynh-The, Oresti Banos, Sungyoung Lee, Byeong Ho Kang, Eun-So Kim, Thuong Le-Tien",
       "venue": "IEEE Transactions on Circuits and Systems for Video Technology, vol. 27, no. 7, pp. 1478-1490, Jul. 2017.",
       "links": [
         "https://ieeexplore.ieee.org/document/7434630"
       ],
       "id": "ht110",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/tcsvt.2016.2543118",
+      "outlet": "IEEE Transactions on Circuits and Systems for Video Technology",
+      "volume": "27",
+      "number": "7",
+      "pages": "1478-1490"
     },
     {
       "type": 0,
@@ -1717,7 +2210,12 @@ const db = {
         "https://www.mdpi.com/1424-8220/16/8/1264"
       ],
       "id": "ht111",
-      "area": 4
+      "area": 4,
+      "doi": "10.3390/s16081264",
+      "outlet": "Sensors",
+      "volume": "16",
+      "number": "8",
+      "pages": "1264"
     },
     {
       "type": 0,
@@ -1729,43 +2227,60 @@ const db = {
         "https://www.sciencedirect.com/science/article/pii/S0020025516304388"
       ],
       "id": "ht112",
-      "area": 4
+      "area": 4,
+      "doi": "10.1016/j.ins.2016.06.016",
+      "outlet": "Information Sciences",
+      "volume": "369",
+      "pages": "317-333"
     },
     {
       "type": 0,
       "year": "2016",
       "title": "Improving Digital Image Watermarking by Means of Optimal Channel Selection",
       "authors": "Thien Huynh-The, Oresti Banos, Sungyoung Lee, Yongik Yoon, Thuong Le-Tien",
-      "venue": "Expert Systems With Applications, vol. 62, pp. 177-189, Dec. 2016.",
+      "venue": "Expert Systems with Applications, vol. 62, pp. 177-189, Dec. 2016.",
       "links": [
         "https://www.sciencedirect.com/science/article/pii/S0957417416302962"
       ],
       "id": "ht113",
-      "area": 3
+      "area": 3,
+      "doi": "10.1016/j.eswa.2016.06.015",
+      "outlet": "Expert Systems with Applications",
+      "volume": "62",
+      "pages": "177-189"
     },
     {
       "type": 0,
       "year": "2015",
-      "title": "Traffic Behavior Recognition Using Pachinko Allocation Model",
+      "title": "Traffic Behavior Recognition Using the Pachinko Allocation Model",
       "authors": "Thien Huynh-The, Oresti Banos, Ba-Vui Le, Dinh-Mao Bui, Yongik Yoon, Sungyoung Lee",
-      "venue": "Sensors, vol.15, no.7, pp.16040-16059, 2015.",
+      "venue": "Sensors, vol. 15, no. 7, pp. 16040-16059, 2015.",
       "links": [
         "https://www.mdpi.com/1424-8220/15/7/16040"
       ],
       "id": "ht114",
-      "area": 4
+      "area": 4,
+      "doi": "10.3390/s150716040",
+      "outlet": "Sensors",
+      "volume": "15",
+      "number": "7",
+      "pages": "16040-16059"
     },
     {
       "type": 0,
       "year": "2014",
       "title": "Using Weighted Dynamic Range for Histogram Equalization to Improve The Image Contrast",
-      "authors": "Thien Huynh-The, Ba-Vui Lee, Sungyoung Lee, Thuong Le-Tien",
-      "venue": "EURASIP Image and Video Processing, vol. 2014, no. 1, 2014.",
+      "authors": "Thien Huynh-The, Ba-Vui Le, Sungyoung Lee, Thuong Le-Tien, Yongik Yoon",
+      "venue": "EURASIP Journal on Image and Video Processing, vol. 2014, no. 1, 2014.",
       "links": [
         "https://link.springer.com/article/10.1186/1687-5281-2014-44"
       ],
       "id": "ht115",
-      "area": 3
+      "area": 3,
+      "doi": "10.1186/1687-5281-2014-44",
+      "outlet": "EURASIP Journal on Image and Video Processing",
+      "volume": "2014",
+      "number": "1"
     },
     {
       "type": 1,
@@ -1777,7 +2292,9 @@ const db = {
         "https://link.springer.com/chapter/10.1007/978-981-92-2584-2_48"
       ],
       "id": "ht116",
-      "area": 0
+      "area": 0,
+      "doi": "10.1007/978-981-92-2584-2_48",
+      "outlet": "14th International Symposium on Information and Communication Technology (SOICT '25)"
     },
     {
       "type": 1,
@@ -1789,7 +2306,10 @@ const db = {
         "https://link.springer.com/chapter/10.1007/978-981-92-2597-2_29"
       ],
       "id": "ht117",
-      "area": 0
+      "area": 0,
+      "doi": "10.1007/978-981-92-2597-2_29",
+      "outlet": "14th International Symposium on Information and Communication Technology (SOICT '25)",
+      "pages": "361-372"
     },
     {
       "type": 1,
@@ -1801,7 +2321,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/11268626"
       ],
       "id": "ht118",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/atc67618.2025.11268626",
+      "outlet": "2025 International Conference on Advanced Technologies for Communications (ATC)",
+      "pages": "1-6"
     },
     {
       "type": 1,
@@ -1813,7 +2336,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/11268755"
       ],
       "id": "ht119",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/atc67618.2025.11268755",
+      "outlet": "2025 International Conference on Advanced Technologies for Communications (ATC)",
+      "pages": "1-6"
     },
     {
       "type": 1,
@@ -1825,43 +2351,55 @@ const db = {
         "https://ieeexplore.ieee.org/document/11268806"
       ],
       "id": "ht120",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/atc67618.2025.11268806",
+      "outlet": "2025 International Conference on Advanced Technologies for Communications (ATC)",
+      "pages": "1-6"
     },
     {
       "type": 1,
       "year": "2025",
       "title": "Joint Computation Offloading and Target Surveillance for Dual-Function Radar CommunicationEnabled UAV Networks",
-      "authors": "Nguyen Duc Duy Anh, Duc Hai Nguyen, Nguyen Quoc Khanh, Dao Quang Hiep, Thuan Le Van, Thien Huynh-The, Nguyen Cong Luong, Ngoc Hung Nguyen, ﻿",
+      "authors": "Nguyen Duc Duy Anh, Duc Hai Nguyen, Nguyen Quoc Khanh, Dao Quang Hiep, Thuan Le Van, Thien Huynh-The, Nguyen Cong Luong, Ngoc Hung Nguyen",
       "venue": "2025 International Conference on Advanced Technologies for Communications (ATC 2025), Hanoi, Vietnam, 2025, pp. 1-6.",
       "links": [
         "https://ieeexplore.ieee.org/document/11268773"
       ],
       "id": "ht121",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/atc67618.2025.11268773",
+      "outlet": "2025 International Conference on Advanced Technologies for Communications (ATC)",
+      "pages": "1-6"
     },
     {
       "type": 1,
       "year": "2025",
       "title": "Weather-Robust Semantic Segmentation via Unsupervised Augmentation: an End-to-End Approach for Multiple Adverse Conditions",
-      "authors": "DucHoc Tran, Sang Van Doan, Thien Huynh-The, ﻿",
+      "authors": "Duc-Hoc Tran, Van-Sang Doan, Thien Huynh-The",
       "venue": "2025 International Conference on Advanced Technologies for Communications (ATC 2025), Hanoi, Vietnam, 2025, pp. 1-6.",
       "links": [
-        "https://ieeexplore.ieee.org/document/11264353"
+        "https://ieeexplore.ieee.org/document/11268809"
       ],
       "id": "ht122",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/atc67618.2025.11268809",
+      "outlet": "2025 International Conference on Advanced Technologies for Communications (ATC)",
+      "pages": "1-6"
     },
     {
       "type": 1,
       "year": "2025",
       "title": "A Lightweight Full-Resolution Encoder-Decoder Network for 5G-LTE Spectrogram-Based Spectrum Sensing",
-      "authors": "Huu-Tai Nguyen, Gia-Phat Hoang, Hai-Trang Phuoc Dang, and Thien Huynh-The",
+      "authors": "Huu-Tai Nguyen, Gia-Phat Hoang, Hai-Trang Phuoc Dang, Thien Huynh-The",
       "venue": "First International Conference on on Computational Intelligence in Engineering Science (ICCIES 2025), Ho Chi Minh City, Vietnam, July 23–25, 2025, pp. 403–416.",
       "links": [
         "https://link.springer.com/chapter/10.1007/978-3-031-98161-6_30"
       ],
       "id": "ht123",
-      "area": 0
+      "area": 0,
+      "doi": "10.1007/978-3-031-98161-6_30",
+      "outlet": "First International Conference on on Computational Intelligence in Engineering Science (ICCIES 2025)",
+      "pages": "403-416"
     },
     {
       "type": 1,
@@ -1873,67 +2411,85 @@ const db = {
         "https://link.springer.com/chapter/10.1007/978-3-031-98164-7_6"
       ],
       "id": "ht124",
-      "area": 3
+      "area": 3,
+      "doi": "10.1007/978-3-031-98164-7_6",
+      "outlet": "First International Conference on on Computational Intelligence in Engineering Science (ICCIES 2025)",
+      "pages": "70-83"
     },
     {
       "type": 1,
       "year": "2025",
       "title": "On the Performance of Downlink LoRa Networks with Fountain Codes and Diversity Techniques",
-      "authors": "Thi-Phuong-Anh Hoang, Thi-Tuyet-Hai Nguyen, Thien Huynh-The, and Thi-Dan-Ngoc Pham",
+      "authors": "Thi-Phuong-Anh Hoang, Thi-Tuyet-Hai Nguyen, Thien Huynh-The, Thi-Dan-Ngoc Pham",
       "venue": "First International Conference on on Computational Intelligence in Engineering Science (ICCIES 2025), Ho Chi Minh City, Vietnam, July 23–25, 2025, pp. 269–281.",
       "links": [
         "https://link.springer.com/chapter/10.1007/978-3-031-98161-6_20"
       ],
       "id": "ht125",
-      "area": 5
+      "area": 5,
+      "doi": "10.1007/978-3-031-98161-6_20",
+      "outlet": "First International Conference on on Computational Intelligence in Engineering Science (ICCIES 2025)",
+      "pages": "269-281"
     },
     {
       "type": 1,
       "year": "2025",
       "title": "RS-YOLOv10: Enhancing YOLOv10 for Accurate Small-Object Detection",
-      "authors": "Dat Minh-Tien Nguyen and Thien Huynh-The",
+      "authors": "Dat Minh-Tien Nguyen, Thien Huynh-The",
       "venue": "2025 19th International Conference on Ubiquitous Information Management and Communication (IMCOM), Bangkok, Thailand, 2025, pp. 1-7.",
       "links": [
         "https://ieeexplore.ieee.org/document/10857573"
       ],
       "id": "ht126",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/imcom64595.2025.10857573",
+      "outlet": "2025 19th International Conference on Ubiquitous Information Management and Communication (IMCOM)",
+      "pages": "1-7"
     },
     {
       "type": 1,
       "year": "2025",
       "title": "A Resolution-Preserving Multi-Scale Network for Spectrogram-Based Semantic Segmentation of 5G-LTE Signals in Spectrum Sensing",
-      "authors": "Huu-Tai Nguyen, Hai-Trang Phuoc Dang and Thien Huynh-The",
+      "authors": "Huu-Tai Nguyen, Hai-Trang Phuoc Dang, Thien Huynh-The",
       "venue": "2025 19th International Conference on Ubiquitous Information Management and Communication (IMCOM), Bangkok, Thailand, 2025, pp. 1-6.",
       "links": [
         "https://ieeexplore.ieee.org/document/10857521"
       ],
       "id": "ht127",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/imcom64595.2025.10857521",
+      "outlet": "2025 19th International Conference on Ubiquitous Information Management and Communication (IMCOM)",
+      "pages": "1-6"
     },
     {
       "type": 1,
       "year": "2025",
       "title": "Cyberattacks Classification by Tuning Deep Hyperparameters Using Bayesian Optimization",
-      "authors": "Truong-Thinh Le and Thien Huynh-The",
+      "authors": "Truong-Thinh Le, Thien Huynh-The",
       "venue": "2025 19th International Conference on Ubiquitous Information Management and Communication (IMCOM), Bangkok, Thailand, 2025, pp. 1-7.",
       "links": [
         "https://ieeexplore.ieee.org/document/10857492"
       ],
       "id": "ht128",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/imcom64595.2025.10857492",
+      "outlet": "2025 19th International Conference on Ubiquitous Information Management and Communication (IMCOM)",
+      "pages": "1-7"
     },
     {
       "type": 1,
       "year": "2024",
       "title": "Security Improvement for Deep Learning-Based Semantic Communication Systems",
-      "authors": "Hung Ngo Luu Tan, Thien Huynh-The, Toan-Van Nguyen, Phuong L. Vo",
+      "authors": "Hung Ngo Luu Tan, Van-Dinh Nguyen, Thien Huynh-The, Toan-Van Nguyen, Phuong Luu Vo",
       "venue": "2024 International Conference on Advanced Technologies for Communications (ATC 2024), Ho Chi Minh, 2024",
       "links": [
         "https://ieeexplore.ieee.org/document/10908341"
       ],
       "id": "ht129",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/atc63255.2024.10908341",
+      "outlet": "2024 International Conference on Advanced Technologies for Communications (ATC)",
+      "pages": "717-721"
     },
     {
       "type": 1,
@@ -1945,7 +2501,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/10908254"
       ],
       "id": "ht130",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/atc63255.2024.10908254",
+      "outlet": "2024 International Conference on Advanced Technologies for Communications (ATC)",
+      "pages": "167-172"
     },
     {
       "type": 1,
@@ -1957,7 +2516,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/10908196"
       ],
       "id": "ht131",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/atc63255.2024.10908196",
+      "outlet": "2024 International Conference on Advanced Technologies for Communications (ATC)",
+      "pages": "672-677"
     },
     {
       "type": 1,
@@ -1969,7 +2531,10 @@ const db = {
         "https://link.springer.com/chapter/10.1007/978-3-031-76197-3_9"
       ],
       "id": "ht132",
-      "area": 3
+      "area": 3,
+      "doi": "10.1007/978-3-031-76197-3_9",
+      "outlet": "International Conference on Green Technology and Sustainable Development (GTSD 2024)",
+      "pages": "99-110"
     },
     {
       "type": 1,
@@ -1981,7 +2546,10 @@ const db = {
         "https://link.springer.com/chapter/10.1007/978-3-031-76197-3_10"
       ],
       "id": "ht133",
-      "area": 3
+      "area": 3,
+      "doi": "10.1007/978-3-031-76197-3_10",
+      "outlet": "International Conference on Green Technology and Sustainable Development (GTSD 2024)",
+      "pages": "111-123"
     },
     {
       "type": 1,
@@ -1993,7 +2561,10 @@ const db = {
         "https://dl.acm.org/doi/abs/10.1145/3628797.3628809"
       ],
       "id": "ht134",
-      "area": 3
+      "area": 3,
+      "doi": "10.1145/3628797.3628809",
+      "outlet": "Proceedings of the 12th International Symposium on Information and Communication Technology",
+      "pages": "351-356"
     },
     {
       "type": 1,
@@ -2005,7 +2576,10 @@ const db = {
         "https://dl.acm.org/doi/abs/10.1145/3628797.3628798"
       ],
       "id": "ht135",
-      "area": 0
+      "area": 0,
+      "doi": "10.1145/3628797.3628798",
+      "outlet": "Proceedings of the 12th International Symposium on Information and Communication Technology",
+      "pages": "221-227"
     },
     {
       "type": 1,
@@ -2017,7 +2591,10 @@ const db = {
         "https://dl.acm.org/doi/abs/10.1145/3628797.3628915"
       ],
       "id": "ht136",
-      "area": 3
+      "area": 3,
+      "doi": "10.1145/3628797.3628915",
+      "outlet": "Proceedings of the 12th International Symposium on Information and Communication Technology",
+      "pages": "463-470"
     },
     {
       "type": 1,
@@ -2029,7 +2606,10 @@ const db = {
         "https://dl.acm.org/doi/abs/10.1145/3628797.3628900"
       ],
       "id": "ht137",
-      "area": 3
+      "area": 3,
+      "doi": "10.1145/3628797.3628900",
+      "outlet": "Proceedings of the 12th International Symposium on Information and Communication Technology",
+      "pages": "422-428"
     },
     {
       "type": 1,
@@ -2041,7 +2621,10 @@ const db = {
         "https://ieeexplore.ieee.org/abstract/document/10318924"
       ],
       "id": "ht138",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/atc58710.2023.10318924",
+      "outlet": "2023 International Conference on Advanced Technologies for Communications (ATC)",
+      "pages": "521-526"
     },
     {
       "type": 1,
@@ -2053,7 +2636,10 @@ const db = {
         "https://link.springer.com/chapter/10.1007/978-3-031-36021-3_30"
       ],
       "id": "ht139",
-      "area": 2
+      "area": 2,
+      "doi": "10.1007/978-3-031-36021-3_30",
+      "outlet": "International Conference on Computational Science (ICCS 2023)",
+      "pages": "298-305"
     },
     {
       "type": 1,
@@ -2065,7 +2651,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/10207990"
       ],
       "id": "ht140",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/ssp53291.2023.10207990",
+      "outlet": "2023 IEEE Statistical Signal Processing Workshop (SSP)",
+      "pages": "309-313"
     },
     {
       "type": 1,
@@ -2077,7 +2666,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/10207980"
       ],
       "id": "ht141",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/ssp53291.2023.10207980",
+      "outlet": "2023 IEEE Statistical Signal Processing Workshop (SSP)",
+      "pages": "135-139"
     },
     {
       "type": 1,
@@ -2089,7 +2681,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/10208054"
       ],
       "id": "ht142",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/ssp53291.2023.10208054",
+      "outlet": "2023 IEEE Statistical Signal Processing Workshop (SSP)",
+      "pages": "140-144"
     },
     {
       "type": 1,
@@ -2101,7 +2696,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/10208038"
       ],
       "id": "ht143",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/ssp53291.2023.10208038",
+      "outlet": "2023 IEEE Statistical Signal Processing Workshop (SSP)",
+      "pages": "130-134"
     },
     {
       "type": 1,
@@ -2113,7 +2711,10 @@ const db = {
         "https://ieeexplore.ieee.org/abstract/document/9952546"
       ],
       "id": "ht144",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/ictc55196.2022.9952546",
+      "outlet": "2022 13th International Conference on Information and Communication Technology Convergence (ICTC)",
+      "pages": "1963-1968"
     },
     {
       "type": 1,
@@ -2125,7 +2726,10 @@ const db = {
         "https://ieeexplore.ieee.org/abstract/document/9945402"
       ],
       "id": "ht145",
-      "area": 4
+      "area": 4,
+      "doi": "10.1109/smc53654.2022.9945402",
+      "outlet": "2022 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+      "pages": "2372-2377"
     },
     {
       "type": 1,
@@ -2138,7 +2742,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/9882292"
       ],
       "id": "ht146",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/icc45855.2022.9882292",
+      "outlet": "ICC 2022 - IEEE International Conference on Communications",
+      "pages": "1-6"
     },
     {
       "type": 1,
@@ -2151,20 +2758,26 @@ const db = {
         "https://ieeexplore.ieee.org/document/9838414"
       ],
       "id": "ht147",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/icc45855.2022.9838414",
+      "outlet": "ICC 2022 - IEEE International Conference on Communications",
+      "pages": "1-6"
     },
     {
       "type": 1,
       "year": "2022",
       "title": "An Efficient Deep CNN Design for EH Short-Packet Communications in Multihop Cognitive IoT Networks",
-      "authors": "Toan-Van Nguyen, Thien Huynh-The, Van-Dinh Nguyen, Daniel Benevides da Costa, Rose Qingyang Hu , Bong-Ku An",
+      "authors": "Toan-Van Nguyen, Thien Huynh-The, Van-Dinh Nguyen, Daniel Benevides da Costa, Rose Qingyang Hu, Bong-Ku An",
       "venue": "IEEE ICC 2022 - IEEE International Conference on Communications (ICC), Seoul, Korea, May. 16-20, 2022.",
       "links": [
         "https://drive.google.com/file/d/1To7C3g1OaFreAPJE2wTV11UkA3nVRfif/view?usp=sharing",
         "https://ieeexplore.ieee.org/document/9839014"
       ],
       "id": "ht148",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/icc45855.2022.9839014",
+      "outlet": "ICC 2022 - IEEE International Conference on Communications",
+      "pages": "2102-2107"
     },
     {
       "type": 1,
@@ -2177,7 +2790,10 @@ const db = {
         "https://drive.google.com/file/d/18jQqAVCAXQ3fXego49Mrv5DG4D0DMH7S/view?usp=sharing"
       ],
       "id": "ht149",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/wcnc51071.2022.9771946",
+      "outlet": "2022 IEEE Wireless Communications and Networking Conference (WCNC)",
+      "pages": "1785-1790"
     },
     {
       "type": 1,
@@ -2189,7 +2805,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/9620804"
       ],
       "id": "ht150",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/ictc52510.2021.9620804",
+      "outlet": "2021 International Conference on Information and Communication Technology Convergence (ICTC)",
+      "pages": "47-49"
     },
     {
       "type": 1,
@@ -2201,7 +2820,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/9620950"
       ],
       "id": "ht151",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/ictc52510.2021.9620950",
+      "outlet": "2021 International Conference on Information and Communication Technology Convergence (ICTC)",
+      "pages": "1725-1727"
     },
     {
       "type": 1,
@@ -2213,7 +2835,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/9621000"
       ],
       "id": "ht152",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/ictc52510.2021.9621000",
+      "outlet": "2021 International Conference on Information and Communication Technology Convergence (ICTC)",
+      "pages": "131-133"
     },
     {
       "type": 1,
@@ -2225,7 +2850,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/9685642"
       ],
       "id": "ht153",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/globecom46510.2021.9685642",
+      "outlet": "2021 IEEE Global Communications Conference (GLOBECOM)",
+      "pages": "1-6"
     },
     {
       "type": 1,
@@ -2237,7 +2865,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/9593256"
       ],
       "id": "ht154",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/spawc51858.2021.9593256",
+      "outlet": "2021 IEEE 22nd International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)",
+      "pages": "101-105"
     },
     {
       "type": 1,
@@ -2249,19 +2880,25 @@ const db = {
         "https://ieeexplore.ieee.org/document/9500787"
       ],
       "id": "ht155",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/icc42927.2021.9500787",
+      "outlet": "ICC 2021 - IEEE International Conference on Communications",
+      "pages": "1-6"
     },
     {
       "type": 1,
       "year": "2020",
-      "title": "On the Performance of Multihop D2D Communications in Cognitive IoT Networks with Energy Harvesting: A Deep Leaning Approach",
+      "title": "On the Performance of Multihop D2D Communications in Cognitive IoT Networks with Energy Harvesting: A Deep Learning Approach",
       "authors": "Toan-Van Nguyen, Thien Huynh-The, Kyusung Shim, Bong-Ku An",
       "venue": "International Conference on Consumer Electronics Asia 2020 (ICCE-Asia 2020), Busan, Korea, Nov. 1-3, 2020.",
       "links": [
         "https://ieeexplore.ieee.org/document/9277311"
       ],
       "id": "ht156",
-      "area": 5
+      "area": 5,
+      "doi": "10.1109/icce-asia49877.2020.9277311",
+      "outlet": "2020 IEEE International Conference on Consumer Electronics - Asia (ICCE-Asia)",
+      "pages": "1-4"
     },
     {
       "type": 1,
@@ -2273,7 +2910,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/9363422"
       ],
       "id": "ht157",
-      "area": 4
+      "area": 4,
+      "doi": "10.1109/dicta51227.2020.9363422",
+      "outlet": "2020 Digital Image Computing: Techniques and Applications (DICTA)",
+      "pages": "1-7"
     },
     {
       "type": 1,
@@ -2285,7 +2925,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/9289170"
       ],
       "id": "ht158",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/ictc49870.2020.9289170",
+      "outlet": "2020 International Conference on Information and Communication Technology Convergence (ICTC)",
+      "pages": "939-942"
     },
     {
       "type": 1,
@@ -2297,7 +2940,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/9289413"
       ],
       "id": "ht159",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/ictc49870.2020.9289413",
+      "outlet": "2020 International Conference on Information and Communication Technology Convergence (ICTC)",
+      "pages": "300-304"
     },
     {
       "type": 1,
@@ -2309,7 +2955,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/9255454"
       ],
       "id": "ht160",
-      "area": 0
+      "area": 0,
+      "doi": "10.1109/atc50776.2020.9255454",
+      "outlet": "2020 International Conference on Advanced Technologies for Communications (ATC)",
+      "pages": "177-181"
     },
     {
       "type": 1,
@@ -2321,7 +2970,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/9322394"
       ],
       "id": "ht161",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/globecom42002.2020.9322394",
+      "outlet": "GLOBECOM 2020 - 2020 IEEE Global Communications Conference",
+      "pages": "1-6"
     },
     {
       "type": 1,
@@ -2333,7 +2985,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/9348129"
       ],
       "id": "ht162",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/globecom42002.2020.9348129",
+      "outlet": "GLOBECOM 2020 - 2020 IEEE Global Communications Conference",
+      "pages": "1-6"
     },
     {
       "type": 1,
@@ -2345,19 +3000,25 @@ const db = {
         "https://ieeexplore.ieee.org/document/9352042"
       ],
       "id": "ht163",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/icce48956.2021.9352042",
+      "outlet": "2020 IEEE Eighth International Conference on Communications and Electronics (ICCE)",
+      "pages": "12-17"
     },
     {
       "type": 1,
       "year": "2020",
       "title": "DRAN: Densely Reversed Attention Based Convolutional Network for Diabetic Retinopathy Detection",
       "authors": "Cam-Hao Hua, Thien Huynh-The, Sungyoung Lee",
-      "venue": "The 42st International Engineering in Medicine and Biology Conference (EMBC), Montréal, Québec, Canada, July 20-24, 2020.",
+      "venue": "The 42nd International Engineering in Medicine and Biology Conference (EMBC), Montréal, Québec, Canada, July 20-24, 2020.",
       "links": [
         "https://ieeexplore.ieee.org/document/9175355"
       ],
       "id": "ht164",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/embc44109.2020.9175355",
+      "outlet": "2020 42nd Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society (EMBC)",
+      "pages": "1992-1995"
     },
     {
       "type": 1,
@@ -2369,7 +3030,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/9054392"
       ],
       "id": "ht165",
-      "area": 4
+      "area": 4,
+      "doi": "10.1109/icassp40776.2020.9054392",
+      "outlet": "ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+      "pages": "2353-2357"
     },
     {
       "type": 1,
@@ -2381,7 +3045,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/9120667"
       ],
       "id": "ht166",
-      "area": 1
+      "area": 1,
+      "doi": "10.1109/wcnc45663.2020.9120667",
+      "outlet": "2020 IEEE Wireless Communications and Networking Conference (WCNC)",
+      "pages": "1-6"
     },
     {
       "type": 1,
@@ -2393,7 +3060,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/9001766"
       ],
       "id": "ht167",
-      "area": 4
+      "area": 4,
+      "doi": "10.1109/imcom48794.2020.9001766",
+      "outlet": "2020 14th International Conference on Ubiquitous Information Management and Communication (IMCOM)",
+      "pages": "1-3"
     },
     {
       "type": 1,
@@ -2405,7 +3075,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/9001686"
       ],
       "id": "ht168",
-      "area": 4
+      "area": 4,
+      "doi": "10.1109/imcom48794.2020.9001686",
+      "outlet": "2020 14th International Conference on Ubiquitous Information Management and Communication (IMCOM)",
+      "pages": "1-6"
     },
     {
       "type": 1,
@@ -2417,7 +3090,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/9001680"
       ],
       "id": "ht169",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/imcom48794.2020.9001680",
+      "outlet": "2020 14th International Conference on Ubiquitous Information Management and Communication (IMCOM)",
+      "pages": "1-6"
     },
     {
       "type": 1,
@@ -2429,7 +3105,10 @@ const db = {
         "https://ieeexplore.ieee.org/abstract/document/8945874"
       ],
       "id": "ht170",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/dicta47822.2019.8945874",
+      "outlet": "2019 Digital Image Computing: Techniques and Applications (DICTA)",
+      "pages": "1-8"
     },
     {
       "type": 1,
@@ -2441,7 +3120,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/8945866"
       ],
       "id": "ht171",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/dicta47822.2019.8945866",
+      "outlet": "2019 Digital Image Computing: Techniques and Applications (DICTA)",
+      "pages": "1-7"
     },
     {
       "type": 1,
@@ -2453,7 +3135,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/8939983"
       ],
       "id": "ht172",
-      "area": 4
+      "area": 4,
+      "doi": "10.1109/ictc46691.2019.8939983",
+      "outlet": "2019 International Conference on Information and Communication Technology Convergence (ICTC)",
+      "pages": "626-629"
     },
     {
       "type": 1,
@@ -2465,7 +3150,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/8972313"
       ],
       "id": "ht173",
-      "area": 4
+      "area": 4,
+      "doi": "10.1109/indin41052.2019.8972313",
+      "outlet": "2019 IEEE 17th International Conference on Industrial Informatics (INDIN)",
+      "pages": "239-244"
     },
     {
       "type": 1,
@@ -2477,7 +3165,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/8856552"
       ],
       "id": "ht174",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/embc.2019.8856552",
+      "outlet": "2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+      "pages": "36-39"
     },
     {
       "type": 1,
@@ -2489,7 +3180,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/8857366"
       ],
       "id": "ht175",
-      "area": 4
+      "area": 4,
+      "doi": "10.1109/embc.2019.8857366",
+      "outlet": "2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+      "pages": "2478-2481"
     },
     {
       "type": 1,
@@ -2501,7 +3195,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/8705977"
       ],
       "id": "ht176",
-      "area": 4
+      "area": 4,
+      "doi": "10.1109/sas.2019.8705977",
+      "outlet": "2019 IEEE Sensors Applications Symposium (SAS)",
+      "pages": "1-6"
     },
     {
       "type": 1,
@@ -2513,7 +3210,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/8616502"
       ],
       "id": "ht177",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/smc.2018.00506",
+      "outlet": "2018 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+      "pages": "2980-2985"
     },
     {
       "type": 1,
@@ -2525,7 +3225,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/8078536"
       ],
       "id": "ht178",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/avss.2017.8078536",
+      "outlet": "2017 14th IEEE International Conference on Advanced Video and Signal Based Surveillance (AVSS)",
+      "pages": "1-6"
     },
     {
       "type": 1,
@@ -2537,7 +3240,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/8122798"
       ],
       "id": "ht179",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/smc.2017.8122798",
+      "outlet": "2017 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+      "pages": "1333-1338"
     },
     {
       "type": 1,
@@ -2549,19 +3255,25 @@ const db = {
         "https://dl.acm.org/doi/10.1145/3022227.3022337"
       ],
       "id": "ht180",
-      "area": 3
+      "area": 3,
+      "doi": "10.1145/3022227.3022337",
+      "outlet": "Proceedings of the 11th International Conference on Ubiquitous Information Management and Communication",
+      "pages": "1-7"
     },
     {
       "type": 1,
       "year": "2016",
       "title": "Describing Body-Pose Feature - Poselet - Activity Relationship Using Pachinko Allocation Model",
-      "authors": "Thien Huynh-The, Ba-Vui Le and Sungyoung Lee",
+      "authors": "Thien Huynh-The, Ba-Vui Le, Sungyoung Lee",
       "venue": "2016 IEEE International Conference on Systems, Man, and Cybernetics (SMC), Budapest, Hungary, 2016, pp. 40-45.",
       "links": [
         "https://ieeexplore.ieee.org/document/7844218"
       ],
       "id": "ht181",
-      "area": 4
+      "area": 4,
+      "doi": "10.1109/smc.2016.7844218",
+      "outlet": "2016 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+      "pages": "000040-000045"
     },
     {
       "type": 1,
@@ -2573,7 +3285,10 @@ const db = {
         "https://dl.acm.org/doi/10.1145/2857546.2857612"
       ],
       "id": "ht182",
-      "area": 2
+      "area": 2,
+      "doi": "10.1145/2857546.2857612",
+      "outlet": "Proceedings of the 10th International Conference on Ubiquitous Information Management and Communication",
+      "pages": "1-6"
     },
     {
       "type": 1,
@@ -2585,7 +3300,10 @@ const db = {
         "https://dl.acm.org/doi/10.1145/2857546.2857649"
       ],
       "id": "ht183",
-      "area": 4
+      "area": 4,
+      "doi": "10.1145/2857546.2857649",
+      "outlet": "Proceedings of the 10th International Conference on Ubiquitous Information Management and Communication",
+      "pages": "1-8"
     },
     {
       "type": 1,
@@ -2597,7 +3315,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/7425922"
       ],
       "id": "ht184",
-      "area": 4
+      "area": 4,
+      "doi": "10.1109/bigcomp.2016.7425922",
+      "outlet": "2016 International Conference on Big Data and Smart Computing (BigComp)",
+      "pages": "257-260"
     },
     {
       "type": 1,
@@ -2609,7 +3330,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/7427104"
       ],
       "id": "ht185",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/icoin.2016.7427104",
+      "outlet": "2016 International Conference on Information Networking (ICOIN)",
+      "pages": "147-150"
     },
     {
       "type": 1,
@@ -2621,7 +3345,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/7435453"
       ],
       "id": "ht186",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/cbd.2015.19",
+      "outlet": "2015 Third International Conference on Advanced Cloud and Big Data",
+      "pages": "58-63"
     },
     {
       "type": 1,
@@ -2633,7 +3360,10 @@ const db = {
         "https://link.springer.com/chapter/10.1007/978-981-10-0281-6_52"
       ],
       "id": "ht187",
-      "area": 2
+      "area": 2,
+      "doi": "10.1007/978-981-10-0281-6_52",
+      "outlet": "10th KIPS International Conference on Ubiquitous Information Technologies and Applications",
+      "pages": "361-366"
     },
     {
       "type": 1,
@@ -2645,19 +3375,25 @@ const db = {
         "https://link.springer.com/chapter/10.1007%2F978-981-10-0281-6_50"
       ],
       "id": "ht188",
-      "area": 4
+      "area": 4,
+      "doi": "10.1007/978-981-10-0281-6_50",
+      "outlet": "10th KIPS International Conference on Ubiquitous Information Technologies and Applications",
+      "pages": "345-351"
     },
     {
       "type": 1,
       "year": "2015",
       "title": "Mining human behavior for health promotion",
-      "authors": "Oresti Banos, Jaehun Bang, Taeho Hur, Muhammad Hameed Siddiqi, Huynh-The Thien, Le-Ba Vui, Wajahat Ali Khan, Taqdir Ali, Claudia Villalonga, Sungyoung Lee",
+      "authors": "Oresti Banos, Jaehun Bang, Taeho Hur, Muhammad Hameed Siddiqi, Thien Huynh-The, Le-Ba Vui, Wajahat Ali Khan, Taqdir Ali, Claudia Villalonga, Sungyoung Lee",
       "venue": "37th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), Milan, 2015, pp. 5062-5065.",
       "links": [
         "https://ieeexplore.ieee.org/document/7319529"
       ],
       "id": "ht189",
-      "area": 4
+      "area": 4,
+      "doi": "10.1109/embc.2015.7319529",
+      "outlet": "2015 37th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+      "pages": "5062-5065"
     },
     {
       "type": 1,
@@ -2669,7 +3405,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/7388344"
       ],
       "id": "ht190",
-      "area": 2
+      "area": 2,
+      "doi": "10.1109/atc.2015.7388344",
+      "outlet": "2015 International Conference on Advanced Technologies for Communications (ATC)",
+      "pages": "326-331"
     },
     {
       "type": 1,
@@ -2681,7 +3420,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/7388302"
       ],
       "id": "ht191",
-      "area": 4
+      "area": 4,
+      "doi": "10.1109/atc.2015.7388302",
+      "outlet": "2015 International Conference on Advanced Technologies for Communications (ATC)",
+      "pages": "117-122"
     },
     {
       "type": 1,
@@ -2693,19 +3435,24 @@ const db = {
         "https://ieeexplore.ieee.org/document/7388331"
       ],
       "id": "ht192",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/atc.2015.7388331",
+      "outlet": "2015 International Conference on Advanced Technologies for Communications (ATC)",
+      "pages": "26-31"
     },
     {
       "type": 1,
       "year": "2015",
       "title": "An Innovative Platform for Person-Centric Health and Wellness Support",
-      "authors": "Oresti Banos, Thien Huynh-The et al.",
+      "authors": "O. Banos, M. B. Amin, W. A. Khan, M. Afzel, M. Ahmad, M. Ali, T. Ali, R. Ali, M. Bilal, M. Han, J. Hussain, M. Hussain, S. Hussain, T. H. Hur, J. H. Bang, Thien Huynh-The, M. Idris, D. W. Kang, S. B. Park, H. Siddiqui, L. B. Vui, M. Fahim, A. M. Khattak, B. H. Kang, S. Lee",
       "venue": "International Work-Conference on Bioinformatics and Biomedical Engineering, Granada, Spain, 2015.",
       "links": [
         "https://link.springer.com/chapter/10.1007/978-3-319-16480-9_14"
       ],
       "id": "ht193",
-      "area": 2
+      "area": 2,
+      "doi": "10.1007/978-3-319-16480-9_14",
+      "outlet": "International Work-Conference on Bioinformatics and Biomedical Engineering"
     },
     {
       "type": 1,
@@ -2717,7 +3464,10 @@ const db = {
         "https://dl.acm.org/doi/10.1145/2701126.2701237"
       ],
       "id": "ht194",
-      "area": 3
+      "area": 3,
+      "doi": "10.1145/2701126.2701237",
+      "outlet": "Proceedings of the 9th International Conference on Ubiquitous Information Management and Communication",
+      "pages": "1-8"
     },
     {
       "type": 1,
@@ -2729,7 +3479,9 @@ const db = {
         "https://link.springer.com/chapter/10.1007/978-3-319-13105-4_6"
       ],
       "id": "ht195",
-      "area": 4
+      "area": 4,
+      "doi": "10.1007/978-3-319-13105-4_6",
+      "outlet": "6th International Work-Conference Ambient Assisted Living and Daily Activities (IWAAL 2014)"
     },
     {
       "type": 1,
@@ -2741,7 +3493,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/7043398"
       ],
       "id": "ht196",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/atc.2014.7043398",
+      "outlet": "2014 International Conference on Advanced Technologies for Communications (ATC 2014)",
+      "pages": "280-285"
     },
     {
       "type": 1,
@@ -2753,7 +3508,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/7043397"
       ],
       "id": "ht197",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/atc.2014.7043397",
+      "outlet": "2014 International Conference on Advanced Technologies for Communications (ATC 2014)",
+      "pages": "274-279"
     },
     {
       "type": 1,
@@ -2765,7 +3523,10 @@ const db = {
         "https://ieeexplore.ieee.org/document/6698142"
       ],
       "id": "ht198",
-      "area": 3
+      "area": 3,
+      "doi": "10.1109/atc.2013.6698142",
+      "outlet": "2013 International Conference on Advanced Technologies for Communications (ATC 2013)",
+      "pages": "386-391"
     },
     {
       "type": 2,
@@ -2775,17 +3536,19 @@ const db = {
       "venue": "(이웃 기반의 강도 보정 장치, 백그라운드 획득 장치 및 그 방법), Applicant: University-Industry Cooperation Group of Kyung Hee University, Registration No. 1016310230000 (2016.06.09).",
       "links": [],
       "id": "ht199",
-      "area": 3
+      "area": 3,
+      "registration": "1016310230000"
     },
     {
       "type": 2,
       "year": "2017",
       "title": "Method of Modeling a Video-based Interactive Activity Using The Skeleton Posture Dataset",
-      "authors": "Thien Huynh-The, Sungyoung Lee , YongIk Yoon",
+      "authors": "Thien Huynh-The, Sungyoung Lee, YongIk Yoon",
       "venue": "(스켈레톤 자세 데이터세트를 이용한 비디오 기반 상호 활동 모델링 방법), Applicant: University-Industry Cooperation Group of Kyung Hee University and 숙명여자대학교 산학협력단, Registration No. 1017620100000 (2017.07.28).",
       "links": [],
       "id": "ht200",
-      "area": 4
+      "area": 4,
+      "registration": "1017620100000"
     },
     {
       "type": 2,
@@ -2795,7 +3558,8 @@ const db = {
       "venue": "(하나 이상의 프레임을 포함하는 장면의 배경 추정 방법 및 시스템), Applicant: University-Industry Cooperation Group of Kyung Hee University, Registration No. 1020319410000 (2019.10.07).",
       "links": [],
       "id": "ht201",
-      "area": 3
+      "area": 3,
+      "registration": "1020319410000"
     },
     {
       "type": 0,
@@ -2807,7 +3571,12 @@ const db = {
       "id": "rev451",
       "links": [
         "https://doi.org/10.21553/rev-jec.451"
-      ]
+      ],
+      "doi": "10.21553/rev-jec.451",
+      "outlet": "REV Journal on Electronics and Communications",
+      "volume": "16",
+      "number": "2",
+      "pages": "73-82"
     },
     {
       "type": 0,
@@ -2819,7 +3588,12 @@ const db = {
       "id": "rev428",
       "links": [
         "https://doi.org/10.21553/rev-jec.428"
-      ]
+      ],
+      "doi": "10.21553/rev-jec.428",
+      "outlet": "REV Journal on Electronics and Communications",
+      "volume": "16",
+      "number": "1",
+      "pages": "12-23"
     },
     {
       "type": 0,
@@ -2831,7 +3605,11 @@ const db = {
       "id": "rev380",
       "links": [
         "https://doi.org/10.21553/rev-jec.380"
-      ]
+      ],
+      "doi": "10.21553/rev-jec.380",
+      "outlet": "REV Journal on Electronics and Communications",
+      "volume": "14",
+      "number": "3"
     }
   ],
   "figures": [

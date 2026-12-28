@@ -97,3 +97,8 @@ dialog img{height:70vh}
 @media(min-width:901px) and (max-width:1140px){.bar,nav{gap:13px;font-size:14px}.bar{padding-inline:15px}}
 @media(max-width:900px){nav.open{max-height:78vh;overflow:auto}.bar{gap:10px}}
 @media(max-width:520px){.coursebody{padding-left:6px}.grid{gap:18px}dialog img{height:58vh}}
+.bib{margin-top:8px;font-size:.9em}
+.bib pre{white-space:pre-wrap;overflow-wrap:anywhere;border-left:3px solid var(--blue);background:#f6f8f9;margin:10px 0;padding:12px;font-size:.87em;line-height:1.55}
+.bib .links{margin:6px 0}
+.bib button{font-size:1.06em}
+.status button{white-space:normal}

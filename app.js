@@ -23,13 +23,16 @@ function compact(p){
 function paper(p){
  const links=p.links.map(u=>link(u,u.includes('github')?t('Code','Mã nguồn'):u.includes('drive.google')?t('Slides','Trình chiếu'):t('Publisher','Nhà xuất bản'))).join('');
  const title=escapeText(p.title);
- return row(`${p.year} · ${types()[p.type]} · ${areas()[p.area]}`,title,`<p>${escapeText(p.authors).replace(/Thien Huynh[- ]The|Huynh-The Thien/gi,'<strong>$&</strong>')}</p><p><em>${escapeText(p.venue)}</em></p><div class="links">${links}<button class="plain" data-copy="${p.id}">${t('Copy citation','Sao chép trích dẫn')}</button></div>`)
+ const bib='<details class="bib"><summary>BibTeX</summary><pre>'+escapeText(bibEntry(p))+'</pre><div class="links"><button class="plain" data-bib="'+p.id+'">'+t('Copy BibTeX','Sao chép BibTeX')+'</button><button class="plain" data-save="'+p.id+'">'+t('Download .bib','Tải .bib')+'</button></div></details>';
+ const doi=p.doi?link('https://doi.org/'+p.doi,'DOI'):'';
+
+ return row(`${p.year} · ${types()[p.type]} · ${areas()[p.area]}`,title,`<p>${escapeText(p.authors).replace(/Thien Huynh[- ]The|Huynh-The Thien/gi,'<strong>$&</strong>')}</p><p><em>${escapeText(p.venue)}</em></p><div class="links">${doi}${p.links.length===1&&p.links[0].includes("doi.org/")?"":links}<button class="plain" data-copy="${p.id}">${t('Copy citation','Sao chép trích dẫn')}</button></div>${bib}`)
 }
 let q='',year='',kind='',area='',limit=12,mode='',order='recent',matches=[];
 const count=typ=>db.papers.filter(p=>p.type===typ).length;
 const options=(items,all)=>`<option value="">${all}</option>`+items.map((n,i)=>`<option value="${i}">${n}</option>`).join('');
 function publications(){
- const ph=t('Title, author, venue or year','Tên bài, tác giả, nơi công bố hoặc năm');
+ const ph=t('Title, author, venue, DOI or year','Tên bài, tác giả, DOI hoặc năm');
  return group(names()[2],`<p>${t(count(0)+' journal papers · '+count(1)+' conference papers · '+count(2)+' patents',count(0)+' bài tạp chí · '+count(1)+' bài hội nghị · '+count(2)+' bằng sáng chế')}</p>
  <div class="filters"><input type="search" aria-label="${ph}" placeholder="${ph}" id="query">
  <select id="mode" aria-label="${t('Collection','Danh mục')}"><option value="">${t('All works','Tất cả công trình')}</option><option value="selected">${t('Selected works','Công trình tiêu biểu')}</option><option value="code">${t('With code','Có mã nguồn')}</option></select>
@@ -41,10 +44,11 @@ function publications(){
 }
 function filter(){
  const words=norm(q).split(' ');
- matches=db.papers.filter(p=>(kind===''||+kind===p.type)&&(!year||year===p.year)&&(area===''||+area===p.area)&&(!mode||(mode==='selected'?selected.includes(p.id):p.links.some(u=>u.includes('github.com'))))&&words.every(w=>norm(citation(p)+' '+p.year).includes(w)));
+ matches=db.papers.filter(p=>(kind===''||+kind===p.type)&&(!year||year===p.year)&&(area===''||+area===p.area)&&(!mode||(mode==='selected'?selected.includes(p.id):p.links.some(u=>u.includes('github.com'))))&&words.every(w=>norm(citation(p)+' '+p.year+' '+(p.doi||'')).includes(w)));
  matches.sort((a,b)=>order==='az'?a.title.localeCompare(b.title):order==='old'?a.year-b.year:b.year-a.year);
- $('#results').innerHTML=`<div class="status"><span aria-live="polite">${matches.length} ${t('results','kết quả')}</span>${matches.length?'<button class="plain" id="export">'+t('Download citations (.txt)','Tải trích dẫn (.txt)')+'</button>':t('Try another keyword or reset filters.','Thử từ khóa khác hoặc đặt lại bộ lọc.')}</div>`+matches.slice(0,limit).map(paper).join('')+(matches.length>limit?`<br><button id="more">${t('Show more','Xem thêm')} ↓</button>`:'');
+ $('#results').innerHTML=`<div class="status"><span aria-live="polite">${matches.length} ${t('results','kết quả')}</span>${matches.length?'<button class="plain" id="exportBib">'+t('Export results (.bib)','Xuất kết quả (.bib)')+'</button><button class="plain" id="export">'+t('Download citations (.txt)','Tải trích dẫn (.txt)')+'</button>':t('Try another keyword or reset filters.','Thử từ khóa khác hoặc đặt lại bộ lọc.')}</div>`+matches.slice(0,limit).map(paper).join('')+(matches.length>limit?`<br><button id="more">${t('Show more','Xem thêm')} ↓</button>`:'');
  if($('#more'))$('#more').onclick=()=>{limit+=20;filter()};
+ if($('#exportBib'))$('#exportBib').onclick=()=>downloadBib(matches,'ThienHuynhThe');
  if($('#export'))$('#export').onclick=()=>{
  const a=document.createElement('a');a.download='HuynhThe-publications.txt';a.href=URL.createObjectURL(new Blob([matches.map(p=>citation(p)+(source(p)?'\n'+source(p):'')).join('\n\n')],{type:'text/plain;charset=utf-8'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
 }
@@ -55,12 +59,14 @@ function initPubs(){
  $('.filters').oninput=()=>{
  q=$('#query').value;kind=$('#kind').value;year=$('#year').value;area=$('#area').value;mode=$('#mode').value;order=$('#order').value;limit=12;
  const par=new URLSearchParams();for(const [k,v] of Object.entries({q,year,kind,area,mode,order}))if(v&&v!=='recent')par.set(k,v);
- history.replaceState(null,'','#publications'+(par.size?'?'+par:''));filter()
+ history.replaceState(null,'',(location.protocol==='file:'?'':location.pathname)+'#publications'+(par.size?'?'+par:''));filter()
  };
- $('#reset').onclick=()=>{history.replaceState(null,'','#publications');initPubs()};
+ $('#reset').onclick=()=>{history.replaceState(null,'',(location.protocol==='file:'?'':location.pathname)+'#publications');initPubs()};
  $('#results').onclick=async e=>{
- const b=e.target.closest('[data-copy]');if(!b)return;
- const text=citation(byId(b.dataset.copy));
+ const save=e.target.closest('[data-save]');
+ if(save){downloadBib([byId(save.dataset.save)],save.dataset.save);return}
+ const b=e.target.closest('[data-copy],[data-bib]');if(!b)return;
+ const text=b.dataset.bib?bibEntry(byId(b.dataset.bib)):citation(byId(b.dataset.copy));
  try{await navigator.clipboard.writeText(text);b.textContent=t('Copied','Đã sao chép')}
  catch{const box=document.createElement('textarea');box.value=text;box.readOnly=true;box.setAttribute('aria-label',t('Citation','Trích dẫn'));b.replaceWith(box);box.select()}
  };filter()
@@ -155,7 +161,7 @@ function initTeaching(){
  if(input.value)params.set('q',input.value);
  if(term.value)params.set('term',term.value);
  const opened=entries.find(e=>!e.hidden&&e.open);if(opened)params.set('course',opened.dataset.key);
- history.replaceState(null,'','#teaching'+(params.size?'?'+params:''))
+ history.replaceState(null,'',(location.protocol==='file:'?'':location.pathname)+'#teaching'+(params.size?'?'+params:''))
  }
  entries.forEach(e=>{
  e.open=e.dataset.key===params.get('course');
@@ -269,13 +275,17 @@ function closeMenus(){
  }
 }
 function render(){
- const hash=location.hash.slice(1).split("?")[0],i=Math.max(0,pages.indexOf(hash));
+ const hash=location.hash.slice(1).split("?")[0]||document.body.dataset.page||'home',i=Math.max(0,pages.indexOf(hash));
  const labels=names();
+ const online=/^https?:$/.test(location.protocol);
+ const baseURL='https://huynhthethien.github.io/';
+ const canonical=baseURL+(i?pages[i]+'/':'');
+ document.querySelector('link[rel="canonical"]')?.setAttribute('href',canonical);
  document.documentElement.lang=t('en','vi');document.title=labels[i]+' · '+nameText()+' | HCM-UTE';
  closeMenus();sidebar();
  $('#brand').textContent=nameText();
  $('#menu').setAttribute('aria-label',t('Navigation','Danh mục'));
- $('nav').innerHTML=[6,3,1,2,4,5,7].map(k=>`<a href="#${pages[k]}" ${k===i?'aria-current="page"':''}>${labels[k]}</a>`).join('')+link(db.urls[0],'CV');
+ $('nav').innerHTML=[6,3,1,2,4,5,7].map(k=>`<a href="${online?pages[k]+'/':'#'+pages[k]}" ${k===i?'aria-current="page"':''}>${labels[k]}</a>`).join('')+link(db.urls[0],'CV');
  $('#language').textContent=t('Tiếng Việt','English');
  $('main').innerHTML=[home,research,publications,lab,teaching,awards,bio,service][i]();
  if(i===2)initPubs();if(i===3)initLab();if(i===4)initTeaching();
