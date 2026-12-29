@@ -75,5 +75,5 @@ Sao chép một bản ghi cùng loại trong papers. Ví dụ dưới đây là 
 ## Cập nhật V7 · 29/12/2026
 
 - 118 bài tạp chí, 84 bài hội nghị, 3 bằng sáng chế. 73 liên kết giữa 22 thành viên và 57 công trình. Xem [RIVF 2025](https://dblp.org/db/conf/rivf/rivf2025.html) trang 510–515 và [Computer Communications](https://doi.org/10.1016/j.comcom.2025.108319).
-- Sau khi chỉnh danh mục, chạy thêm `python scripts/cv.py` ở thư mục gốc để tạo PDF tiếng Anh. Cần Python 3, ReportLab và Liberation Sans. Biến CV_FONT trỏ đến thư mục chứa LiberationSans-Regular.ttf và LiberationSans-Bold.ttf. Cập nhật ngày và ba trang hồ sơ đầu trong scripts/cv.py khi có thay đổi. Phần danh mục, bằng sáng chế và số lượng lấy từ data.js.
+- Sau khi chỉnh danh mục, chạy thêm `python scripts/cv.py` ở thư mục gốc để tạo PDF tiếng Anh. Cần Python 3, ReportLab và IBM Plex Sans. Biến CV_FONT trỏ đến thư mục chứa IBMPlexSans-Regular.ttf và IBMPlexSans-Bold.ttf (hoặc IBMPlexSans_400Regular.ttf và IBMPlexSans_700Bold.ttf). Cập nhật ngày và ba trang hồ sơ đầu trong scripts/cv.py khi có thay đổi. Phần danh mục, bằng sáng chế và số lượng lấy từ data.js.
 - Giữ trường authorNames cho những tên trên bài báo khác với tên trong lab. Không tự suy luận từ họ hoặc chữ cái đầu. Kiểm tra các dạng tên mới trước khi thêm.

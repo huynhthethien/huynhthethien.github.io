@@ -1,4 +1,4 @@
-"""Run from repo root with Python 3, reportlab and Liberation Sans installed."""
+"""Run from repo root with Python 3, reportlab and IBM Plex Sans installed."""
 import json,os
 from pathlib import Path
 from xml.sax.saxutils import escape as esc
@@ -9,8 +9,13 @@ from reportlab.platypus import Paragraph
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 d=json.loads(Path('data.js').read_text(encoding='utf8').split('=',1)[1].strip().rstrip(';'))
+fonts=Path(os.getenv('CV_FONT','/usr/share/fonts/truetype/artifacts/ibm-plex-sans'))
 for key,f in [('L','Regular'),('B','Bold')]:
- pdfmetrics.registerFont(TTFont(key,os.getenv('CV_FONT','/usr/share/fonts/truetype/liberation')+'/LiberationSans-'+f+'.ttf'))
+ weight='400' if key=='L' else '700'
+ candidates=[fonts/('IBMPlexSans_'+weight+f+'.ttf'),fonts/('IBMPlexSans-'+f+'.ttf')]
+ font=next((p for p in candidates if p.is_file()),None)
+ if not font:raise FileNotFoundError('Set CV_FONT to the IBM Plex Sans static TTF directory')
+ pdfmetrics.registerFont(TTFont(key,str(font)))
 pdfmetrics.registerFontFamily('L',normal='L',bold='B')
 w,h=A4
 c=Canvas(d['urls'][0],pagesize=A4,invariant=True)
