@@ -2,6 +2,7 @@
 import {readFileSync as read, writeFileSync as write, mkdirSync,existsSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import vm from 'node:vm';
+import {createHash} from 'node:crypto';
 process.chdir(fileURLToPath(new URL('../',import.meta.url)));
 const load=f=>read(f,'utf8');
 const site='https://huynhthethien.github.io/';
@@ -52,6 +53,9 @@ for(let i=0;i<pages.length;i++){
  const doc=body.replace('<div id="results"></div>',()=>'<div id="results">'+papers.map(p=>'<p><b>'+run('escapeText')(p.title)+'</b><br>'+run('escapeText')(p.authors+' · '+p.venue)+(p.preferPublisher?' · <a href="'+p.links[0]+'">Publisher</a>':p.doi?' · <a href="https://doi.org/'+p.doi+'">DOI</a>':'')+'</p>').join('')+'</div>');
  html=html.replace('<body>','<body data-page="'+pages[i]+'">').replace('<nav id="nav"></nav>',()=>'<nav id="nav">'+nav.map(k=>'<a href="'+paths[k]+'">'+names[k]+'</a>').join('')+'</nav>').replace(/<main[^>]*>.*?<\/main>/s,()=>'<main id="content" tabindex="-1">'+doc+'</main>');
  if(i)mkdirSync(dir,{recursive:true});
+ // Invalidate stale scripts and styles together with their generated pages.
+ html=html.replace(/(src|href)="(style\.css|(?:app|data|bib)\.js)"/g,(_,attr,file)=>
+   attr+'="'+file+'?v='+createHash('sha256').update(load(file)).digest('hex').slice(0,12)+'"');
  write(dir+'index.html',html);
  sitemap.push('<url><loc>'+url+'</loc></url>');
 }
