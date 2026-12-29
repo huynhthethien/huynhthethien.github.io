@@ -4,7 +4,7 @@ const db = {
       "name": "Truong Ngoc Ha",
       "year": "2024",
       "group": 0,
-      "photo": "media/imac-lab0.jpg",
+      "photo": "media/truong_ngoc_ha.webp",
       "major": 0,
       "topic": 0,
       "authorNames": [
@@ -15,7 +15,7 @@ const db = {
       "name": "Dang Phuoc Hai Trang",
       "year": "2024",
       "group": 0,
-      "photo": "media/imac-lab1.jpg",
+      "photo": "media/dang_phuoc_hai_trang.webp",
       "major": 0,
       "topic": 1,
       "authorNames": [
@@ -105,7 +105,7 @@ const db = {
       "name": "Ham-Thuat Vo",
       "year": "2023 - 2024",
       "group": 2,
-      "photo": null,
+      "photo": "media/vo_ham_thuat.webp",
       "major": 3,
       "topic": null
     },

@@ -123,3 +123,13 @@ main:focus{outline:none}
 #results .links{margin-top:4px;gap:3px 12px;font-size:.86em}
 #results .bib{margin-top:3px;font-size:.86em}
 #results .bib summary{width:fit-content}
+
+.lab-intro{display:grid;grid-template-columns:minmax(120px,17%) minmax(0,1fr);align-items:center;gap:24px}
+.lab-intro img{display:block;width:100%;height:auto;max-width:168px;justify-self:center}
+.lab-intro p:first-child{margin-top:0}
+.member img[src$="dang_phuoc_hai_trang.webp"]{object-position:center 54%}
+@media(max-width:650px){
+ .lab-intro{grid-template-columns:1fr;gap:12px}
+ .lab-intro img{max-width:135px}
+ .lab-intro p:first-child{text-align:center}
+}
