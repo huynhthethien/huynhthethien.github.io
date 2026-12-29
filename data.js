@@ -7,11 +7,8 @@ const db = {
       "photo": "media/imac-lab0.jpg",
       "major": 0,
       "topic": 0,
-      "papers": [
-        "ht041",
-        "ht117",
-        "ht118",
-        "rev428"
+      "authorNames": [
+        "Ngoc-Ha Truong"
       ]
     },
     {
@@ -21,33 +18,31 @@ const db = {
       "photo": "media/imac-lab1.jpg",
       "major": 0,
       "topic": 1,
-      "papers": [
-        "ht029",
-        "ht030",
-        "ht042",
-        "ht116",
-        "ht119",
-        "ht123"
+      "authorNames": [
+        "Hai-Trang Phuoc Dang",
+        "Hai-Trang Dang"
       ]
     },
     {
-      "name": "Nguyen Duc Hoc",
+      "name": "Tran Duc Hoc",
       "year": "2024",
       "group": 0,
-      "photo": null,
+      "photo": "media/tran_duc_hoc.webp",
       "major": 0,
       "topic": 2,
-      "papers": []
+      "authorNames": [
+        "Duc-Hoc Tran"
+      ]
     },
     {
       "name": "Hoang Thi Phuong Anh",
       "year": "2025",
       "group": 0,
-      "photo": null,
+      "photo": "media/hoang_thi_phuong_anh.webp",
       "major": 0,
       "topic": 3,
-      "papers": [
-        "ht031"
+      "authorNames": [
+        "Thi-Phuong-Anh Hoang"
       ]
     },
     {
@@ -57,8 +52,9 @@ const db = {
       "photo": "media/imac-lab4.jpg",
       "major": 1,
       "topic": 4,
-      "papers": [
-        "ht120"
+      "authorNames": [
+        "Dung Ngoc-Hoang",
+        "Dung Hoang-Ngoc"
       ]
     },
     {
@@ -67,10 +63,7 @@ const db = {
       "group": 1,
       "photo": "media/imac-lab5.jpg",
       "major": 2,
-      "topic": 4,
-      "papers": [
-        "ht009"
-      ]
+      "topic": 4
     },
     {
       "name": "Thanh-Dat Tran",
@@ -79,15 +72,6 @@ const db = {
       "photo": "media/imac-lab6.jpg",
       "major": 2,
       "topic": 4,
-      "papers": [
-        "ht012",
-        "ht006",
-        "ht022",
-        "ht116",
-        "ht032",
-        "rev451",
-        "rev428"
-      ],
       "thesis": [
         "Phát triển các mô hình học sâu cho bài toán phân loại dạng sóng trong hệ thống radar-truyền thông tích hợp",
         "https://drive.google.com/file/d/14Ymk4cxmRy_iDczZL65leKVSPDhxmYpK/view?usp=sharing",
@@ -102,11 +86,6 @@ const db = {
       "photo": "media/imac-lab7.jpg",
       "major": 1,
       "topic": 4,
-      "papers": [
-        "ht007",
-        "ht021",
-        "ht025"
-      ],
       "thesis": [
         "Nghiên cứu và phát triển mô hình phân đoạn phổ tín hiệu 5G NR, LTE và ASR dựa trên mạng học sâu",
         "https://drive.google.com/file/d/1r1lovz2tzupJA-MWSxEsYXRa9hMl0VfW/view?usp=sharing",
@@ -120,11 +99,7 @@ const db = {
       "group": 1,
       "photo": "media/imac-lab8.jpg",
       "major": 1,
-      "topic": 4,
-      "papers": [
-        "ht017",
-        "ht014"
-      ]
+      "topic": 4
     },
     {
       "name": "Ham-Thuat Vo",
@@ -132,8 +107,7 @@ const db = {
       "group": 2,
       "photo": null,
       "major": 3,
-      "topic": null,
-      "papers": []
+      "topic": null
     },
     {
       "name": "Huu-Tai Nguyen",
@@ -142,16 +116,6 @@ const db = {
       "photo": "media/imac-lab9.webp",
       "major": 2,
       "topic": 4,
-      "papers": [
-        "ht023",
-        "ht029",
-        "ht119",
-        "ht030",
-        "ht034",
-        "ht123",
-        "ht042",
-        "ht127"
-      ],
       "thesis": [
         "Mạng học sâu đối nghịch cho phân đoạn phổ tín hiệu 5G-LTE trong cảm biến phổ",
         "https://drive.google.com/file/d/1N4Ev1Za_FFdccPgPpeEq2LZRqH2B8bSR/view?usp=sharing",
@@ -165,13 +129,6 @@ const db = {
       "photo": "media/imac-lab10.jpg",
       "major": 1,
       "topic": 4,
-      "papers": [
-        "ht117",
-        "ht118",
-        "ht038",
-        "ht040",
-        "ht128"
-      ],
       "thesis": [
         "Phát hiện phổ tín hiệu 5g và lte hiệu quả thông qua mạng phân đoạn hai đường dẫn đa tỷ lệ",
         "https://drive.google.com/file/d/1cksc0DQM5OY6WymUw_Kv2NcAEf0odw0W/view?usp=sharing",
@@ -185,11 +142,6 @@ const db = {
       "photo": "media/imac-lab11.jpg",
       "major": 1,
       "topic": 5,
-      "papers": [
-        "ht027",
-        "ht036",
-        "ht124"
-      ],
       "thesis": [
         "Thiết kế mô hình học sâu phát hiện và nhận dạng chính xác tín hiệu LTE – 5G trong ảnh phổ",
         "https://drive.google.com/file/d/10sMizzeuwFLg4ZvWPYnXW3NEQnH3ipdw/view?usp=sharing",
@@ -202,10 +154,7 @@ const db = {
       "group": 2,
       "photo": "media/imac-lab12.jpg",
       "major": 3,
-      "topic": 6,
-      "papers": [
-        "ht130"
-      ]
+      "topic": 6
     },
     {
       "name": "(M. Eng) Quang-Thai Le",
@@ -213,10 +162,7 @@ const db = {
       "group": 2,
       "photo": "media/imac-lab13.jpg",
       "major": 3,
-      "topic": 7,
-      "papers": [
-        "ht136"
-      ]
+      "topic": 7
     },
     {
       "name": "Dat Minh-Tien Nguyen",
@@ -224,12 +170,7 @@ const db = {
       "group": 2,
       "photo": "media/imac-lab14.jpg",
       "major": 1,
-      "topic": 8,
-      "papers": [
-        "ht028",
-        "ht120",
-        "ht126"
-      ]
+      "topic": 8
     },
     {
       "name": "Nhat-Tung Nguyen",
@@ -237,10 +178,7 @@ const db = {
       "group": 2,
       "photo": "media/imac-lab15.jpg",
       "major": 1,
-      "topic": 9,
-      "papers": [
-        "ht131"
-      ]
+      "topic": 9
     },
     {
       "name": "Thanh-Lam Mai",
@@ -249,9 +187,8 @@ const db = {
       "photo": "media/imac-lab16.jpg",
       "major": 3,
       "topic": 10,
-      "papers": [
-        "ht133",
-        "ht134"
+      "authorNames": [
+        "Lam Mai-Thanh"
       ]
     },
     {
@@ -261,8 +198,8 @@ const db = {
       "photo": "media/imac-lab17.jpg",
       "major": 3,
       "topic": 10,
-      "papers": [
-        "ht134"
+      "authorNames": [
+        "Khoi Tran-Minh"
       ]
     },
     {
@@ -271,16 +208,7 @@ const db = {
       "group": 2,
       "photo": "media/imac-lab18.jpg",
       "major": 1,
-      "topic": 11,
-      "papers": [
-        "ht039",
-        "ht041",
-        "ht045",
-        "ht048",
-        "ht049",
-        "ht135",
-        "rev380"
-      ]
+      "topic": 11
     },
     {
       "name": "Anh-Kiet Vo",
@@ -288,13 +216,7 @@ const db = {
       "group": 2,
       "photo": "media/imac-lab19.png",
       "major": 3,
-      "topic": 12,
-      "papers": [
-        "ht035",
-        "ht037",
-        "ht132",
-        "ht137"
-      ]
+      "topic": 12
     },
     {
       "name": "Quoc-Hung Tran",
@@ -302,10 +224,7 @@ const db = {
       "group": 2,
       "photo": "media/imac-lab20.jpg",
       "major": 3,
-      "topic": 13,
-      "papers": [
-        "ht136"
-      ]
+      "topic": 13
     }
   ],
   "photos": [
@@ -373,7 +292,7 @@ const db = {
     ]
   ],
   "urls": [
-    "https://drive.google.com/file/d/1bVDb_Pw2yzkDWXj63IQiVxTfyNXbOE96/view?usp=sharing",
+    "Thien-Huynh-The-CV.pdf",
     "https://scholar.google.co.kr/citations?user=_MLGtqEAAAAJ&hl=en",
     "https://dblp.uni-trier.de/pid/153/6644.html",
     "https://orcid.org/0000-0002-9172-2935",
@@ -417,7 +336,7 @@ const db = {
       "year": "2027",
       "title": "Improving Federated-Learning Latency of UAV-based ISAC Systems in URLLC Contexts",
       "authors": "Luan N. T. Huynh, Thanh-Khiet Bui, Tuan Anh Le, Thien Huynh-The, Thai-Hoc Vu",
-      "venue": "Vehicular Communications, vol. 63, pp. 101102, Feb. 2027.",
+      "venue": "Vehicular Communications, vol. 63, article 101102, Feb. 2027.",
       "links": [
         "https://www.sciencedirect.com/science/article/abs/pii/S2214209626001038"
       ],
@@ -869,8 +788,8 @@ const db = {
       "type": 0,
       "year": "2025",
       "title": "RIS-assisted LoRa Networks with Diversity: Impact of Hardware Impairments and Phase Noise",
-      "authors": "Thi-Phuong-Anh Hoang, Thien Huynh-The, Tien Hoa Nguyn, Trong-Thua Huynh, Nguyen-Son Vo, Lam-Thanh Tu",
-      "venue": "Computer Communications, vol. 243, pp. 108319, Nov. 2025.",
+      "authors": "Thi-Phuong-Anh Hoang, Thien Huynh-The, Tien Hoa Nguyen, Trong-Thua Huynh, Nguyen-Son Vo, Lam-Thanh Tu",
+      "venue": "Computer Communications, vol. 243, article 108319, Nov. 2025.",
       "links": [
         "https://www.sciencedirect.com/science/article/abs/pii/S0140366425002762"
       ],
@@ -1186,7 +1105,7 @@ const db = {
       "type": 0,
       "year": "2025",
       "title": "Applications of Distributed Machine Learning for the Internet-of-Things: A Comprehensive Survey",
-      "authors": "Mai Le, Thien Huynh-The, Tan Do-Duy, Thai-Hoc Vu, Won-Joo Hwang, Quoc-Viet~Pham",
+      "authors": "Mai Le, Thien Huynh-The, Tan Do-Duy, Thai-Hoc Vu, Won-Joo Hwang, Quoc-Viet Pham",
       "venue": "IEEE Communications Surveys &amp; Tutorials, vol. 27, no. 5, pp. 1053-1100, Apr. 2025.",
       "links": [
         "https://ieeexplore.ieee.org/document/10597395"
@@ -2283,6 +2202,21 @@ const db = {
       "number": "1"
     },
     {
+      "id": "rivf2025vo",
+      "type": 1,
+      "year": "2025",
+      "area": 3,
+      "title": "An Asymmetric Dual Swin Transformer for High-Resolution Aerial Segmentation",
+      "authors": "Ham-Thuat Vo, Thien Huynh-The",
+      "outlet": "2025 RIVF International Conference on Computing and Communication Technologies (RIVF)",
+      "venue": "2025 RIVF International Conference on Computing and Communication Technologies (RIVF), 2025, pp. 510–515.",
+      "pages": "510-515",
+      "doi": "10.1109/RIVF68649.2025.11365218",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11365218"
+      ]
+    },
+    {
       "type": 1,
       "year": "2025",
       "title": "Fusing Gated Spatial-Channel Units and Fractal Cross-Scale Attention for Lightweight Waveform Classification",
@@ -2391,14 +2325,14 @@ const db = {
       "year": "2025",
       "title": "A Lightweight Full-Resolution Encoder-Decoder Network for 5G-LTE Spectrogram-Based Spectrum Sensing",
       "authors": "Huu-Tai Nguyen, Gia-Phat Hoang, Hai-Trang Phuoc Dang, Thien Huynh-The",
-      "venue": "First International Conference on on Computational Intelligence in Engineering Science (ICCIES 2025), Ho Chi Minh City, Vietnam, July 23–25, 2025, pp. 403–416.",
+      "venue": "First International Conference on Computational Intelligence in Engineering Science (ICCIES 2025), Ho Chi Minh City, Vietnam, July 23–25, 2025, pp. 403–416.",
       "links": [
         "https://link.springer.com/chapter/10.1007/978-3-031-98161-6_30"
       ],
       "id": "ht123",
       "area": 0,
       "doi": "10.1007/978-3-031-98161-6_30",
-      "outlet": "First International Conference on on Computational Intelligence in Engineering Science (ICCIES 2025)",
+      "outlet": "First International Conference on Computational Intelligence in Engineering Science (ICCIES 2025)",
       "pages": "403-416"
     },
     {
@@ -2406,14 +2340,14 @@ const db = {
       "year": "2025",
       "title": "Efficient Wheat Head Detection via Lightweight Deep Learning with YOLOv5 Enhancements",
       "authors": "Phuc-Thinh Huynh, Ngoc-Quy Pham, Van-Phuc Nguyen, Thien Huynh-The",
-      "venue": "First International Conference on on Computational Intelligence in Engineering Science (ICCIES 2025), Ho Chi Minh City, Vietnam, July 23–25, 2025, pp. 70-83.",
+      "venue": "First International Conference on Computational Intelligence in Engineering Science (ICCIES 2025), Ho Chi Minh City, Vietnam, July 23–25, 2025, pp. 70-83.",
       "links": [
         "https://link.springer.com/chapter/10.1007/978-3-031-98164-7_6"
       ],
       "id": "ht124",
       "area": 3,
       "doi": "10.1007/978-3-031-98164-7_6",
-      "outlet": "First International Conference on on Computational Intelligence in Engineering Science (ICCIES 2025)",
+      "outlet": "First International Conference on Computational Intelligence in Engineering Science (ICCIES 2025)",
       "pages": "70-83"
     },
     {
@@ -2421,14 +2355,14 @@ const db = {
       "year": "2025",
       "title": "On the Performance of Downlink LoRa Networks with Fountain Codes and Diversity Techniques",
       "authors": "Thi-Phuong-Anh Hoang, Thi-Tuyet-Hai Nguyen, Thien Huynh-The, Thi-Dan-Ngoc Pham",
-      "venue": "First International Conference on on Computational Intelligence in Engineering Science (ICCIES 2025), Ho Chi Minh City, Vietnam, July 23–25, 2025, pp. 269–281.",
+      "venue": "First International Conference on Computational Intelligence in Engineering Science (ICCIES 2025), Ho Chi Minh City, Vietnam, July 23–25, 2025, pp. 269–281.",
       "links": [
         "https://link.springer.com/chapter/10.1007/978-3-031-98161-6_20"
       ],
       "id": "ht125",
       "area": 5,
       "doi": "10.1007/978-3-031-98161-6_20",
-      "outlet": "First International Conference on on Computational Intelligence in Engineering Science (ICCIES 2025)",
+      "outlet": "First International Conference on Computational Intelligence in Engineering Science (ICCIES 2025)",
       "pages": "269-281"
     },
     {

@@ -1,6 +1,6 @@
 # Quản trị website Thien Huynh-The · HCM-UTE
 
-Website song ngữ trên GitHub Pages. Bản V6 dùng HTML tĩnh cho 8 trang, JavaScript cho tiếng Việt, tìm kiếm và tải trích dẫn. Không cần cài thư viện npm. Chỉ cần Node.js khi cập nhật nội dung. Các trang đã dựng sẵn trong gói ZIP.
+Website song ngữ trên GitHub Pages. Bản V7 dùng HTML tĩnh cho 8 trang, JavaScript cho tiếng Việt, tìm kiếm và tải trích dẫn. Không cần cài thư viện npm. Chỉ cần Node.js khi cập nhật nội dung. Các trang đã dựng sẵn trong gói ZIP.
 
 ## 1. Quy trình cập nhật
 
@@ -49,7 +49,7 @@ Sao chép một bản ghi cùng loại trong papers. Ví dụ dưới đây là 
 - type 0 là tạp chí, 1 là hội nghị, 2 là bằng sáng chế. Năm dùng chuỗi bốn chữ số. Với bài có số báo chính thức, dùng năm của số báo. Với bài Early Access, kiểm tra lại tập, số, trang khi được phân số.
 - venue là dòng hiển thị. outlet là tên tạp chí hoặc hội nghị. volume, number, pages là trường riêng cho BibTeX. DOI ghi dạng 10.xxxx/..., không kèm tiền tố URL. Nếu chưa xác nhận, để trống. Bằng sáng chế dùng registration.
 - area lần lượt từ 0 đến 5 cho phổ và radar, tín hiệu và kênh, AI và điện toán, ảnh và thị giác, hành vi, mạng và IoT. Mỗi bài có một nhóm chính.
-- Thêm URL nhà xuất bản, GitHub hoặc tài liệu công khai vào links. Muốn đưa vào mục tiêu biểu, cập nhật selected trong app.js. Muốn gắn bài cho thành viên, thêm id vào people[].papers sau khi kiểm tra đúng người.
+- Thêm URL nhà xuất bản, GitHub hoặc tài liệu công khai vào links. Muốn đưa vào mục tiêu biểu, cập nhật selected trong app.js. Hệ thống tự ghép theo tên đầy đủ và các dạng tên đã xác minh trong people[].authorNames. Nếu trùng tên giữa nhiều người, hệ thống bỏ qua tên đó. Kiểm tra trang lab sau khi dựng.
 - Có thể yêu cầu trợ lý “Thêm bài có DOI …, kiểm tra thứ tự tác giả, gắn vào hồ sơ …, tạo lại BibTeX và cập nhật nhánh thử nghiệm”.
 
 ## 4. Học liệu và thành viên
@@ -70,4 +70,10 @@ Sao chép một bản ghi cùng loại trong papers. Ví dụ dưới đây là 
 - Mỗi DOI dùng làm liên kết chính đến nhà xuất bản. Mục rev428 giữ DOI theo thông tin trên tạp chí, nhưng dùng đường dẫn trực tiếp trong website và trường URL của BibTeX vì bộ phân giải DOI trả lỗi 404 khi kiểm tra. Chỉ bỏ preferPublisher khi kiểm tra lại thành công.
 - Giữ bí danh about, projects và contact để hỗ trợ các liên kết đã lưu. Kiểm tra 8 địa chỉ trong sitemap cùng với bộ lọc và chế độ di động sau mỗi lần triển khai.
 - Thử phím Tab để tới liên kết bỏ qua menu. Dùng Escape để đóng menu hoặc ảnh, dùng phím mũi tên để chuyển ảnh trong album.
-- Các hình minh họa và hồ sơ được lưu cùng mã nguồn. Tệp CV, mẫu LaTeX, video và đồ án trên Google Drive vẫn cần quyền xem phù hợp. Không đưa tài liệu chưa được phép công khai vào kho.
+- Các hình minh họa và hồ sơ được lưu cùng mã nguồn. CV nằm ở Thien-Huynh-The-CV.pdf. Các mẫu LaTeX, video và đồ án trên Google Drive vẫn cần quyền xem phù hợp. Không đưa tài liệu chưa được phép công khai vào kho.
+
+## Cập nhật V7 · 29/12/2026
+
+- 118 bài tạp chí, 84 bài hội nghị, 3 bằng sáng chế. 73 liên kết giữa 22 thành viên và 57 công trình. Xem [RIVF 2025](https://dblp.org/db/conf/rivf/rivf2025.html) trang 510–515 và [Computer Communications](https://doi.org/10.1016/j.comcom.2025.108319).
+- Sau khi chỉnh danh mục, chạy thêm `python scripts/cv.py` ở thư mục gốc để tạo PDF tiếng Anh. Cần Python 3, ReportLab và Liberation Sans. Biến CV_FONT trỏ đến thư mục chứa LiberationSans-Regular.ttf và LiberationSans-Bold.ttf. Cập nhật ngày và ba trang hồ sơ đầu trong scripts/cv.py khi có thay đổi. Phần danh mục, bằng sáng chế và số lượng lấy từ data.js.
+- Giữ trường authorNames cho những tên trên bài báo khác với tên trong lab. Không tự suy luận từ họ hoặc chữ cái đầu. Kiểm tra các dạng tên mới trước khi thêm.

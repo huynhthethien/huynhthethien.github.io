@@ -15,6 +15,22 @@ const byId=id=>db.papers.find(p=>p.id===id);
 const areas=()=>t(['Spectrum sensing & radar','Signal processing & channel estimation','AI, distributed computing & applications','Computer vision & imaging','Human activity & behavior','Wireless networks & IoT'],['Cảm biến phổ và radar','Xử lý tín hiệu và ước lượng kênh','AI, điện toán phân tán và ứng dụng','Thị giác máy tính và xử lý ảnh','Hoạt động và hành vi con người','Mạng vô tuyến và IoT']);
 const selected=['ht001','ht025','ht012','ht023','ht098','ht100','ht110','ht136'];
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('đ','d').replace(/[^\p{L}\d]+/gu,' ').trim();
+// Match complete author names only. Nonstandard bylines are curated in data.js.
+function indexMembers(people,papers){
+ const owners=new Map();
+ for(const m of people){
+  m.papers=[];
+  for(const name of [m.name.replace(/^\(.*?\)\s*/,''),...(m.authorNames||[])]){
+   const key=norm(name);
+   owners.set(key,owners.has(key)&&owners.get(key)!==m?null:m);
+  }
+ }
+ for(const p of [...papers].sort((a,b)=>b.year-a.year)){
+  const authors=p.authors.split(/,\s*(?:and\s+)?|\s+and\s+/i);
+  for(const m of new Set(authors.map(a=>owners.get(norm(a)))))if(m)m.papers.push(p.id);
+ }
+}
+indexMembers(db.people,db.papers);
 const citation=p=>p.authors+', “'+p.title+',” '+p.venue;
 const source=p=>p.doi&&!p.preferPublisher?'https://doi.org/'+p.doi:p.links.find(u=>!u.includes('drive.google')&&!u.includes('github.com'));
 function compact(p){
@@ -198,7 +214,7 @@ function home(){
  '<b>2013</b> · '+t('M.Sc. in Electronics Engineering','Thạc sĩ Kỹ thuật Điện tử')+', HCM-UTE',
  '<b>2011</b> · '+t('B.Sc. in Electronics and Telecommunication Engineering','Đại học ngành Kỹ thuật Điện tử Viễn thông')+', HCM-UTE']))+
  section(ids[1],headings[1],ul([
- '<b>09/2022 – '+t('present','nay')+'</b> · '+lecturer()+', HCM-UTE',
+ '<b>2022 – '+t('present','nay')+'</b> · '+lecturer()+', HCM-UTE',
  '<b>09/2018 – 05/2022</b> · '+post+', ICT Convergence Research Center, Kumoh National Institute of Technology',
  '<b>03/2018 – 08/2018</b> · '+post+', Ubiquitous Computing Laboratory, Kyung Hee University']))+
  section(ids[2],headings[2],ul(t(["Radio and radar signal processing","Machine learning for wireless networks","Vision, human activity recognition and image authentication"],["Xử lý tín hiệu vô tuyến và radar","Học máy cho mạng vô tuyến","Thị giác máy tính, nhận dạng hành động và xác thực ảnh"]))+`<a href="#research">${t('Research projects','Đề tài nghiên cứu')}</a> · <a href="#publications?mode=selected">${t("Selected publications","Công bố tiêu biểu")}</a>`)+
@@ -208,7 +224,7 @@ function home(){
 }
 function bio(){
  const intro=t('Thien Huynh-The is a lecturer in the Department of Electronics and Information Engineering at Ho Chi Minh City University of Technology and Engineering (HCM-UTE), Vietnam. His research connects signal processing, machine learning and computer vision. He studies how receivers distinguish radar and communication signals that share spectrum, and how learning algorithms interpret motion in video.','TS. Huỳnh Thế Thiện là giảng viên Bộ môn Kỹ thuật Điện tử - Thông tin, Trường Đại học Công nghệ Kỹ thuật TP. Hồ Chí Minh (HCM-UTE). Các nghiên cứu của ông kết hợp xử lý tín hiệu, học máy và thị giác máy tính để phân biệt tín hiệu radar và truyền thông dùng chung phổ tần, cũng như nhận dạng chuyển động trong video.');
- const career=t('He earned his bachelor’s and master’s degrees at HCM-UTE in 2011 and 2013. In 2018 he received his Ph.D. in Computer Science and Engineering from Kyung Hee University, South Korea, where he was awarded the Superior Thesis Prize. He held postdoctoral positions at Kyung Hee University and Kumoh National Institute of Technology before joining HCM-UTE in September 2022. He is a Senior Member of IEEE and an editor of IEEE Communications Letters.','Ông tốt nghiệp đại học năm 2011 và nhận bằng thạc sĩ năm 2013 tại HCM-UTE. Năm 2018, ông nhận bằng tiến sĩ ngành Khoa học và Kỹ thuật Máy tính cùng giải thưởng luận án xuất sắc tại Đại học Kyung Hee, Hàn Quốc. Ông làm nghiên cứu sau tiến sĩ tại Đại học Kyung Hee và Viện Công nghệ Quốc gia Kumoh trước khi về công tác tại HCM-UTE vào tháng 9/2022. Ông là thành viên cấp cao của IEEE và biên tập viên của IEEE Communications Letters.');
+ const career=t('He earned his bachelor’s and master’s degrees at HCM-UTE in 2011 and 2013. In 2018 he received his Ph.D. in Computer Science and Engineering from Kyung Hee University, South Korea, where he was awarded the Superior Thesis Prize. He held postdoctoral positions at Kyung Hee University and Kumoh National Institute of Technology before joining HCM-UTE in 2022. He is a Senior Member of IEEE and an editor of IEEE Communications Letters.','Ông tốt nghiệp đại học năm 2011 và nhận bằng thạc sĩ năm 2013 tại HCM-UTE. Năm 2018, ông nhận bằng tiến sĩ ngành Khoa học và Kỹ thuật Máy tính cùng giải thưởng luận án xuất sắc tại Đại học Kyung Hee, Hàn Quốc. Ông làm nghiên cứu sau tiến sĩ tại Đại học Kyung Hee và Viện Công nghệ Quốc gia Kumoh trước khi về công tác tại HCM-UTE vào năm 2022. Ông là thành viên cấp cao của IEEE và biên tập viên của IEEE Communications Letters.');
  const projects=[
  ['2019–2022','Hierarchical Visual Deep Framework for High-Risk Physical Behavior Attention',t('Principal investigator','Chủ nhiệm đề tài')+' · NRF Korea · 2019R1I1A1A01063781'],
  ['2017–2025','Lean UX core technology and platform for any digital artifacts UX evaluation','Institute for Information & Communications Technology Promotion'],
