@@ -336,6 +336,11 @@ function render(){
  document.documentElement.lang=t('en','vi');document.title=labels[i]+' · '+nameText()+' | HCM-UTE';
  closeMenus();sidebar();
  $('#brand').textContent=nameText();
+ $('#visitorTitle').textContent=t('Visitors by country ↗','Khách theo quốc gia ↗');
+ const badge=$('#counter');
+ const unavailable=()=>{badge.hidden=true;$('#visitorTitle').textContent=t('View visitor statistics ↗','Xem thống kê truy cập ↗')};
+ badge.onerror=unavailable;
+ if(badge.complete&&!badge.naturalWidth)unavailable();
  $('#counter').alt=t('Visitors by country · Flag Counter','Khách truy cập theo quốc gia · Flag Counter');
  $('#counterPrivacy').textContent=t('Visitors by country · Flag Counter privacy','Khách theo quốc gia · Quyền riêng tư của Flag Counter');
  $('#menu').setAttribute('aria-label',t('Navigation','Danh mục'));

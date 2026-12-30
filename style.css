@@ -143,3 +143,8 @@ main:focus{outline:none}
 #counter{display:block;max-width:100%;height:auto}
 #counterPrivacy{font-size:13px}
 @media print{.pubsize,.paging{display:none}}
+#visitors{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:9px;min-width:0}
+#visitorTitle{display:block;font-weight:600;color:#186c7d;margin-bottom:6px}
+#counter{border:0;border-radius:0;padding:0;width:auto;max-width:100%;height:auto;object-fit:contain}
+#counter[hidden]{display:none}
+@media(max-width:900px){#visitors a{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 14px}#visitorTitle{margin:0}}
