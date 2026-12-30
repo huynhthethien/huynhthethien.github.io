@@ -44,7 +44,7 @@ function paper(p){
 
  return row(`${p.year}${Number(p.year)>new Date().getFullYear()?t(' (issue year)',' (năm của số báo)'):''} · ${types()[p.type]} · ${areas()[p.area]}`,title,`<p>${escapeText(p.authors).replace(/Thien Huynh[- ]The|Huynh-The Thien/gi,'<strong>$&</strong>')}</p><p><em>${escapeText(p.venue)}</em></p><div class="links">${doi}${p.links.length===1&&p.links[0].includes("doi.org/")?"":links}<button class="plain" data-copy="${p.id}">${t('Copy citation','Sao chép trích dẫn')}</button></div>${bib}`,'h2')
 }
-let q='',year='',kind='',area='',limit=12,mode='',order='recent',matches=[];
+let q='',year='',kind='',area='',limit=25,current=1,mode='',order='recent',matches=[];
 const count=typ=>db.papers.filter(p=>p.type===typ).length;
 const options=(items,all)=>`<option value="">${all}</option>`+items.map((n,i)=>`<option value="${i}">${n}</option>`).join('');
 function publications(){
@@ -62,19 +62,51 @@ function filter(){
  const words=norm(q).split(' ');
  matches=db.papers.filter(p=>(kind===''||+kind===p.type)&&(!year||year===p.year)&&(area===''||+area===p.area)&&(!mode||(mode==='selected'?selected.includes(p.id):p.links.some(u=>u.includes('github.com'))))&&words.every(w=>norm(citation(p)+' '+p.year+' '+(p.doi||'')).includes(w)));
  matches.sort((a,b)=>order==='az'?a.title.localeCompare(b.title):order==='old'?a.year-b.year:b.year-a.year);
- $('#results').innerHTML=`<div class="status"><span aria-live="polite">${matches.length} ${t('results','kết quả')}</span>${matches.length?'<button class="plain" id="exportBib">'+t('Export results (.bib)','Xuất kết quả (.bib)')+'</button><button class="plain" id="export">'+t('Download citations (.txt)','Tải trích dẫn (.txt)')+'</button>':t('Try another keyword or reset filters.','Thử từ khóa khác hoặc đặt lại bộ lọc.')}</div>`+matches.slice(0,limit).map(paper).join('')+(matches.length>limit?`<br><button id="more">${t('Show more','Xem thêm')} ↓</button>`:'');
- if($('#more'))$('#more').onclick=()=>{const offset=limit;limit+=20;filter();const next=document.querySelectorAll('#results .row')[offset];if(next){next.tabIndex=-1;next.focus()}};
+ const last=Math.max(1,Math.ceil(matches.length/limit));
+ current=Math.min(current,last);
+ const start=current===1?0:(current-1)*limit,end=Math.min(matches.length,current*limit);
+ const pages=last>1?'<div class="paging" role="group" aria-label="'+t('Pages','Trang')+'">'+
+   Array.from({length:last+2},(_,i)=>{
+    const dest=i===0?current-1:i===last+1?current+1:i;
+    const label=i===0?'←':i===last+1?'→':i;
+    const active=i===current?' aria-current="page"':'';
+    const disabled=dest<1||dest>last?' disabled':'';
+    return '<button data-page="'+dest+'" aria-label="'+t('Page ','Trang ')+dest+'"'+active+disabled+'>'+label+'</button>'
+   }).join('')+'</div>':'';
+ const range=(matches.length? (start+1)+'–'+end+' / ':'')+matches.length+' '+t('results','kết quả');
+ const size='<div class="pubsize"><label>'+t('Per page','Mỗi trang')+' <select id="size">'+
+ [25,50,100,Infinity].map(n=>'<option value="'+n+'"'+(n===limit?' selected':'')+'>'+(isFinite(n)?n:t('All','Tất cả'))+'</option>').join('')+
+ '</select></label><button id="showAll"'+(limit===Infinity?' disabled':'')+'>'+t('Show All','Xem tất cả')+'</button></div>';
+ $('#results').innerHTML=`<div class="status"><span aria-live="polite">${range}</span>${matches.length?'<button class="plain" id="exportBib">'+t('Export results (.bib)','Xuất kết quả (.bib)')+'</button><button class="plain" id="export">'+t('Download citations (.txt)','Tải trích dẫn (.txt)')+'</button>':t('Try another keyword or reset filters.','Thử từ khóa khác hoặc đặt lại bộ lọc.')}</div>`+size+pages+matches.slice(start,end).map(paper).join('')+pages;
+ const update=(n,per)=>{
+  current=n;limit=per;
+  const par=new URLSearchParams(location.hash.split('?')[1]);
+  if(n>1)par.set('page',n);else par.delete('page');
+  if(per===25)par.delete('size');else par.set('size',isFinite(per)?per:'all');
+  history.replaceState(null,'',(location.protocol==='file:'?'':location.pathname)+'#publications'+(par.size?'?'+par:''));
+  filter();
+  $('#results').focus({preventScroll:true});
+  $('#results').scrollIntoView({block:'start'});
+ };
+ $('#size').onchange=e=>update(1,Number(e.target.value));
+ $('#showAll').onclick=()=>update(1,Infinity);
+ for(const btn of document.querySelectorAll('.paging button'))btn.onclick=()=>update(Number(btn.dataset.page),limit);
  if($('#exportBib'))$('#exportBib').onclick=()=>downloadBib(matches,'ThienHuynhThe');
  if($('#export'))$('#export').onclick=()=>{
  const a=document.createElement('a');a.download='HuynhThe-publications.txt';a.href=URL.createObjectURL(new Blob([matches.map(p=>citation(p)+(source(p)?'\n'+source(p):'')).join('\n\n')],{type:'text/plain;charset=utf-8'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
 }
 function initPubs(){
  const params=new URLSearchParams(location.hash.split('?')[1]);
- q=params.get('q')||'';kind=params.get('kind')||'';year=params.get('year')||'';area=params.get('area')||'';mode=params.get('mode')||'';order=params.get('order')||'recent';limit=12;
+ q=params.get('q')||'';kind=params.get('kind')||'';year=params.get('year')||'';area=params.get('area')||'';mode=params.get('mode')||'';order=params.get('order')||'recent';
+ $('#results').tabIndex=-1;
+ const size=params.get('size');
+ limit=size==='all'?Infinity:['50','100'].includes(size)?Number(size):25;
+ current=Math.max(1,parseInt(params.get('page'),10)||1);
  for(const [k,v] of Object.entries({query:q,year,kind,area,mode,order}))$('#'+k).value=v;
  $('.filters').oninput=()=>{
- q=$('#query').value;kind=$('#kind').value;year=$('#year').value;area=$('#area').value;mode=$('#mode').value;order=$('#order').value;limit=12;
+ q=$('#query').value;kind=$('#kind').value;year=$('#year').value;area=$('#area').value;mode=$('#mode').value;order=$('#order').value;current=1;
  const par=new URLSearchParams();for(const [k,v] of Object.entries({q,year,kind,area,mode,order}))if(v&&v!=='recent')par.set(k,v);
+ if(limit!==25)par.set('size',isFinite(limit)?limit:'all');
  history.replaceState(null,'',(location.protocol==='file:'?'':location.pathname)+'#publications'+(par.size?'?'+par:''));filter()
  };
  $('#reset').onclick=()=>{history.replaceState(null,'',(location.protocol==='file:'?'':location.pathname)+'#publications');initPubs()};
@@ -220,7 +252,7 @@ function home(){
  section(ids[2],headings[2],ul(t(["Radio and radar signal processing","Machine learning for wireless networks","Vision, human activity recognition and image authentication"],["Xử lý tín hiệu vô tuyến và radar","Học máy cho mạng vô tuyến","Thị giác máy tính, nhận dạng hành động và xác thực ảnh"]))+`<a href="#research">${t('Research projects','Đề tài nghiên cứu')}</a> · <a href="#publications?mode=selected">${t("Selected publications","Công bố tiêu biểu")}</a>`)+
  group(t('Selected work','Công trình tiêu biểu'),'<ul>'+['ht025','ht012','ht100'].map(id=>compact(byId(id))).join('')+'</ul>', '<a href="#publications">'+t('All works','Toàn bộ công bố')+' →</a>')+
  section(ids[3],headings[3],honors()+`<a href="#awards">${t('Awards and photos','Giải thưởng và hình ảnh')}</a>`)+
- section(ids[4],headings[4],`<p>${dept()}<br>${school()}<br>${t('Room C401, 1 Vo Van Ngan Street, Ho Chi Minh City, Vietnam','Phòng C401, 1 Võ Văn Ngân, TP. Hồ Chí Minh, Việt Nam')}<br><a href="mailto:thienht@hcmute.edu.vn">thienht@hcmute.edu.vn</a> · <a href="mailto:thienht@ieee.org">thienht@ieee.org</a></p>`)
+ section(ids[4],headings[4],`<p>${dept()}<br>${school()}<br>${t('Room C401, HCM-UTE, No. 1 Vo Van Ngan, Thu Duc, Ho Chi Minh City, 71319, Vietnam','Phòng C401, HCM-UTE, số 1 Võ Văn Ngân, Thủ Đức, TP. Hồ Chí Minh, 71319, Việt Nam')}<br><a href="mailto:thienht@hcmute.edu.vn">thienht@hcmute.edu.vn</a> · <a href="mailto:thienht@ieee.org">thienht@ieee.org</a></p>`)
 }
 function bio(){
  const intro=t('Thien Huynh-The is a lecturer in the Department of Electronics and Information Engineering at Ho Chi Minh City University of Technology and Engineering (HCM-UTE), Vietnam. His research connects signal processing, machine learning and computer vision. He studies how receivers distinguish radar and communication signals that share spectrum, and how learning algorithms interpret motion in video.','TS. Huỳnh Thế Thiện là giảng viên Bộ môn Kỹ thuật Điện tử - Thông tin, Trường Đại học Công nghệ Kỹ thuật TP. Hồ Chí Minh (HCM-UTE). Các nghiên cứu của ông kết hợp xử lý tín hiệu, học máy và thị giác máy tính để phân biệt tín hiệu radar và truyền thông dùng chung phổ tần, cũng như nhận dạng chuyển động trong video.');
@@ -304,6 +336,8 @@ function render(){
  document.documentElement.lang=t('en','vi');document.title=labels[i]+' · '+nameText()+' | HCM-UTE';
  closeMenus();sidebar();
  $('#brand').textContent=nameText();
+ $('#counter').alt=t('Visitors by country · Flag Counter','Khách truy cập theo quốc gia · Flag Counter');
+ $('#counterPrivacy').textContent=t('Visitors by country · Flag Counter privacy','Khách theo quốc gia · Quyền riêng tư của Flag Counter');
  $('#menu').setAttribute('aria-label',t('Navigation','Danh mục'));
  $('nav').innerHTML=[6,3,1,2,4,5,7].map(k=>`<a href="${online?pages[k]+'/':'#'+pages[k]}" ${k===i?'aria-current="page"':''}>${labels[k]}</a>`).join('')+link(db.urls[0],'CV');
  $('#language').textContent=t('Tiếng Việt','English');
@@ -327,9 +361,9 @@ function render(){
 $('#language').onclick=()=>{
  const state=[...document.querySelectorAll('main details')].map(el=>el.open);
  const search=$('#memberQuery')?.value;
- const top=scrollY,shown=limit;
+ const top=scrollY;
  vi=!vi;try{localStorage.lang=t('en','vi')}catch{}render();
- if($('#results')&&shown>12){limit=shown;filter()}
+
  if(search&&$('#memberQuery')){$('#memberQuery').value=search;$('#memberQuery').oninput()}
  document.querySelectorAll('main details').forEach((el,i)=>{if(state[i]!==undefined)el.open=state[i]});
  scrollTo(0,top)

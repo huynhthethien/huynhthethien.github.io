@@ -133,3 +133,13 @@ main:focus{outline:none}
  .lab-intro img{max-width:135px}
  .lab-intro p:first-child{text-align:center}
 }
+.pubsize,.paging,.footinner{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.pubsize,.paging{font-size:.88em;margin:16px 0}
+.pubsize label{margin-right:4px}
+.paging button{min-width:36px;padding:.32em .48em}
+.paging button[aria-current],#showAll{background:#186c7d;color:white;border-color:#186c7d}
+.paging button:disabled,#showAll:disabled{opacity:.55;cursor:default;text-decoration:none}
+.footinner{max-width:1232px;margin:auto;justify-content:space-between;gap:16px}
+#counter{display:block;max-width:100%;height:auto}
+#counterPrivacy{font-size:13px}
+@media print{.pubsize,.paging{display:none}}

@@ -47,7 +47,7 @@ def page(title,mark=True):
  line('HCM-UTE    /    VIETNAM',w-150,h-39,8.5,'B',gray)
  rule(h-51);rule(44)
  line('huynhthethien.github.io',44,27,9,'L',blue);c.linkURL(site,(44,22,149,39))
- line('29 December 2026',w/2-40,27,9,'L',gray);line('%02d'%n,w-58,27,10,'B',blue)
+ line('30 December 2026',w/2-40,27,9,'L',gray);line('%02d'%n,w-58,27,10,'B',blue)
  line(title,44,h-85,23 if n==1 else 19,'B')
  y=h-98
 def section(s):
@@ -58,7 +58,7 @@ def entry(date,s,after=9):
 def works(t):return sorted([p for p in d['papers'] if p['type']==t],key=lambda p:-int(p['year']))
 page('Thien Huynh-The, Ph.D.')
 para('<b>Huỳnh Thế Thiện</b>   ·   Lecturer   ·   Senior Member, IEEE',12,9)
-para('Department of Electronics and Information Engineering<br/>Ho Chi Minh City University of Technology and Engineering (HCM-UTE)<br/>Room C401, 1 Vo Van Ngan Street, Ho Chi Minh City, Vietnam')
+para('Department of Electronics and Information Engineering<br/>Ho Chi Minh City University of Technology and Engineering (HCM-UTE)<br/>Room C401, HCM-UTE, No. 1 Vo Van Ngan, Thu Duc, Ho Chi Minh City, 71319, Vietnam')
 para(' &nbsp; / &nbsp; '.join([link('mailto:'+a,a) for a in ['thienht@hcmute.edu.vn','thienht@ieee.org']]+[link(site,'Website')]))
 para(' &nbsp; / &nbsp; '.join(link(u,t) for u,t in zip(d['urls'][1:6],['Google Scholar','DBLP','ORCID 0000-0002-9172-2935','Web of Science','Scopus'])),10)
 section('Research interests')

@@ -787,7 +787,7 @@ const db = {
     {
       "type": 0,
       "year": "2025",
-      "title": "RIS-assisted LoRa Networks with Diversity: Impact of Hardware Impairments and Phase Noise",
+      "title": "RIS-assisted LoRa networks with diversity: Impact of hardware impairments and phase noise",
       "authors": "Thi-Phuong-Anh Hoang, Thien Huynh-The, Tien Hoa Nguyen, Trong-Thua Huynh, Nguyen-Son Vo, Lam-Thanh Tu",
       "venue": "Computer Communications, vol. 243, article 108319, Nov. 2025.",
       "links": [
@@ -2215,6 +2215,20 @@ const db = {
       "links": [
         "https://ieeexplore.ieee.org/document/11365218"
       ]
+    },
+    {
+      "type": 1,
+      "year": "2026",
+      "title": "Joint SNR–EH Performance of Diversity Combining Techniques in LoRa Downlink Networks",
+      "authors": "Hoang Thi Phuong Anh, Do Hoang Minh Han, Thien Huynh-The, Lam Thanh Tu",
+      "venue": "2026 International Conference on Advanced Technologies for Communications (ATC), October 15–17, 2026.",
+      "links": [
+        "https://ieeexplore.ieee.org/document/11835144/"
+      ],
+      "id": "atc11835144",
+      "area": 5,
+      "doi": "10.1109/ATC72023.2026.11835144",
+      "outlet": "2026 International Conference on Advanced Technologies for Communications (ATC)"
     },
     {
       "type": 1,
